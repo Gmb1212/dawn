@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "name": "t:sections.footer.name",
   "type": "footer",
@@ -5,6 +14,14 @@
     "footer": {
       "type": "footer",
       "blocks": {
+        "image_qiPzaJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/alpoya-pastille.png",
+            "image_width": 100,
+            "alignment": ""
+          }
+        },
         "footer-marque": {
           "type": "brand_information",
           "settings": {
@@ -34,6 +51,7 @@
         }
       },
       "block_order": [
+        "image_qiPzaJ",
         "footer-marque",
         "footer-navigation",
         "footer-aide",
