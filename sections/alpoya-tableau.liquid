@@ -1,0 +1,227 @@
+{% comment %}
+  Alpoya : tableau simple (comparatif matières, guide des tailles...).
+  Section sur mesure : Dawn n'a pas de section tableau.
+  Sur mobile, le tableau défile horizontalement dans son cadre (guideline §9.1).
+{% endcomment %}
+{{ 'section-alpoya-tableau.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{%- liquid
+  assign column_count = 0
+  for i in (1..4)
+    assign key = 'column_' | append: i
+    if section.settings[key] != blank
+      assign column_count = i
+    endif
+  endfor
+  assign highlight = section.settings.highlight_column | plus: 0
+-%}
+
+<div class="alpoya-tableau color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width section-{{ section.id }}-padding">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="alpoya-tableau__heading inline-richtext {{ section.settings.heading_size }}">
+        {{ section.settings.heading }}
+      </h2>
+    {%- endif -%}
+    {%- if section.settings.text != blank -%}
+      <div class="alpoya-tableau__intro rte">{{ section.settings.text }}</div>
+    {%- endif -%}
+
+    {%- if column_count > 0 -%}
+      <div class="alpoya-tableau__frame" role="region" aria-label="{{ section.settings.heading | strip_html | escape }}" tabindex="0">
+        <table class="alpoya-tableau__table">
+          <thead>
+            <tr>
+              {%- for i in (1..column_count) -%}
+                {%- assign key = 'column_' | append: i -%}
+                <th scope="col"{% if i == highlight %} class="alpoya-tableau__cell--highlight"{% endif %}>
+                  {{- section.settings[key] | escape -}}
+                </th>
+              {%- endfor -%}
+            </tr>
+          </thead>
+          <tbody>
+            {%- for block in section.blocks -%}
+              <tr {{ block.shopify_attributes }}>
+                {%- for i in (1..column_count) -%}
+                  {%- assign key = 'cell_' | append: i -%}
+                  {%- if i == 1 -%}
+                    <th scope="row"{% if i == highlight %} class="alpoya-tableau__cell--highlight"{% endif %}>
+                      {{- block.settings[key] | escape -}}
+                    </th>
+                  {%- else -%}
+                    <td{% if i == highlight %} class="alpoya-tableau__cell--highlight"{% endif %}>
+                      {{- block.settings[key] | escape -}}
+                    </td>
+                  {%- endif -%}
+                {%- endfor -%}
+              </tr>
+            {%- endfor -%}
+          </tbody>
+        </table>
+      </div>
+    {%- endif -%}
+
+    {%- if section.settings.footnote != blank -%}
+      <div class="alpoya-tableau__footnote rte">{{ section.settings.footnote }}</div>
+    {%- endif -%}
+
+    {%- if section.settings.button_label != blank -%}
+      <div class="alpoya-tableau__actions">
+        <a
+          class="button button--secondary"
+          {% if section.settings.button_link == blank %}
+            role="link" aria-disabled="true"
+          {% else %}
+            href="{{ section.settings.button_link }}"
+          {% endif %}
+        >
+          {{- section.settings.button_label | escape -}}
+        </a>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Alpoya : tableau",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 12,
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Titre",
+      "default": "Tableau"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Taille du titre",
+      "options": [
+        { "value": "h2", "label": "Petit" },
+        { "value": "h1", "label": "Moyen" },
+        { "value": "h0", "label": "Grand" }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Texte d'introduction"
+    },
+    {
+      "type": "header",
+      "content": "Colonnes (laisser vide pour masquer)"
+    },
+    {
+      "type": "text",
+      "id": "column_1",
+      "label": "Colonne 1",
+      "default": "Critère"
+    },
+    {
+      "type": "text",
+      "id": "column_2",
+      "label": "Colonne 2"
+    },
+    {
+      "type": "text",
+      "id": "column_3",
+      "label": "Colonne 3"
+    },
+    {
+      "type": "text",
+      "id": "column_4",
+      "label": "Colonne 4"
+    },
+    {
+      "type": "select",
+      "id": "highlight_column",
+      "label": "Colonne mise en avant",
+      "options": [
+        { "value": "0", "label": "Aucune" },
+        { "value": "2", "label": "Colonne 2" },
+        { "value": "3", "label": "Colonne 3" },
+        { "value": "4", "label": "Colonne 4" }
+      ],
+      "default": "0"
+    },
+    {
+      "type": "richtext",
+      "id": "footnote",
+      "label": "Texte sous le tableau"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Texte du bouton secondaire"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Lien du bouton"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Schéma de couleurs",
+      "default": "scheme-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Marge du haut",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Marge du bas",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "name": "Ligne",
+      "settings": [
+        { "type": "text", "id": "cell_1", "label": "Cellule 1" },
+        { "type": "text", "id": "cell_2", "label": "Cellule 2" },
+        { "type": "text", "id": "cell_3", "label": "Cellule 3" },
+        { "type": "text", "id": "cell_4", "label": "Cellule 4" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Alpoya : tableau",
+      "blocks": [{ "type": "row" }, { "type": "row" }]
+    }
+  ]
+}
+{% endschema %}

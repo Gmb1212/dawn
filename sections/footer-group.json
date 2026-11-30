@@ -4,17 +4,50 @@
   "sections": {
     "footer": {
       "type": "footer",
-      "blocks": {},
-      "block_order": [],
+      "blocks": {
+        "footer-marque": {
+          "type": "brand_information",
+          "settings": {
+            "show_social": false
+          }
+        },
+        "footer-navigation": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Navigation",
+            "menu": "footer"
+          }
+        },
+        "footer-aide": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Aide",
+            "menu": "aide"
+          }
+        },
+        "footer-entreprise": {
+          "type": "text",
+          "settings": {
+            "heading": "Alpoya",
+            "subtext": "<p>[À DÉFINIR : forme juridique, SIRET et adresse de l'entreprise]</p>"
+          }
+        }
+      },
+      "block_order": [
+        "footer-marque",
+        "footer-navigation",
+        "footer-aide",
+        "footer-entreprise"
+      ],
       "settings": {
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-4",
         "newsletter_enable": true,
-        "newsletter_heading": "Subscribe to our emails",
-        "enable_follow_on_shop": true,
-        "show_social": true,
-        "enable_country_selector": true,
-        "enable_language_selector": true,
-        "payment_enable": true,
+        "newsletter_heading": "Recevez nos nouvelles",
+        "enable_follow_on_shop": false,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": false,
         "show_policy": true,
         "margin_top": 0,
         "padding_top": 36,

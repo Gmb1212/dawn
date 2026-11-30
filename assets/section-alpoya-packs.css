@@ -1,0 +1,93 @@
+/* Alpoya : cartes de packs. Couleurs issues de la palette validée (guideline §3). */
+.alpoya-packs__heading {
+  margin: 0 0 1.5rem;
+  text-align: center;
+}
+
+.alpoya-packs__intro,
+.alpoya-packs__footnote {
+  max-width: 64rem;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.alpoya-packs__footnote {
+  margin: 3rem auto 0;
+}
+
+.alpoya-packs__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media screen and (min-width: 750px) {
+  .alpoya-packs__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+  }
+}
+
+.alpoya-packs__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 3.2rem 2.4rem 2.4rem;
+  text-align: center;
+  /* Blanc et beige alpaga : palette Alpoya (cartes produit / bordures). */
+  background-color: #ffffff;
+  color: rgb(var(--color-foreground));
+  border: 0.1rem solid #d8c5ab;
+}
+
+.alpoya-packs__card--highlight {
+  /* Argile = couleur des boutons d'achat du schéma. */
+  border: 0.2rem solid rgb(var(--color-button));
+}
+
+.alpoya-packs__badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  padding: 0.4rem 1.6rem;
+  background-color: rgb(var(--color-button));
+  color: rgb(var(--color-button-text));
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.04rem;
+  white-space: nowrap;
+}
+
+.alpoya-packs__title {
+  margin: 0;
+}
+
+.alpoya-packs__price {
+  margin: 0.4rem 0 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.alpoya-packs__per-pair,
+.alpoya-packs__note {
+  margin: 0;
+}
+
+.alpoya-packs__card > :nth-last-child(2) {
+  margin-bottom: 1.6rem;
+}
+
+/* Bouton aligné en bas de chaque carte, même si les textes n'ont pas la même longueur. */
+.alpoya-packs__button {
+  margin-top: auto;
+  min-height: 4.8rem;
+  width: 100%;
+  font-weight: 700;
+}

@@ -155,6 +155,8 @@ Relevés le 30/11/2026, **non corrigés** :
 4. Tailles : texte courant à 15 px (mobile) / 16 px (ordinateur) avec `body_scale` 100 % (< 17 px). H2 ordinateur et H1 mobile à 40 px, au-dessus des tailles visées, et le réglage ne descend pas sous 100 %.
 5. Lora italique et DM Sans gras ne sont pas chargées par Dawn : ajout de code nécessaire.
 6. À créer sur mesure (non natif dans Dawn) : cartes de packs 1/3/6 avec « Recommandé » et prix par paire, tableau comparatif, tableau des tailles, barre « Ajouter au panier » fixe sur mobile.
+   - Fait (page d'accueil) : sections `alpoya-packs` (cartes de packs) et `alpoya-tableau` (tableau réutilisable : comparatif, tailles). Réutiliser ces sections plutôt que d'en créer d'autres.
+   - Modification de Dawn : `image-with-text` accepte 2 blocs de texte au lieu d'un.
 
 ## 7. Informations encore manquantes (placeholders)
 

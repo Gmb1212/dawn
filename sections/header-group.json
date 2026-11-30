@@ -5,8 +5,8 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "settings": {
-        "color_scheme": "scheme-1",
-        "show_line_separator": true,
+        "color_scheme": "scheme-3",
+        "show_line_separator": false,
         "show_social": false,
         "auto_rotate": false,
         "change_slides_speed": 5,
@@ -14,18 +14,32 @@
         "enable_language_selector": false
       },
       "blocks": {
-        "announcement-bar-0": {
+        "annonce-livraison": {
           "type": "announcement",
           "settings": {
-            "text": "Welcome to our store",
-            "text_alignment": "center",
-            "color_scheme": "scheme-1",
+            "text": "Livraison offerte dès 3 paires",
+            "link": ""
+          }
+        },
+        "annonce-retours": {
+          "type": "announcement",
+          "settings": {
+            "text": "[CONDITIONNEL : Retours simples en France]",
+            "link": ""
+          }
+        },
+        "annonce-garantie": {
+          "type": "announcement",
+          "settings": {
+            "text": "Satisfait ou remboursé [À DÉFINIR : X] jours",
             "link": ""
           }
         }
       },
       "block_order": [
-        "announcement-bar-0"
+        "annonce-livraison",
+        "annonce-retours",
+        "annonce-garantie"
       ]
     },
     "header": {
@@ -38,8 +52,8 @@
         "menu_type_desktop": "dropdown",
         "sticky_header_type": "on-scroll-up",
         "show_line_separator": true,
-        "enable_country_selector": true,
-        "enable_language_selector": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
         "mobile_logo_position": "center",
         "margin_bottom": 0,
         "padding_top": 20,
