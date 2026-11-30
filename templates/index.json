@@ -1,75 +1,611 @@
 {
   "sections": {
-    "image_banner": {
-      "type": "image-banner",
+    "hero": {
+      "type": "image-with-text",
       "blocks": {
-        "heading": {
-          "type": "heading",
+        "hero-caption": {
+          "type": "caption",
           "settings": {
-            "heading": "Browse our latest products",
-            "heading_size": "h0"
+            "caption": "Toujours froid aux pieds ?",
+            "text_style": "subtitle",
+            "text_size": "large"
           }
         },
-        "button": {
-          "type": "buttons",
+        "hero-heading": {
+          "type": "heading",
           "settings": {
-            "button_label_1": "Shop all",
-            "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
+            "heading": "Ce n'est pas vous. C'est la chaussette.",
+            "heading_size": "h1"
+          }
+        },
+        "hero-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Le coton garde l'humidité, et des pieds humides ont froid. L'alpaga garde vos pieds au chaud et au sec, sans l'épaisseur. Et il ne gratte pas.</p><p>[AVIS À VENIR]</p>",
+            "text_style": "body"
+          }
+        },
+        "hero-button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Je réchauffe mes pieds",
+            "button_link": "/products/chaussettes-en-alpaga",
+            "button_style_secondary": false
+          }
+        },
+        "hero-proofs": {
+          "type": "text",
+          "settings": {
+            "text": "<p><a href=\"/pages/idees-cadeaux\" title=\"Idées cadeaux\">Offrir une paire →</a></p><p>[À DÉFINIR : X] % d'alpaga · Satisfait ou remboursé [À DÉFINIR : X] jours · [CONDITIONNEL : Retours simples en France]</p><p>[PHOTO À VENIR : couple de plus de 45 ans au salon, plaid crème et tasse fumante, chaussettes Alpoya aux pieds]</p>",
+            "text_style": "body"
           }
         }
       },
       "block_order": [
-        "heading",
-        "button"
+        "hero-caption",
+        "hero-heading",
+        "hero-text",
+        "hero-button",
+        "hero-proofs"
       ],
       "settings": {
-        "image_overlay_opacity": 40,
-        "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
         "image_behavior": "none",
-        "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
-    "featured_collection": {
-      "type": "featured-collection",
+    "benefices": {
+      "type": "multicolumn",
+      "blocks": {
+        "benefice-chaud": {
+          "type": "column",
+          "settings": {
+            "title": "Chaud sans l'épaisseur",
+            "text": "<p>Vos pieds restent au chaud, sans chaussette épaisse.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "benefice-sec": {
+          "type": "column",
+          "settings": {
+            "title": "Pieds au sec",
+            "text": "<p>Pieds au sec, les odeurs aussi s'en vont.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "benefice-gratte": {
+          "type": "column",
+          "settings": {
+            "title": "Ne gratte pas",
+            "text": "<p>Une fibre douce qui ne pique pas.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "benefice-alpaga": {
+          "type": "column",
+          "settings": {
+            "title": "[À DÉFINIR : X] % d'alpaga",
+            "text": "<p>La composition exacte est indiquée sur chaque produit.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "benefice-chaud",
+        "benefice-sec",
+        "benefice-gratte",
+        "benefice-alpaga"
+      ],
       "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "collection": "all",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "third",
         "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
         "columns_mobile": "2",
-        "padding_top": 44,
+        "swipe_on_mobile": false,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "packs": {
+      "type": "alpoya-packs",
+      "blocks": {
+        "pack-1": {
+          "type": "pack",
+          "settings": {
+            "title": "1 paire",
+            "badge": "",
+            "highlight": false,
+            "price": "[À DÉFINIR : prix]",
+            "price_per_pair": "",
+            "note": "Pour essayer",
+            "button_label": "Choisir 1 paire",
+            "button_link": "/products/chaussettes-en-alpaga?pack=1"
+          }
+        },
+        "pack-3": {
+          "type": "pack",
+          "settings": {
+            "title": "Pack 3 paires",
+            "badge": "Recommandé",
+            "highlight": true,
+            "price": "[À DÉFINIR : prix]",
+            "price_per_pair": "soit [À DÉFINIR : prix] la paire",
+            "note": "Livraison offerte",
+            "button_label": "Choisir le pack 3 paires",
+            "button_link": "/products/chaussettes-en-alpaga?pack=3"
+          }
+        },
+        "pack-6": {
+          "type": "pack",
+          "settings": {
+            "title": "Pack 6 paires",
+            "badge": "",
+            "highlight": false,
+            "price": "[À DÉFINIR : prix]",
+            "price_per_pair": "soit [À DÉFINIR : prix] la paire",
+            "note": "Livraison offerte",
+            "button_label": "Choisir le pack 6 paires",
+            "button_link": "/products/chaussettes-en-alpaga?pack=6"
+          }
+        }
+      },
+      "block_order": [
+        "pack-1",
+        "pack-3",
+        "pack-6"
+      ],
+      "settings": {
+        "heading": "Nos chaussettes en alpaga",
+        "heading_size": "h1",
+        "text": "<p>Noir ou gris chiné : vous choisissez la couleur et la taille sur la page du produit. Vous pouvez mélanger les couleurs et les tailles dans un pack.</p>",
+        "footnote": "<p>Livraison offerte dès 3 paires · Satisfait ou remboursé [À DÉFINIR : X] jours</p>",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "comparatif": {
+      "type": "alpoya-tableau",
+      "blocks": {
+        "comparatif-chaleur": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Chaleur",
+            "cell_2": "Peu chaud, surtout humide",
+            "cell_3": "Chaude",
+            "cell_4": "Chaud sans l'épaisseur"
+          }
+        },
+        "comparatif-humidite": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Humidité",
+            "cell_2": "Garde la transpiration",
+            "cell_3": "Correct",
+            "cell_4": "Pieds au sec"
+          }
+        },
+        "comparatif-peau": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Sur la peau",
+            "cell_2": "Ne gratte pas",
+            "cell_3": "Peut gratter",
+            "cell_4": "Ne gratte pas"
+          }
+        },
+        "comparatif-odeurs": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Odeurs",
+            "cell_2": "Les garde",
+            "cell_3": "Correct",
+            "cell_4": "Limite les odeurs"
+          }
+        }
+      },
+      "block_order": [
+        "comparatif-chaleur",
+        "comparatif-humidite",
+        "comparatif-peau",
+        "comparatif-odeurs"
+      ],
+      "settings": {
+        "heading": "La laine gratte. Le coton fait transpirer. L'alpaga, non.",
+        "heading_size": "h1",
+        "text": "",
+        "column_1": "",
+        "column_2": "Coton",
+        "column_3": "Laine classique",
+        "column_4": "Alpaga Alpoya",
+        "highlight_column": "4",
+        "footnote": "",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "matiere": {
+      "type": "image-with-text",
+      "blocks": {
+        "matiere-caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Notre matière",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "matiere-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "L'alpaga, une fibre naturelle",
+            "heading_size": "h1"
+          }
+        },
+        "matiere-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>L'alpaga est une fibre naturelle, douce et chaude. [CONDITIONNEL : origine de la fibre, à confirmer par le fournisseur]</p><p><strong>Composition :</strong> [À DÉFINIR : X % alpaga, Y % ...]</p>",
+            "text_style": "body"
+          }
+        },
+        "matiere-button": {
+          "type": "button",
+          "settings": {
+            "button_label": "En savoir plus sur notre matière",
+            "button_link": "/pages/notre-matiere",
+            "button_style_secondary": true
+          }
+        },
+        "matiere-photo": {
+          "type": "text",
+          "settings": {
+            "text": "<p>[PHOTO À VENIR : gros plan sur la maille de la chaussette ou sur la fibre d'alpaga]</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "matiere-caption",
+        "matiere-heading",
+        "matiere-text",
+        "matiere-button",
+        "matiere-photo"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "avis": {
+      "type": "rich-text",
+      "disabled": true,
+      "blocks": {
+        "avis-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ce qu'en disent nos clients",
+            "heading_size": "h1"
+          }
+        },
+        "avis-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>[AVIS À VENIR]</p>"
+          }
+        }
+      },
+      "block_order": [
+        "avis-heading",
+        "avis-text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "tailles": {
+      "type": "alpoya-tableau",
+      "blocks": {
+        "taille-1": {
+          "type": "row",
+          "settings": {
+            "cell_1": "[À DÉFINIR : taille]",
+            "cell_2": "[À DÉFINIR : pointures]",
+            "cell_3": "[À DÉFINIR : mollet en cm]",
+            "cell_4": ""
+          }
+        },
+        "taille-2": {
+          "type": "row",
+          "settings": {
+            "cell_1": "[À DÉFINIR : taille]",
+            "cell_2": "[À DÉFINIR : pointures]",
+            "cell_3": "[À DÉFINIR : mollet en cm]",
+            "cell_4": ""
+          }
+        },
+        "taille-3": {
+          "type": "row",
+          "settings": {
+            "cell_1": "[À DÉFINIR : taille]",
+            "cell_2": "[À DÉFINIR : pointures]",
+            "cell_3": "[À DÉFINIR : mollet en cm]",
+            "cell_4": ""
+          }
+        }
+      },
+      "block_order": [
+        "taille-1",
+        "taille-2",
+        "taille-3"
+      ],
+      "settings": {
+        "heading": "Trouvez votre taille",
+        "heading_size": "h1",
+        "text": "<p>Votre pointure et votre tour de mollet suffisent.</p>",
+        "column_1": "Taille",
+        "column_2": "Pointure",
+        "column_3": "Tour de mollet",
+        "column_4": "",
+        "highlight_column": "0",
+        "footnote": "<p>Entre deux tailles ? [À DÉFINIR : conseil selon les mesures du fournisseur]</p>",
+        "button_label": "Voir le guide des tailles",
+        "button_link": "/pages/guide-des-tailles",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "cadeau": {
+      "type": "image-with-text",
+      "blocks": {
+        "cadeau-caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Idée cadeau",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "cadeau-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Le cadeau pour celui qui a toujours froid aux pieds",
+            "heading_size": "h1"
+          }
+        },
+        "cadeau-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Livrées dans un emballage kraft, prêtes à offrir. Et si la taille ne va pas, l'échange est simple.</p><p>[À DÉFINIR : conditions d'échange]</p>",
+            "text_style": "body"
+          }
+        },
+        "cadeau-button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Offrir une paire",
+            "button_link": "/products/chaussettes-en-alpaga",
+            "button_style_secondary": false
+          }
+        },
+        "cadeau-photo": {
+          "type": "text",
+          "settings": {
+            "text": "<p>[PHOTO À VENIR : chaussettes Alpoya dans leur emballage kraft, prêtes à offrir]</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "cadeau-caption",
+        "cadeau-heading",
+        "cadeau-text",
+        "cadeau-button",
+        "cadeau-photo"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-3",
+        "color_scheme": "scheme-3",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "garanties": {
+      "type": "multicolumn",
+      "blocks": {
+        "garantie-remboursement": {
+          "type": "column",
+          "settings": {
+            "title": "Satisfait ou remboursé",
+            "text": "<p>[À DÉFINIR : X] jours pour changer d'avis.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "garantie-livraison": {
+          "type": "column",
+          "settings": {
+            "title": "Livraison offerte dès 3 paires",
+            "text": "<p>Délai de livraison : [À DÉFINIR : délais réels].</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "garantie-retours": {
+          "type": "column",
+          "settings": {
+            "title": "Retours",
+            "text": "<p>[CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p><p>Vous disposez de 14 jours pour vous rétracter.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "garantie-contact": {
+          "type": "column",
+          "settings": {
+            "title": "Une question ?",
+            "text": "<p>Écrivez-nous : [À DÉFINIR : e-mail du service client]. Réponse sous [À DÉFINIR : délai].</p>",
+            "link_label": "Nous contacter",
+            "link": "/pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "garantie-remboursement",
+        "garantie-livraison",
+        "garantie-retours",
+        "garantie-contact"
+      ],
+      "settings": {
+        "title": "Achetez l'esprit tranquille",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "faq-fines": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Ne sont-elles pas trop fines ?",
+            "icon": "none",
+            "row_content": "<p>[À DÉFINIR : épaisseur et renforts, après le test des échantillons]</p>"
+          }
+        },
+        "faq-duree": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Combien de temps durent-elles ?",
+            "icon": "none",
+            "row_content": "<p>[À DÉFINIR : durée de vie et renforts du talon et de la pointe, après le test des échantillons]</p>"
+          }
+        },
+        "faq-lavage": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Comment les laver ?",
+            "icon": "none",
+            "row_content": "<p>[À DÉFINIR : entretien selon l'étiquette du fournisseur]</p>"
+          }
+        },
+        "faq-taille": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Et si la taille ne va pas ?",
+            "icon": "none",
+            "row_content": "<p>Notre guide des tailles indique la pointure et le tour de mollet. [À DÉFINIR : conditions d'échange]</p>"
+          }
+        },
+        "faq-melange": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Puis-je mélanger les couleurs et les tailles dans un pack ?",
+            "icon": "none",
+            "row_content": "<p>Oui. Ajoutez au panier les couleurs et les tailles de votre choix : la remise s'applique automatiquement dès 3 paires, puis dès 6 paires. [À DÉFINIR : montant des remises]</p>"
+          }
+        },
+        "faq-fabrication": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Où sont-elles fabriquées ?",
+            "icon": "none",
+            "row_content": "<p>Nos chaussettes sont fabriquées en Chine par notre fournisseur. Leur composition exacte est indiquée sur la fiche produit.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-fines",
+        "faq-duree",
+        "faq-lavage",
+        "faq-taille",
+        "faq-melange",
+        "faq-fabrication"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Vos questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
         "padding_bottom": 36
       }
     }
   },
   "order": [
-    "image_banner",
-    "featured_collection"
+    "hero",
+    "benefices",
+    "packs",
+    "comparatif",
+    "matiere",
+    "avis",
+    "tailles",
+    "cadeau",
+    "garanties",
+    "faq"
   ]
 }

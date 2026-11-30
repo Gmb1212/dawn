@@ -1,0 +1,73 @@
+/* Alpoya : tableau simple. Couleurs issues de la palette validée (guideline §3). */
+.alpoya-tableau__heading {
+  margin: 0 0 1.5rem;
+  text-align: center;
+}
+
+.alpoya-tableau__intro,
+.alpoya-tableau__footnote {
+  max-width: 64rem;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.alpoya-tableau__footnote {
+  margin: 2.4rem auto 0;
+}
+
+/* Sur mobile, le tableau défile horizontalement dans son cadre. */
+.alpoya-tableau__frame {
+  max-width: 90rem;
+  margin: 0 auto;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 0.1rem solid #d8c5ab;
+  background-color: #ffffff;
+}
+
+.alpoya-tableau__frame:focus-visible {
+  outline: 0.2rem solid rgb(var(--color-foreground));
+  outline-offset: 0.2rem;
+}
+
+.alpoya-tableau__table {
+  width: 100%;
+  min-width: 52rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+  color: rgb(var(--color-foreground));
+}
+
+.alpoya-tableau__table th,
+.alpoya-tableau__table td {
+  padding: 1.4rem 1.6rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 0.1rem solid #d8c5ab;
+  line-height: 1.5;
+}
+
+.alpoya-tableau__table thead th {
+  font-weight: 700;
+  border-bottom-width: 0.2rem;
+}
+
+.alpoya-tableau__table tbody th {
+  font-weight: 700;
+}
+
+.alpoya-tableau__table tbody tr:last-child th,
+.alpoya-tableau__table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Colonne mise en avant (ex. alpaga Alpoya) : fond beige alpaga, texte en gras. */
+.alpoya-tableau__table .alpoya-tableau__cell--highlight {
+  background-color: rgba(216, 197, 171, 0.35);
+  font-weight: 700;
+}
+
+.alpoya-tableau__actions {
+  margin-top: 3rem;
+  text-align: center;
+}

@@ -77,6 +77,74 @@ Uniquement de **vraies photos des vraies chaussettes**. Images IA : inspiration 
 - **Placeholders** `[À DÉFINIR : ...]` : uniquement sur le thème en développement (`dawn/main`, brouillon). Ils ne doivent jamais apparaître sur un thème publié.
 - **Chaussettes** : conserver leur design d'origine (double losange sur la jambe, rayures sur la pointe). **Pas de logo Alpoya sur le produit** pour l'instant.
 
+## 5 bis. Structure du site VALIDÉE (30/11/2026)
+
+Structure inspirée de l'**organisation** du concurrent Olive & Jet (oliveandjet.com), adaptée au guideline. Ne jamais reprendre leurs textes, images, design ou chiffres. Le guideline l'emporte toujours sur Olive & Jet. Paul a validé toute la structure ci-dessous, y compris les propositions.
+
+### Exclu volontairement (contraire au guideline)
+
+Promo permanente dans la barre d'annonce · chiffres non prouvés (« 3× plus chaud », nombres d'avis, paires vendues) · mention d'origine du pays du concurrent · sélecteur de pays / devises · bloc « Vous aimerez aussi » · offres « 2+1 » / « 4+4 » (les packs Alpoya sont 1 / 3 / 6).
+
+### Site monoproduit : pages et adresses
+
+| Page | Adresse (handle à utiliser dans Shopify) | Remarque |
+|---|---|---|
+| Accueil | `/` | |
+| Fiche produit unique « Chaussettes en alpaga » | `/products/chaussettes-en-alpaga` | Couleurs noir / gris chiné |
+| Idées cadeaux | `/pages/idees-cadeaux` | |
+| Notre matière | `/pages/notre-matiere` | |
+| Guide des tailles | `/pages/guide-des-tailles` | |
+| Contact | `/pages/contact` | |
+| FAQ complète | `/pages/faq` | |
+| Avis clients | `/pages/avis` | Masquée tant qu'il n'y a pas de vrais avis |
+| Panier | `/cart` | Tiroir latéral |
+| Pages légales | Politiques Shopify | Mentions légales, CGV, retours et remboursements, confidentialité |
+
+Pas de page « Tous les produits » : le menu « Chaussettes » mène directement à la fiche produit. Pas de page « À propos » pour l'instant.
+
+### Packs (décision du 30/11/2026)
+
+- **Un seul produit**, 2 options seulement : **Couleur** (noir, gris chiné) et **Taille**. Le stock est suivi par paire (une variante = une couleur + une taille).
+- **Pas d'option « Pack »** : elle créerait des stocks séparés sans rapport avec les vraies paires.
+- Les packs 3 et 6 paires sont des **remises automatiques Shopify** « dès 3 paires » et « dès 6 paires » (montants **[À DÉFINIR]**). Mélange libre des couleurs et tailles dans le panier.
+- Le sélecteur « 1 / 3 / 6 paires » de la fiche produit règle la quantité. Les liens vers la fiche peuvent passer `?pack=1`, `?pack=3` ou `?pack=6`.
+- Livraison offerte dès 3 paires (réglage d'expédition Shopify, fait par Paul).
+
+### En-tête et menu
+
+- Barre d'annonce vert forêt : « Livraison offerte dès 3 paires » · « Retours simples en France » (CONDITIONNEL) · « Satisfait ou remboursé [X] jours ».
+- Menu principal (`main-menu`, à remplir par Paul dans Shopify) : Chaussettes · Idées cadeaux · Notre matière · Guide des tailles. Le contact est dans le pied de page et la FAQ.
+- Logo, recherche, compte, panier. Mobile : logo centré, menu burger.
+
+### Page d'accueil (ordre)
+
+1. Barre d'annonce · 2. En-tête · 3. Bannière principale (texte à gauche, photo à droite ; image propre au mobile) · 4. Bandeau 4 bénéfices · 5. Packs 1 / 3 « Recommandé » / 6 avec prix par paire · 6. Comparatif coton / laine / alpaga (qualitatif, aucun chiffre) · 7. Notre matière (composition exacte) · 8. Avis (masqué sans vrais avis) · 9. Guide des tailles (résumé) · 10. Section cadeau (vert forêt) · 11. Garanties et service client · 12. FAQ (4 à 6 questions) · 13. Pied de page (anthracite).
+
+### Fiche produit (ordre)
+
+**Haut de page :** galerie de vraies photos (portées, à plat, motif, épaisseur, emballage) · titre (+ note seulement avec de vrais avis) · prix (TTC ou « TVA non applicable, art. 293 B du CGI » selon le statut, CONDITIONNEL) · 3 bénéfices courts en puces · sélecteur de pack 1 / 3 / 6 avec prix par paire et « Livraison offerte dès 3 paires » · couleur · taille avec la pointure française sur chaque bouton + lien « Guide des tailles (pointure + mollet) » ouvrant une fenêtre · bouton argile « Ajouter au panier » · sous le bouton : délai de livraison réel puis 4 icônes (composition, garantie, retours, livraison offerte).
+
+**Accordéons :** Composition et détails (% exact + explication honnête du mélange de fibres) · Guide des tailles complet · Livraison et retours · Entretien · « Comment composer mon pack ? ».
+
+**Sous la fiche :** Notre matière (court) · Comparatif matières · Bandeau de réassurance · Avis vérifiés (masqué) · FAQ des objections (épaisseur, durée de vie, taille, peau sensible) · Bloc cadeau · **barre « Ajouter au panier » fixe en bas de l'écran sur mobile**.
+
+### Panier
+
+Tiroir latéral · message de progression « Plus que X paire(s) pour la livraison offerte » · sous le bouton de commande : garantie, retours, moyens de paiement (quand les paiements seront actifs) · pas de produits suggérés (plus tard éventuellement : « passer au pack 3 »).
+
+### FAQ
+
+Questions du guideline : Trop fines ? · Durée de vie ? · Lavage ? · Et si la taille ne va pas ?
+Ajoutées : Mélanger couleurs et tailles dans un pack ? · Alpaga ou mérinos ? · Comment fonctionne la garantie ? · D'où vient la fibre ? (CONDITIONNEL) · **Où sont-elles fabriquées ?** Réponse VALIDÉE, courte et honnête : « Nos chaussettes sont fabriquées en Chine par notre fournisseur. Leur composition exacte est indiquée sur la fiche produit. »
+
+### Pied de page
+
+Fond anthracite, logo ivoire et signature · colonne Navigation · colonne Aide (contact, suivi de commande) · liens légaux (politiques Shopify) · inscription à la newsletter · identité de l'entreprise et SIRET [À DÉFINIR] · icônes de paiement une fois les paiements activés.
+
+### Mobile et ordinateur
+
+Mobile d'abord : image de bannière propre au mobile, logo centré, accordéons, barre d'achat fixe en bas, tableaux qui défilent dans leur cadre, aucune fenêtre surgissante à l'arrivée. Ordinateur : contenu limité à 1200 px, bannière en 2 colonnes, packs sur 3 colonnes avec le pack 3 encadré en argile.
+
 ## 6. Écarts connus entre le thème et le guideline (à corriger plus tard, sur demande)
 
 Relevés le 30/11/2026, **non corrigés** :
@@ -87,6 +155,8 @@ Relevés le 30/11/2026, **non corrigés** :
 4. Tailles : texte courant à 15 px (mobile) / 16 px (ordinateur) avec `body_scale` 100 % (< 17 px). H2 ordinateur et H1 mobile à 40 px, au-dessus des tailles visées, et le réglage ne descend pas sous 100 %.
 5. Lora italique et DM Sans gras ne sont pas chargées par Dawn : ajout de code nécessaire.
 6. À créer sur mesure (non natif dans Dawn) : cartes de packs 1/3/6 avec « Recommandé » et prix par paire, tableau comparatif, tableau des tailles, barre « Ajouter au panier » fixe sur mobile.
+   - Fait (page d'accueil) : sections `alpoya-packs` (cartes de packs) et `alpoya-tableau` (tableau réutilisable : comparatif, tailles). Réutiliser ces sections plutôt que d'en créer d'autres.
+   - Modification de Dawn : `image-with-text` accepte 2 blocs de texte au lieu d'un.
 
 ## 7. Informations encore manquantes (placeholders)
 
