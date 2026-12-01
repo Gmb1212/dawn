@@ -147,13 +147,13 @@ Mobile d'abord : image de bannière propre au mobile, logo centré, accordéons,
 
 ## 6. Écarts connus entre le thème et le guideline (à corriger plus tard, sur demande)
 
-Relevés le 30/11/2026, **non corrigés** :
+Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`, chargé dans `layout/theme.liquid`, + réglages) :
 
-1. Cartes produit en beige (schéma 2) alors que le guideline les veut blanches.
-2. Tous les boutons principaux des schémas de couleurs sont en argile, y compris les boutons hors achat ; le schéma 5 utilise l'argile en fond décoratif.
-3. Titres : Dawn utilise la même couleur pour le texte et les titres ; des titres en vert forêt demandent une règle CSS.
-4. Tailles : texte courant à 15 px (mobile) / 16 px (ordinateur) avec `body_scale` 100 % (< 17 px). H2 ordinateur et H1 mobile à 40 px, au-dessus des tailles visées, et le réglage ne descend pas sous 100 %.
-5. Lora italique et DM Sans gras ne sont pas chargées par Dawn : ajout de code nécessaire.
+1. ~~Cartes produit en beige~~ → schéma 5 transformé en **Blanc** (fond #FFFFFF) et utilisé pour les cartes produit, collection et blog.
+2. ~~Schéma 5 en argile décoratif~~ → corrigé (voir 1). **Reste à faire :** les boutons principaux hors achat (formulaire de contact, page 404) sont encore en argile : à passer en contour vert forêt quand on construira la page Contact.
+3. ~~Titres en anthracite~~ → titres en **vert forêt** sur les fonds clairs (schémas 1, 2, 5), couleur du texte sur les fonds sombres (3, 4).
+4. ~~Tailles~~ → « Taille du texte » à 115 % (texte courant 17 px mobile / 18 px ordinateur). Titres : H1 34 / 52 px, H2 27 / 34 px. Les titres de section utilisent la taille « h2 » ; seules les bannières principales gardent « h1 ».
+5. ~~Lora italique et DM Sans gras~~ → Lora italique chargée pour les sur-titres (`subtitle`). DM Sans gras était déjà chargé par Dawn : boutons et prix en gras, prix ~22 px sur la fiche produit.
 6. À créer sur mesure (non natif dans Dawn) : cartes de packs 1/3/6 avec « Recommandé » et prix par paire, tableau comparatif, tableau des tailles, barre « Ajouter au panier » fixe sur mobile.
    - Fait (page d'accueil) : sections `alpoya-packs` (cartes de packs) et `alpoya-tableau` (tableau réutilisable : comparatif, tailles). Réutiliser ces sections plutôt que d'en créer d'autres.
    - Modification de Dawn : `image-with-text` accepte 2 blocs de texte au lieu d'un.

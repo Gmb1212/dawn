@@ -101,7 +101,7 @@
       ],
       "settings": {
         "title": "Ce que l'alpaga change pour vos pieds",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "image_width": "third",
         "image_ratio": "adapt",
         "columns_desktop": 3,
@@ -123,7 +123,7 @@
           "type": "heading",
           "settings": {
             "heading": "Notre composition, sans détour",
-            "heading_size": "h1"
+            "heading_size": "h2"
           }
         },
         "rich-text": {
@@ -153,7 +153,7 @@
           "type": "heading",
           "settings": {
             "heading": "D'où vient la fibre ?",
-            "heading_size": "h1"
+            "heading_size": "h2"
           }
         },
         "origine-text": {
@@ -239,7 +239,7 @@
       ],
       "settings": {
         "heading": "La laine gratte. Le coton fait transpirer. L'alpaga, non.",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "text": "",
         "column_1": "",
         "column_2": "Coton",
@@ -299,7 +299,7 @@
       "settings": {
         "caption": "",
         "heading": "Vos questions sur la matière",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "heading_alignment": "center",
         "layout": "none",
         "container_color_scheme": "scheme-1",
@@ -318,7 +318,7 @@
           "type": "heading",
           "settings": {
             "heading": "Envie d'essayer ?",
-            "heading_size": "h1"
+            "heading_size": "h2"
           }
         },
         "cta-text": {

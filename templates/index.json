@@ -120,7 +120,7 @@
       ],
       "settings": {
         "title": "",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "image_width": "third",
         "image_ratio": "adapt",
         "columns_desktop": 4,
@@ -185,7 +185,7 @@
       ],
       "settings": {
         "heading": "Nos chaussettes en alpaga",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "text": "<p>Noir ou gris chiné : vous choisissez la couleur et la taille sur la page du produit. Vous pouvez mélanger les couleurs et les tailles dans un pack.</p>",
         "footnote": "<p>Livraison offerte dès 3 paires · Satisfait ou remboursé [À DÉFINIR : X] jours</p>",
         "color_scheme": "scheme-1",
@@ -241,7 +241,7 @@
       ],
       "settings": {
         "heading": "La laine gratte. Le coton fait transpirer. L'alpaga, non.",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "text": "",
         "column_1": "",
         "column_2": "Coton",
@@ -271,7 +271,7 @@
           "type": "heading",
           "settings": {
             "heading": "L'alpaga, une fibre naturelle",
-            "heading_size": "h1"
+            "heading_size": "h2"
           }
         },
         "matiere-text": {
@@ -327,7 +327,7 @@
           "type": "heading",
           "settings": {
             "heading": "Ce qu'en disent nos clients",
-            "heading_size": "h1"
+            "heading_size": "h2"
           }
         },
         "avis-text": {
@@ -388,7 +388,7 @@
       ],
       "settings": {
         "heading": "Trouvez votre taille",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "text": "<p>Votre pointure et votre tour de mollet suffisent.</p>",
         "column_1": "Taille",
         "column_2": "Pointure",
@@ -418,7 +418,7 @@
           "type": "heading",
           "settings": {
             "heading": "Le cadeau pour celui qui a toujours froid aux pieds",
-            "heading_size": "h1"
+            "heading_size": "h2"
           }
         },
         "cadeau-text": {
@@ -514,7 +514,7 @@
       ],
       "settings": {
         "title": "Achetez l'esprit tranquille",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "image_width": "third",
         "image_ratio": "adapt",
         "columns_desktop": 4,
@@ -592,7 +592,7 @@
       "settings": {
         "caption": "",
         "heading": "Vos questions",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "heading_alignment": "center",
         "layout": "none",
         "container_color_scheme": "scheme-1",

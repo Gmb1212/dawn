@@ -1,0 +1,88 @@
+/*
+  Alpoya : réglages de style du guideline (§3 Couleurs, §4 Polices et tailles).
+  Chargé après base.css dans layout/theme.liquid.
+  Les tailles sont écrites en px réels : Dawn agrandit les « rem » avec le réglage « Taille du texte »,
+  et les titres sont compensés par --font-heading-scale.
+*/
+
+/* 1. Titres en vert forêt #263E34 sur les fonds clairs ; couleur du texte (ivoire) sur les fonds sombres. */
+:root,
+.color-scheme-1,
+.color-scheme-2,
+.color-scheme-5 {
+  --alpoya-heading: 38, 62, 52;
+}
+
+.color-scheme-3,
+.color-scheme-4 {
+  --alpoya-heading: var(--color-foreground);
+}
+
+h1,
+h2,
+h3,
+h4,
+.h0,
+.h1,
+.h2,
+.h3,
+.h4 {
+  color: rgb(var(--alpoya-heading, var(--color-foreground)));
+}
+
+/* 2. Tailles des titres (guideline §4).
+      H1 : 34 px mobile / 52 px ordinateur. H2 : 27 px mobile / 34 px ordinateur. */
+h1,
+.h1 {
+  font-size: calc(var(--font-heading-scale) * 3.4rem);
+}
+
+h2,
+.h2 {
+  font-size: calc(var(--font-heading-scale) * 2.7rem);
+}
+
+@media screen and (min-width: 750px) {
+  h1,
+  .h1 {
+    font-size: calc(var(--font-heading-scale) * 5.2rem);
+  }
+
+  h2,
+  .h2 {
+    font-size: calc(var(--font-heading-scale) * 3.4rem);
+  }
+}
+
+/* 3. Sur-titres et signatures : Lora italique (~20-22 px). */
+.image-with-text__text--caption.subtitle,
+.rich-text__caption.subtitle {
+  font-family: var(--font-heading-family);
+  font-style: italic;
+  font-weight: var(--font-heading-weight);
+  font-size: calc(var(--font-heading-scale) * 2rem);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+@media screen and (min-width: 750px) {
+  .image-with-text__text--caption.subtitle,
+  .rich-text__caption.subtitle {
+    font-size: calc(var(--font-heading-scale) * 2.2rem);
+  }
+}
+
+/* 4. Boutons : DM Sans gras 700. */
+.button,
+.shopify-payment-button__button--unbranded {
+  font-weight: 700;
+}
+
+/* 5. Prix : DM Sans gras ; ~22 px sur la fiche produit. */
+.price-item {
+  font-weight: 700;
+}
+
+.product__info-container .price .price-item {
+  font-size: calc(2.2rem / var(--font-body-scale));
+}
