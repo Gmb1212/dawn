@@ -1,0 +1,232 @@
+{
+  "sections": {
+    "hero": {
+      "type": "image-with-text",
+      "blocks": {
+        "hero-caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Idées cadeaux",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "hero-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Le cadeau pour celui qui a toujours froid aux pieds",
+            "heading_size": "h1"
+          }
+        },
+        "hero-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Un cadeau utile, qu'on porte tout l'hiver.</p><p>Livrées dans un emballage kraft, prêtes à offrir.</p>",
+            "text_style": "body"
+          }
+        },
+        "hero-button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Offrir une paire",
+            "button_link": "/products/chaussettes-en-alpaga",
+            "button_style_secondary": false
+          }
+        },
+        "hero-photo": {
+          "type": "text",
+          "settings": {
+            "text": "<p>[PHOTO À VENIR : chaussettes Alpoya dans leur emballage kraft, prêtes à offrir]</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "hero-caption",
+        "hero-heading",
+        "hero-text",
+        "hero-button",
+        "hero-photo"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-3",
+        "color_scheme": "scheme-3",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "pourquoi": {
+      "type": "multicolumn",
+      "blocks": {
+        "col-1": {
+          "type": "column",
+          "settings": {
+            "title": "Utile tous les jours",
+            "text": "<p>Des chaussettes chaudes qui ne grattent pas, portées tout l'hiver.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "col-2": {
+          "type": "column",
+          "settings": {
+            "title": "Prêt à offrir",
+            "text": "<p>Livrées dans un emballage kraft.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "col-3": {
+          "type": "column",
+          "settings": {
+            "title": "La taille ne va pas ?",
+            "text": "<p>L'échange est simple. [À DÉFINIR : conditions d'échange]</p>",
+            "link_label": "Voir le guide des tailles",
+            "link": "/pages/guide-des-tailles"
+          }
+        }
+      },
+      "block_order": [
+        "col-1",
+        "col-2",
+        "col-3"
+      ],
+      "settings": {
+        "title": "Pourquoi c'est un bon cadeau",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "packs": {
+      "type": "alpoya-packs",
+      "blocks": {
+        "pack-1": {
+          "type": "pack",
+          "settings": {
+            "title": "1 paire",
+            "badge": "",
+            "highlight": false,
+            "price": "[À DÉFINIR : prix]",
+            "price_per_pair": "",
+            "note": "Pour un petit cadeau",
+            "button_label": "Offrir 1 paire",
+            "button_link": "/products/chaussettes-en-alpaga?pack=1"
+          }
+        },
+        "pack-3": {
+          "type": "pack",
+          "settings": {
+            "title": "Pack 3 paires",
+            "badge": "Recommandé",
+            "highlight": true,
+            "price": "[À DÉFINIR : prix]",
+            "price_per_pair": "soit [À DÉFINIR : prix] la paire",
+            "note": "Livraison offerte",
+            "button_label": "Offrir 3 paires",
+            "button_link": "/products/chaussettes-en-alpaga?pack=3"
+          }
+        },
+        "pack-6": {
+          "type": "pack",
+          "settings": {
+            "title": "Pack 6 paires",
+            "badge": "",
+            "highlight": false,
+            "price": "[À DÉFINIR : prix]",
+            "price_per_pair": "soit [À DÉFINIR : prix] la paire",
+            "note": "Livraison offerte",
+            "button_label": "Offrir 6 paires",
+            "button_link": "/products/chaussettes-en-alpaga?pack=6"
+          }
+        }
+      },
+      "block_order": [
+        "pack-1",
+        "pack-3",
+        "pack-6"
+      ],
+      "settings": {
+        "heading": "Combien de paires offrir ?",
+        "heading_size": "h1",
+        "text": "<p>Vous pouvez mélanger les couleurs et les tailles dans un pack.</p>",
+        "footnote": "<p>Livraison offerte dès 3 paires · Satisfait ou remboursé [À DÉFINIR : X] jours</p>",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "faq-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Je ne connais pas sa pointure",
+            "icon": "none",
+            "row_content": "<p>Regardez discrètement la pointure de ses chaussures habituelles, puis aidez-vous de notre <a href=\"/pages/guide-des-tailles\" title=\"Guide des tailles\">guide des tailles</a>.</p>"
+          }
+        },
+        "faq-2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Et si la taille ne va pas ?",
+            "icon": "none",
+            "row_content": "<p>[À DÉFINIR : conditions d'échange]</p>"
+          }
+        },
+        "faq-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Où sont-elles fabriquées ?",
+            "icon": "none",
+            "row_content": "<p>Nos chaussettes sont fabriquées en Chine par notre fournisseur. Leur composition exacte est indiquée sur la fiche produit.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2",
+        "faq-3"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Vos questions sur le cadeau",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "pourquoi",
+    "packs",
+    "faq"
+  ]
+}

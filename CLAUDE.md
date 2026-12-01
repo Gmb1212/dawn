@@ -159,6 +159,14 @@ Relevés le 30/11/2026, **non corrigés** :
    - Modification de Dawn : `image-with-text` accepte 2 blocs de texte au lieu d'un.
    - Fait (fiche produit) : bloc `alpoya_pack_selector` ajouté à `main-product` (snippet `alpoya-pack-selector`, réglages « Remise dès 3 / 6 paires » en %, 0 = placeholder) et section `alpoya-sticky-atc` (barre d'achat fixe sur mobile).
 
+## 6 bis. État de la boutique Shopify (01/12/2026)
+
+- Produit `chaussettes-en-alpaga` créé (statut Actif ; la boutique reste protégée par mot de passe). Options : **Couleur** (Noir, Gris chiné) et **Taille** (S · 35-38, M · 39-42, L · 43-46).
+- **PROVISOIRE, à corriger avant l'ouverture :** prix 34,90 € (le prix reste [À DÉFINIR]), tailles et pointures (à confirmer avec le fournisseur), stock de 10 par variante (tests).
+- Menu principal : Chaussettes · Idées cadeaux · Notre matière · Guide des tailles.
+- Prix affiché au format français « 34,90 € » (format de devise Shopify modifié par Paul + code « EUR » masqué dans le thème).
+- Modèles de page créés : `page.notre-matiere`, `page.guide-des-tailles`, `page.idees-cadeaux`. Le **tableau du guide des tailles est dans le texte de la page Shopify** (modèle : `docs/contenu-pages/guide-des-tailles.html`) : il s'affiche sur la page, dans la fenêtre « Guide des tailles » et dans l'accordéon de la fiche produit.
+
 ## 7. Informations encore manquantes (placeholders)
 
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · durée de la garantie · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mentions légales, CGV, mention TVA.
