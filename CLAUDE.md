@@ -157,6 +157,7 @@ Relevés le 30/11/2026, **non corrigés** :
 6. À créer sur mesure (non natif dans Dawn) : cartes de packs 1/3/6 avec « Recommandé » et prix par paire, tableau comparatif, tableau des tailles, barre « Ajouter au panier » fixe sur mobile.
    - Fait (page d'accueil) : sections `alpoya-packs` (cartes de packs) et `alpoya-tableau` (tableau réutilisable : comparatif, tailles). Réutiliser ces sections plutôt que d'en créer d'autres.
    - Modification de Dawn : `image-with-text` accepte 2 blocs de texte au lieu d'un.
+   - Fait (fiche produit) : bloc `alpoya_pack_selector` ajouté à `main-product` (snippet `alpoya-pack-selector`, réglages « Remise dès 3 / 6 paires » en %, 0 = placeholder) et section `alpoya-sticky-atc` (barre d'achat fixe sur mobile).
 
 ## 7. Informations encore manquantes (placeholders)
 

@@ -1,0 +1,48 @@
+/* Alpoya : barre d'achat fixe sur mobile. */
+.alpoya-sticky-atc {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  padding: 1rem 1.5rem calc(1rem + env(safe-area-inset-bottom));
+  border-top: 0.1rem solid #d8c5ab;
+  box-shadow: 0 -0.2rem 1rem rgba(37, 40, 37, 0.1);
+}
+
+.alpoya-sticky-atc[hidden] {
+  display: none;
+}
+
+.alpoya-sticky-atc__inner {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.alpoya-sticky-atc__title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.alpoya-sticky-atc__button {
+  flex: 0 0 auto;
+  min-height: 4.8rem;
+  font-weight: 700;
+}
+
+/* La barre ne doit pas cacher le bas de la page. */
+body.alpoya-sticky-atc-visible {
+  padding-bottom: 7rem;
+}
+
+@media screen and (min-width: 750px) {
+  .alpoya-sticky-atc {
+    display: none !important;
+  }
+}
