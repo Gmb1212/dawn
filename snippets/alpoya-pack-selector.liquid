@@ -48,24 +48,29 @@
             {% endif %}
           >
           <label class="alpoya-pack__label" for="{{ input_id }}">
-            {%- if qty == 3 -%}
-              <span class="alpoya-pack__badge">Recommandé</span>
-            {%- endif -%}
-            <span class="alpoya-pack__title">
-              {%- if qty == 1 -%}1 paire{%- else -%}{{ qty }} paires{%- endif -%}
-            </span>
-            <span class="alpoya-pack__price">
-              {%- if qty == 1 -%}
-                {{ unit_price | money }} la paire
-              {%- elsif remise > 0 -%}
-                soit {{ per_pair | money }} la paire
-              {%- else -%}
-                soit [À DÉFINIR : prix] la paire
+            <span class="alpoya-pack__main">
+              <span class="alpoya-pack__title">
+                {%- if qty == 1 -%}1 paire{%- else -%}{{ qty }} paires{%- endif -%}
+              </span>
+              {%- if qty == 3 -%}
+                <span class="alpoya-pack__badge">Recommandé</span>
+              {%- endif -%}
+              {%- if qty > 1 -%}
+                <span class="alpoya-pack__note">Livraison offerte</span>
               {%- endif -%}
             </span>
-            {%- if qty > 1 -%}
-              <span class="alpoya-pack__note">Livraison offerte</span>
-            {%- endif -%}
+            <span class="alpoya-pack__price">
+              <span class="alpoya-pack__amount">
+                {%- if qty == 1 -%}
+                  {{ unit_price | money }}
+                {%- elsif remise > 0 -%}
+                  {{ per_pair | money }}
+                {%- else -%}
+                  [À DÉFINIR : prix]
+                {%- endif -%}
+              </span>
+              <span class="alpoya-pack__per">la paire</span>
+            </span>
           </label>
         </div>
       {%- endfor -%}

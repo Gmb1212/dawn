@@ -1,4 +1,5 @@
-/* Alpoya : sélecteur de pack 1 / 3 / 6 paires (fiche produit). Palette validée (guideline §3). */
+/* Alpoya : sélecteur de pack 1 / 3 / 6 paires (fiche produit). Palette validée (guideline §3).
+   Une ligne par pack : nom et mentions à gauche, prix par paire à droite. */
 .alpoya-pack {
   display: block;
   margin: 1.6rem 0 0.8rem;
@@ -11,46 +12,64 @@
 }
 
 .alpoya-pack__legend {
-  margin-bottom: 1.2rem;
+  margin-bottom: 1rem;
   padding: 0;
 }
 
 .alpoya-pack__options {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  padding-top: 1rem; /* place pour l'étiquette « Recommandé » */
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
 }
 
 .alpoya-pack__option {
-  position: relative;
   display: flex;
 }
 
 .alpoya-pack__label {
-  position: relative;
   display: flex;
   flex: 1;
-  flex-direction: column;
   align-items: center;
-  gap: 0.4rem;
-  min-height: 4.4rem;
-  padding: 1.6rem 0.8rem 1.2rem;
-  text-align: center;
-  line-height: 1.3;
+  justify-content: space-between;
+  gap: 1.2rem;
+  min-height: 4.8rem;
+  padding: 1rem 1.4rem 1rem 4.4rem;
+  position: relative;
   cursor: pointer;
+  line-height: 1.3;
   background-color: #ffffff;
   color: rgb(var(--color-foreground));
   border: 0.1rem solid #d8c5ab;
 }
 
-.alpoya-pack__option--highlight .alpoya-pack__label {
-  border-color: rgb(var(--color-button));
+/* Rond de sélection, à gauche de chaque ligne. */
+.alpoya-pack__label::before {
+  content: '';
+  position: absolute;
+  left: 1.4rem;
+  top: 50%;
+  width: 1.8rem;
+  height: 1.8rem;
+  transform: translateY(-50%);
+  border: 0.15rem solid rgba(var(--color-foreground), 0.6);
+  border-radius: 50%;
+  background-color: #ffffff;
 }
 
 .alpoya-pack__input:checked + .alpoya-pack__label {
   border: 0.2rem solid rgb(var(--color-button));
-  box-shadow: inset 0 0 0 0.1rem rgb(var(--color-button));
+  padding: calc(1rem - 0.1rem) calc(1.4rem - 0.1rem) calc(1rem - 0.1rem) calc(4.4rem - 0.1rem);
+}
+
+.alpoya-pack__input:checked + .alpoya-pack__label::before {
+  left: calc(1.4rem - 0.1rem);
+  border-color: rgb(var(--color-button));
+  box-shadow: inset 0 0 0 0.35rem #ffffff;
+  background-color: rgb(var(--color-button));
+}
+
+.alpoya-pack__option--highlight .alpoya-pack__label {
+  border-color: rgb(var(--color-button));
 }
 
 .alpoya-pack__input:focus-visible + .alpoya-pack__label {
@@ -58,12 +77,21 @@
   outline-offset: 0.3rem;
 }
 
+.alpoya-pack__main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.8rem;
+}
+
+.alpoya-pack__title {
+  font-weight: 700;
+}
+
 .alpoya-pack__badge {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  padding: 0.2rem 0.8rem;
+  padding: 0.1rem 0.8rem;
   background-color: rgb(var(--color-button));
   color: rgb(var(--color-button-text));
   font-size: 1.2rem;
@@ -71,18 +99,27 @@
   white-space: nowrap;
 }
 
-.alpoya-pack__title {
-  font-weight: 700;
-  font-size: 1.6rem;
+.alpoya-pack__note {
+  flex-basis: 100%;
+  font-size: 1.3rem;
+  white-space: nowrap;
 }
 
-.alpoya-pack__price,
-.alpoya-pack__note {
-  font-size: 1.4rem;
+.alpoya-pack__price {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
 }
 
-.alpoya-pack__note {
+.alpoya-pack__amount {
   font-weight: 700;
+  white-space: nowrap;
+}
+
+.alpoya-pack__per {
+  font-size: 1.3rem;
 }
 
 .alpoya-pack__help {
