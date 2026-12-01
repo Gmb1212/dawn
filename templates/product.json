@@ -213,7 +213,7 @@
         "matiere-photo": {
           "type": "text",
           "settings": {
-            "text": "<p>[PHOTO À VENIR : gros plan sur la maille de la chaussette et son épaisseur]</p>",
+            "text": "<p>[IMAGE PROVISOIRE (IA) : à remplacer par une vraie photo avant la publication]</p>",
             "text_style": "body"
           }
         }
@@ -226,7 +226,7 @@
         "matiere-photo"
       ],
       "settings": {
-        "height": "adapt",
+        "height": "medium",
         "desktop_image_width": "medium",
         "layout": "image_first",
         "image_behavior": "none",
@@ -237,7 +237,8 @@
         "section_color_scheme": "scheme-1",
         "color_scheme": "scheme-1",
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 36,
+        "image": "shopify://shop_images/chaussettes_premium_web.webp"
       }
     },
     "comparatif": {
@@ -490,7 +491,7 @@
         "cadeau-photo": {
           "type": "text",
           "settings": {
-            "text": "<p>[PHOTO À VENIR : chaussettes Alpoya dans leur emballage kraft, prêtes à offrir]</p>",
+            "text": "<p>[IMAGE PROVISOIRE (IA) : à remplacer par une vraie photo avant la publication]</p>",
             "text_style": "body"
           }
         }
@@ -503,7 +504,7 @@
         "cadeau-photo"
       ],
       "settings": {
-        "height": "adapt",
+        "height": "medium",
         "desktop_image_width": "medium",
         "layout": "image_first",
         "image_behavior": "none",
@@ -514,7 +515,8 @@
         "section_color_scheme": "scheme-3",
         "color_scheme": "scheme-3",
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 36,
+        "image": "shopify://shop_images/photo_premium_web_1.webp"
       }
     },
     "barre-achat-mobile": {
