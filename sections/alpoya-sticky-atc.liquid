@@ -1,0 +1,92 @@
+{% comment %}
+  Alpoya : barre « Ajouter au panier » fixe en bas de l'écran sur mobile (fiche produit).
+  Elle apparaît quand le bouton d'achat principal n'est plus visible, et clique simplement
+  sur ce bouton : même variante, même quantité, même panier que Dawn.
+{% endcomment %}
+{{ 'section-alpoya-sticky-atc.css' | asset_url | stylesheet_tag }}
+
+{%- if product -%}
+  <alpoya-sticky-atc class="alpoya-sticky-atc color-{{ section.settings.color_scheme }} gradient" hidden>
+    <div class="alpoya-sticky-atc__inner">
+      <p class="alpoya-sticky-atc__title">{{ product.title | escape }}</p>
+      <button type="button" class="button button--primary alpoya-sticky-atc__button">
+        {{- section.settings.button_label | escape -}}
+      </button>
+    </div>
+  </alpoya-sticky-atc>
+
+  <script>
+    if (!customElements.get('alpoya-sticky-atc')) {
+      customElements.define(
+        'alpoya-sticky-atc',
+        class AlpoyaStickyAtc extends HTMLElement {
+          connectedCallback() {
+            this.button = this.querySelector('.alpoya-sticky-atc__button');
+            this.mainButton = () => document.querySelector('product-info [id^="ProductSubmitButton-"]');
+            if (!this.mainButton()) return;
+
+            this.button.addEventListener('click', () => {
+              const main = this.mainButton();
+              if (main && !main.disabled) main.click();
+            });
+
+            this.mobile = window.matchMedia('(max-width: 749px)');
+            this.observer = new IntersectionObserver(
+              (entries) => {
+                // Visible seulement quand le bouton principal est passé au-dessus de l'écran.
+                const entry = entries[0];
+                this.mainHidden = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+                this.update();
+              },
+              { threshold: 0 }
+            );
+            this.observer.observe(this.mainButton());
+            this.mobile.addEventListener('change', () => this.update());
+          }
+
+          update() {
+            const main = this.mainButton();
+            const show = this.mobile.matches && this.mainHidden;
+            this.hidden = !show;
+            document.body.classList.toggle('alpoya-sticky-atc-visible', show);
+            if (main) this.button.disabled = main.disabled;
+          }
+        }
+      );
+    }
+  </script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Alpoya : barre mobile",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Barre fixe en bas de l'écran, sur mobile uniquement, quand le bouton « Ajouter au panier » n'est plus visible."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Texte du bouton",
+      "default": "Ajouter au panier"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Schéma de couleurs",
+      "default": "scheme-1"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Alpoya : barre mobile"
+    }
+  ]
+}
+{% endschema %}
