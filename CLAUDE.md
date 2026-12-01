@@ -165,6 +165,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **PROVISOIRE, à corriger avant l'ouverture :** prix 34,90 € (le prix reste [À DÉFINIR]), tailles et pointures (à confirmer avec le fournisseur), stock de 10 par variante (tests).
 - Menu principal : Chaussettes · Idées cadeaux · Notre matière · Guide des tailles.
 - Prix affiché au format français « 34,90 € » (format de devise Shopify modifié par Paul + code « EUR » masqué dans le thème).
+- **Images IA PROVISOIRES** (fichiers Shopify `photo_premium_web_1.webp` = couple sur le canapé, bannière d'accueil ; `chaussettes_premium_web.webp` = paire à plat, section « Notre matière » de l'accueil) : à remplacer par de vraies photos des échantillons avant la publication (guideline §5.2). Paul confirme que le motif est fidèle : losanges noirs pleins sur le gris chiné, losanges gris en contour sur le noir.
 - Modèles de page créés : `page.notre-matiere`, `page.guide-des-tailles`, `page.idees-cadeaux`. Le **tableau du guide des tailles est dans le texte de la page Shopify** (modèle : `docs/contenu-pages/guide-des-tailles.html`) : il s'affiche sur la page, dans la fenêtre « Guide des tailles » et dans l'accordéon de la fiche produit.
 
 ## 7. Informations encore manquantes (placeholders)
