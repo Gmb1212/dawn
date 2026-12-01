@@ -101,7 +101,7 @@
       ],
       "settings": {
         "title": "Pourquoi c'est un bon cadeau",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "image_width": "third",
         "image_ratio": "adapt",
         "columns_desktop": 3,
@@ -166,7 +166,7 @@
       ],
       "settings": {
         "heading": "Combien de paires offrir ?",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "text": "<p>Vous pouvez mélanger les couleurs et les tailles dans un pack.</p>",
         "footnote": "<p>Livraison offerte dès 3 paires · Satisfait ou remboursé [À DÉFINIR : X] jours</p>",
         "color_scheme": "scheme-2",
@@ -210,7 +210,7 @@
       "settings": {
         "caption": "",
         "heading": "Vos questions sur le cadeau",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "heading_alignment": "center",
         "layout": "none",
         "container_color_scheme": "scheme-1",

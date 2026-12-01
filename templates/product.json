@@ -192,7 +192,7 @@
           "type": "heading",
           "settings": {
             "heading": "L'alpaga, une fibre naturelle",
-            "heading_size": "h1"
+            "heading_size": "h2"
           }
         },
         "matiere-text": {
@@ -288,7 +288,7 @@
       ],
       "settings": {
         "heading": "La laine gratte. Le coton fait transpirer. L'alpaga, non.",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "text": "",
         "column_1": "",
         "column_2": "Coton",
@@ -351,7 +351,7 @@
       ],
       "settings": {
         "title": "Achetez l'esprit tranquille",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "image_width": "third",
         "image_ratio": "adapt",
         "columns_desktop": 4,
@@ -374,7 +374,7 @@
           "type": "heading",
           "settings": {
             "heading": "Ce qu'en disent nos clients",
-            "heading_size": "h1"
+            "heading_size": "h2"
           }
         },
         "avis-text": {
@@ -442,7 +442,7 @@
       "settings": {
         "caption": "",
         "heading": "Vos questions",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "heading_alignment": "center",
         "layout": "none",
         "container_color_scheme": "scheme-1",
@@ -469,7 +469,7 @@
           "type": "heading",
           "settings": {
             "heading": "Le cadeau pour celui qui a toujours froid aux pieds",
-            "heading_size": "h1"
+            "heading_size": "h2"
           }
         },
         "cadeau-text": {
