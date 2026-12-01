@@ -49,7 +49,7 @@
         "hero-photo"
       ],
       "settings": {
-        "height": "medium",
+        "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
         "image_behavior": "none",

@@ -58,7 +58,7 @@
         "hero-proofs"
       ],
       "settings": {
-        "height": "medium",
+        "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
         "image_behavior": "none",
@@ -306,7 +306,7 @@
         "matiere-photo"
       ],
       "settings": {
-        "height": "medium",
+        "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
         "image_behavior": "none",
@@ -454,7 +454,7 @@
         "cadeau-photo"
       ],
       "settings": {
-        "height": "medium",
+        "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
         "image_behavior": "none",
