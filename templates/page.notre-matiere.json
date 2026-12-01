@@ -1,0 +1,366 @@
+{
+  "sections": {
+    "hero": {
+      "type": "image-with-text",
+      "blocks": {
+        "hero-caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Notre matière",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "hero-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "L'alpaga, la fibre des pieds au chaud",
+            "heading_size": "h1"
+          }
+        },
+        "hero-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>L'alpaga est une fibre naturelle. Elle garde vos pieds au chaud et au sec, sans l'épaisseur. Et elle ne gratte pas.</p><p>C'est pour ça que nous l'avons choisie pour vos chaussettes.</p>",
+            "text_style": "body"
+          }
+        },
+        "hero-button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Je réchauffe mes pieds",
+            "button_link": "/products/chaussettes-en-alpaga",
+            "button_style_secondary": false
+          }
+        },
+        "hero-photo": {
+          "type": "text",
+          "settings": {
+            "text": "<p>[PHOTO À VENIR : gros plan sur la maille de la chaussette et son épaisseur]</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "hero-caption",
+        "hero-heading",
+        "hero-text",
+        "hero-button",
+        "hero-photo"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "benefices": {
+      "type": "multicolumn",
+      "blocks": {
+        "col-1": {
+          "type": "column",
+          "settings": {
+            "title": "Chaud sans l'épaisseur",
+            "text": "<p>La chaleur, sans chaussette épaisse.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "col-2": {
+          "type": "column",
+          "settings": {
+            "title": "Pieds au sec",
+            "text": "<p>Pieds au sec, les odeurs aussi s'en vont.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "col-3": {
+          "type": "column",
+          "settings": {
+            "title": "Ne gratte pas",
+            "text": "<p>Une fibre douce qui ne pique pas.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "col-1",
+        "col-2",
+        "col-3"
+      ],
+      "settings": {
+        "title": "Ce que l'alpaga change pour vos pieds",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "composition": {
+      "type": "rich-text",
+      "blocks": {
+        "rich-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Notre composition, sans détour",
+            "heading_size": "h1"
+          }
+        },
+        "rich-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Nous affichons la composition exacte de nos chaussettes : [À DÉFINIR : X % alpaga, Y % ...]</p><p>[À DÉFINIR : si la chaussette mélange plusieurs fibres, expliquer simplement pourquoi (solidité, maintien)]</p>"
+          }
+        }
+      },
+      "block_order": [
+        "rich-heading",
+        "rich-text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "origine": {
+      "type": "image-with-text",
+      "blocks": {
+        "origine-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "D'où vient la fibre ?",
+            "heading_size": "h1"
+          }
+        },
+        "origine-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>[CONDITIONNEL : origine de la fibre d'alpaga, à confirmer par le fournisseur]</p>",
+            "text_style": "body"
+          }
+        },
+        "origine-photo": {
+          "type": "text",
+          "settings": {
+            "text": "<p>[PHOTO À VENIR : paysage d'altitude, uniquement si l'origine de la fibre est confirmée]</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "origine-heading",
+        "origine-text",
+        "origine-photo"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "comparatif": {
+      "type": "alpoya-tableau",
+      "blocks": {
+        "comparatif-1": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Chaleur",
+            "cell_2": "Peu chaud, surtout humide",
+            "cell_3": "Chaude",
+            "cell_4": "Chaud sans l'épaisseur"
+          }
+        },
+        "comparatif-2": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Humidité",
+            "cell_2": "Garde la transpiration",
+            "cell_3": "Correct",
+            "cell_4": "Pieds au sec"
+          }
+        },
+        "comparatif-3": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Sur la peau",
+            "cell_2": "Ne gratte pas",
+            "cell_3": "Peut gratter",
+            "cell_4": "Ne gratte pas"
+          }
+        },
+        "comparatif-4": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Odeurs",
+            "cell_2": "Les garde",
+            "cell_3": "Correct",
+            "cell_4": "Limite les odeurs"
+          }
+        }
+      },
+      "block_order": [
+        "comparatif-1",
+        "comparatif-2",
+        "comparatif-3",
+        "comparatif-4"
+      ],
+      "settings": {
+        "heading": "La laine gratte. Le coton fait transpirer. L'alpaga, non.",
+        "heading_size": "h1",
+        "text": "",
+        "column_1": "",
+        "column_2": "Coton",
+        "column_3": "Laine classique",
+        "column_4": "Alpaga Alpoya",
+        "highlight_column": "4",
+        "footnote": "",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "faq-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Alpaga ou mérinos : quelle différence ?",
+            "icon": "none",
+            "row_content": "<p>Les deux sont des fibres chaudes. L'alpaga ne gratte pas et garde les pieds au sec. [À DÉFINIR : comparaison précise avec le mérinos, sans chiffres non prouvés]</p>"
+          }
+        },
+        "faq-2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "D'où vient la fibre ?",
+            "icon": "none",
+            "row_content": "<p>[CONDITIONNEL : origine de la fibre, à confirmer par le fournisseur]</p>"
+          }
+        },
+        "faq-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Où sont-elles fabriquées ?",
+            "icon": "none",
+            "row_content": "<p>Nos chaussettes sont fabriquées en Chine par notre fournisseur. Leur composition exacte est indiquée sur la fiche produit.</p>"
+          }
+        },
+        "faq-4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Comment les laver ?",
+            "icon": "none",
+            "row_content": "<p>[À DÉFINIR : entretien selon l'étiquette du fournisseur]</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2",
+        "faq-3",
+        "faq-4"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Vos questions sur la matière",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "cta-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Envie d'essayer ?",
+            "heading_size": "h1"
+          }
+        },
+        "cta-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Noir ou gris chiné, en 1, 3 ou 6 paires.</p>"
+          }
+        },
+        "cta-button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Je réchauffe mes pieds",
+            "button_link": "/products/chaussettes-en-alpaga",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "cta-heading",
+        "cta-text",
+        "cta-button"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "benefices",
+    "composition",
+    "origine",
+    "comparatif",
+    "faq",
+    "cta"
+  ]
+}

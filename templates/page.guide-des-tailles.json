@@ -1,0 +1,153 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 12
+      }
+    },
+    "mesurer": {
+      "type": "multicolumn",
+      "blocks": {
+        "col-1": {
+          "type": "column",
+          "settings": {
+            "title": "1. Votre pointure",
+            "text": "<p>Prenez la pointure de vos chaussures habituelles.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "col-2": {
+          "type": "column",
+          "settings": {
+            "title": "2. Votre tour de mollet",
+            "text": "<p>Mesurez votre mollet à l'endroit le plus large, avec un mètre de couturière.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "col-3": {
+          "type": "column",
+          "settings": {
+            "title": "3. Entre deux tailles ?",
+            "text": "<p>[À DÉFINIR : conseil selon les mesures du fournisseur]</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "col-1",
+        "col-2",
+        "col-3"
+      ],
+      "settings": {
+        "title": "Comment trouver votre taille",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "faq-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Et si la taille ne va pas ?",
+            "icon": "none",
+            "row_content": "<p>[À DÉFINIR : conditions d'échange]</p>"
+          }
+        },
+        "faq-2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Je l'offre et je ne connais pas sa pointure",
+            "icon": "none",
+            "row_content": "<p>Regardez discrètement la pointure de ses chaussures habituelles. [À DÉFINIR : conditions d'échange si la taille ne va pas]</p>"
+          }
+        },
+        "faq-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Les chaussettes serrent-elles le mollet ?",
+            "icon": "none",
+            "row_content": "<p>[À DÉFINIR : information sur le haut de la chaussette, après le test des échantillons]</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2",
+        "faq-3"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Vos questions sur les tailles",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "cta-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Vous avez trouvé votre taille ?",
+            "heading_size": "h1"
+          }
+        },
+        "cta-button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Choisir mes chaussettes",
+            "button_link": "/products/chaussettes-en-alpaga",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "cta-heading",
+        "cta-button"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "mesurer",
+    "faq",
+    "cta"
+  ]
+}

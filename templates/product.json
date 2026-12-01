@@ -105,7 +105,8 @@
           "settings": {
             "heading": "Guide des tailles",
             "icon": "ruler",
-            "content": "<p>[À DÉFINIR : tailles, pointures et tour de mollet en cm]</p><p>Entre deux tailles ? [À DÉFINIR : conseil selon les mesures du fournisseur]</p>"
+            "content": "",
+            "page": "guide-des-tailles"
           }
         },
         "tab-livraison": {
