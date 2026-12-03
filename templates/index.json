@@ -572,7 +572,7 @@
           "settings": {
             "heading": "Puis-je mélanger les couleurs et les tailles dans un pack ?",
             "icon": "none",
-            "row_content": "<p>Oui. Ajoutez au panier les couleurs et les tailles de votre choix : la remise s'applique automatiquement dès 3 paires, puis dès 6 paires. [À DÉFINIR : montant des remises]</p>"
+            "row_content": "<p>Oui. Dans le pack 3 ou 6 paires, vous choisissez la couleur et la taille de chaque paire. La remise s'applique automatiquement dans le panier.</p>"
           }
         },
         "faq-fabrication": {
