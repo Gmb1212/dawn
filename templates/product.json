@@ -35,6 +35,7 @@
         },
         "packs": {
           "type": "alpoya_pack_selector",
+          "disabled": true,
           "settings": {
             "remise_3": 0,
             "remise_6": 0
