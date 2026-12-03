@@ -166,11 +166,16 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 ## 6 bis. État de la boutique Shopify (01/12/2026)
 
 - Produit `chaussettes-en-alpaga` créé (statut Actif ; la boutique reste protégée par mot de passe). Options : **Couleur** (Noir, Gris chiné) et **Taille** (S · 35-38, M · 39-42, L · 43-46).
-- **PROVISOIRE, à corriger avant l'ouverture :** prix 34,90 € (le prix reste [À DÉFINIR] ; Paul envisage 29,90 €, à confirmer), prix des packs dans Kaching (89,99 € / 157,99 €, provisoires), tailles et pointures (à confirmer avec le fournisseur), stock de 10 par variante (tests).
+- **PROVISOIRE, à corriger avant l'ouverture :** prix des packs dans Kaching (à recalculer sur 29,90 €), tailles et pointures (à confirmer avec le fournisseur), stock de 10 par variante (tests).
 - Menu principal : Chaussettes · Idées cadeaux · Notre matière · Guide des tailles.
 - Prix affiché au format français « 34,90 € » (format de devise Shopify modifié par Paul + code « EUR » masqué dans le thème).
 - **Images IA PROVISOIRES** (fichiers Shopify `couple-canape-provisoire_1.jpg` = couple sur le canapé, bannière d'accueil ; `chaussettes-a-plat-provisoire.jpg` = paire à plat, section « Notre matière » de l'accueil ; aussi utilisées dans les sections cadeau, « Notre matière » de la fiche produit et en bannière des pages Notre matière et Idées cadeaux) : à remplacer par de vraies photos des échantillons avant la publication (guideline §5.2). Paul confirme que le motif est fidèle : losanges noirs pleins sur le gris chiné, losanges gris en contour sur le noir.
 - Modèles de page créés : `page.notre-matiere`, `page.guide-des-tailles`, `page.idees-cadeaux`. Le **tableau du guide des tailles est dans le texte de la page Shopify** (modèle : `docs/contenu-pages/guide-des-tailles.html`) : il s'affiche sur la page, dans la fenêtre « Guide des tailles » et dans l'accordéon de la fiche produit.
+
+### 03/12/2026 : prix et fournisseur
+
+- **Prix d'une paire VALIDÉ : 29,90 €** (décision de Paul). Prix des packs 3 et 6 : **[À DÉFINIR]**, réglés dans Kaching.
+- Devis fournisseur retenu (en attente de confirmation de la composition) : livraison France comprise, 1 paire 9,90 $, 3 paires 24,10 $, puis 7,10 $ par paire supplémentaire (6 paires ≈ 45,40 $). Délai annoncé **8 à 13 jours**. Couleurs : gris foncé et noir. Matière annoncée « Alpaca wool » **sans pourcentage** : la composition exacte reste [À DÉFINIR] et doit être confirmée par écrit avant d'affirmer quoi que ce soit.
 
 ## 7. Informations encore manquantes (placeholders)
 
