@@ -106,9 +106,13 @@ Pas de page « Tous les produits » : le menu « Chaussettes » mène directemen
 
 - **Un seul produit**, 2 options seulement : **Couleur** (noir, gris chiné) et **Taille**. Le stock est suivi par paire (une variante = une couleur + une taille).
 - **Pas d'option « Pack »** : elle créerait des stocks séparés sans rapport avec les vraies paires.
-- Les packs 3 et 6 paires sont des **remises automatiques Shopify** « dès 3 paires » et « dès 6 paires » (montants **[À DÉFINIR]**). Mélange libre des couleurs et tailles dans le panier.
-- Le sélecteur « 1 / 3 / 6 paires » de la fiche produit règle la quantité. Les liens vers la fiche peuvent passer `?pack=1`, `?pack=3` ou `?pack=6`.
-- Livraison offerte dès 3 paires (réglage d'expédition Shopify, fait par Paul).
+- **Mise à jour du 03/12/2026 : les packs passent par l'application Kaching Bundles** (étape 9 de la formation de Paul), qui remplace les remises automatiques Shopify et mon sélecteur :
+  - offre « Chaussettes alpaga – Quantity… » : barres 1 / 3 / 6 paires, couleur et taille au choix pour chaque paire, badge **« Recommandé »** sur 3 paires (pas « Le plus populaire » : affirmation non prouvée), livraison offerte appliquée par Kaching sur les packs 3 et 6, compte à rebours **désactivé** (fausse rareté interdite) ;
+  - bloc d'application Kaching dans `templates/product.json` (bloc `shopify://apps/kaching-bundles/...`) + intégration Kaching activée **uniquement sur dawn/main** (jamais sur Horizon) ;
+  - l'ancien bloc `alpoya_pack_selector` (« Alpoya : packs 1/3/6 ») et le sélecteur de quantité Dawn sont **masqués** (pas supprimés) ;
+  - les prix des packs se règlent **dans Kaching**, pas dans le thème. À vérifier quand le prix final sera fixé : Kaching affichait 33,99 € pour 1 paire au lieu de 34,90 €.
+- Les liens de la page d'accueil `?pack=1|3|6` mènent simplement à la fiche produit.
+- Livraison offerte dès 3 paires : appliquée par Kaching sur les packs ; réglage d'expédition Shopify à faire par Paul pour les paniers composés autrement.
 
 ### En-tête et menu
 
@@ -162,7 +166,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 ## 6 bis. État de la boutique Shopify (01/12/2026)
 
 - Produit `chaussettes-en-alpaga` créé (statut Actif ; la boutique reste protégée par mot de passe). Options : **Couleur** (Noir, Gris chiné) et **Taille** (S · 35-38, M · 39-42, L · 43-46).
-- **PROVISOIRE, à corriger avant l'ouverture :** prix 34,90 € (le prix reste [À DÉFINIR]), tailles et pointures (à confirmer avec le fournisseur), stock de 10 par variante (tests).
+- **PROVISOIRE, à corriger avant l'ouverture :** prix 34,90 € (le prix reste [À DÉFINIR] ; Paul envisage 29,90 €, à confirmer), prix des packs dans Kaching (89,99 € / 157,99 €, provisoires), tailles et pointures (à confirmer avec le fournisseur), stock de 10 par variante (tests).
 - Menu principal : Chaussettes · Idées cadeaux · Notre matière · Guide des tailles.
 - Prix affiché au format français « 34,90 € » (format de devise Shopify modifié par Paul + code « EUR » masqué dans le thème).
 - **Images IA PROVISOIRES** (fichiers Shopify `couple-canape-provisoire_1.jpg` = couple sur le canapé, bannière d'accueil ; `chaussettes-a-plat-provisoire.jpg` = paire à plat, section « Notre matière » de l'accueil ; aussi utilisées dans les sections cadeau, « Notre matière » de la fiche produit et en bannière des pages Notre matière et Idées cadeaux) : à remplacer par de vraies photos des échantillons avant la publication (guideline §5.2). Paul confirme que le motif est fidèle : losanges noirs pleins sur le gris chiné, losanges gris en contour sur le noir.

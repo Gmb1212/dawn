@@ -64,7 +64,8 @@
         },
         "quantity_selector": {
           "type": "quantity_selector",
-          "settings": {}
+          "settings": {},
+          "disabled": true
         },
         "buy_buttons": {
           "type": "buy_buttons",
@@ -150,7 +151,7 @@
           "settings": {
             "heading": "Comment composer mon pack ?",
             "icon": "box",
-            "content": "<p>Choisissez 3 ou 6 paires ci-dessus : la remise s'applique automatiquement dans le panier. [À DÉFINIR : montant des remises]</p><p>Pour mélanger les couleurs ou les tailles, ajoutez chaque paire au panier : la remise s'applique dès 3 paires au total, puis dès 6 paires.</p>",
+            "content": "<p>Choisissez « 1 paire », « 3 paires » ou « 6 paires » ci-dessus. Pour chaque paire du pack, vous choisissez sa couleur et sa taille : vous pouvez donc mélanger noir et gris chiné, et des tailles différentes.</p><p>La remise du pack et la livraison offerte (dès 3 paires) s'appliquent automatiquement dans le panier.</p>",
             "page": ""
           }
         }
