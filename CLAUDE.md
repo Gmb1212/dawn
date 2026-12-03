@@ -100,7 +100,7 @@ Promo permanente dans la barre d'annonce · chiffres non prouvés (« 3× plus c
 | Panier | `/cart` | Tiroir latéral |
 | Pages légales | Politiques Shopify | Mentions légales, CGV, retours et remboursements, confidentialité |
 
-Pas de page « Tous les produits » : le menu « Chaussettes » mène directement à la fiche produit. Pas de page « À propos » pour l'instant.
+Pas de page « Tous les produits » : le menu « Chaussettes » mène directement à la fiche produit. **03/12/2026 :** page « À propos » ajoutée (étape 10 de la formation de Paul) : modèle `page.a-propos`, adresse `/pages/a-propos`, histoire [À DÉFINIR] à écrire par Paul avec ses mots.
 
 ### Packs (décision du 30/11/2026)
 
@@ -154,7 +154,7 @@ Mobile d'abord : image de bannière propre au mobile, logo centré, accordéons,
 Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`, chargé dans `layout/theme.liquid`, + réglages) :
 
 1. ~~Cartes produit en beige~~ → schéma 5 transformé en **Blanc** (fond #FFFFFF) et utilisé pour les cartes produit, collection et blog.
-2. ~~Schéma 5 en argile décoratif~~ → corrigé (voir 1). **Reste à faire :** les boutons principaux hors achat (formulaire de contact, page 404) sont encore en argile : à passer en contour vert forêt quand on construira la page Contact.
+2. ~~Schéma 5 en argile décoratif~~ → corrigé (voir 1). Bouton du formulaire de contact passé en contour vert forêt (03/12/2026). **Reste :** bouton de la page 404 encore en argile.
 3. ~~Titres en anthracite~~ → titres en **vert forêt** sur les fonds clairs (schémas 1, 2, 5), couleur du texte sur les fonds sombres (3, 4).
 4. ~~Tailles~~ → « Taille du texte » à 115 % (texte courant 17 px mobile / 18 px ordinateur). Titres : H1 34 / 52 px, H2 27 / 34 px. Les titres de section utilisent la taille « h2 » ; seules les bannières principales gardent « h1 ».
 5. ~~Lora italique et DM Sans gras~~ → Lora italique chargée pour les sur-titres (`subtitle`). DM Sans gras était déjà chargé par Dawn : boutons et prix en gras, prix ~22 px sur la fiche produit.
@@ -177,8 +177,15 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Prix d'une paire VALIDÉ : 29,90 €** (décision de Paul). Prix des packs VALIDÉS (réglés dans Kaching en « Prix fixe », arrondi des prix Kaching **désactivé**) : **3 paires 75,90 €** (soit 25,30 € la paire, −15 %), **6 paires 134,90 €** (soit 22,48 € la paire, −25 %). Les cartes de packs du thème (accueil, Idées cadeaux) reprennent ces prix à la main : à mettre à jour si les prix Kaching changent.
 - Devis fournisseur retenu (en attente de confirmation de la composition) : livraison France comprise, 1 paire 9,90 $, 3 paires 24,10 $, puis 7,10 $ par paire supplémentaire (6 paires ≈ 45,40 $). Délai annoncé **8 à 13 jours**. Couleurs : gris foncé et noir. Matière annoncée « Alpaca wool » **sans pourcentage** : la composition exacte reste [À DÉFINIR] et doit être confirmée par écrit avant d'affirmer quoi que ce soit.
 
+### 03/12/2026 : pages obligatoires (étape 10)
+
+- Textes des politiques rédigés dans `docs/contenu-pages/politiques/` (mentions légales, CGV, livraison, retours et remboursements, confidentialité), avec placeholders. Paul les colle dans Shopify › Paramètres › Politiques. Ce sont des modèles, pas un avis juridique : à faire relire (comptable, CCI ou juriste) avant l'ouverture.
+- Les politiques s'affichent automatiquement dans le pied de page (réglage « Afficher les liens vers les politiques »). Adresses Shopify : `/policies/terms-of-service` (CGV), `/policies/legal-notice`, `/policies/shipping-policy`, `/policies/refund-policy`, `/policies/privacy-policy`.
+- Page Contact : modèle `page.contact` traduit (texte d'accueil + formulaire), adresse `/pages/contact`.
+- Point de vigilance RGPD : si le fournisseur chinois expédie directement, le nom et l'adresse des clients sont transférés hors UE ; c'est indiqué (à compléter) dans la politique de confidentialité.
+
 ## 7. Informations encore manquantes (placeholders)
 
-Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · durée de la garantie · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mentions légales, CGV, mention TVA.
+Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · durée de la garantie · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise, histoire « À propos ».
 
 Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages légales §7.4, ton et textes validés §8, bonnes pratiques mobile §9) est dans le guideline.
