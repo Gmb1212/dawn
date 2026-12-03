@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
@@ -29,6 +38,13 @@
           "settings": {
             "remise_3": 0,
             "remise_6": 0
+          }
+        },
+        "kaching_bundles_app_block_TTr4ri": {
+          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+          "settings": {
+            "product": "{{product}}",
+            "manual_deal_block_id": ""
           }
         },
         "variant_picker": {
@@ -97,7 +113,8 @@
           "settings": {
             "heading": "Composition et détails",
             "icon": "clipboard",
-            "content": "<p><strong>Composition :</strong> [À DÉFINIR : X % alpaga, Y % ...]</p><p><strong>Pourquoi un mélange de fibres ?</strong> [À DÉFINIR : explication honnête du fournisseur]</p><p><strong>Épaisseur et renforts :</strong> [À DÉFINIR : épaisseur, renforts du talon et de la pointe]</p><p><strong>Modèle :</strong> chaussettes hautes, double losange sur la jambe, rayures sur la pointe. Noir ou gris chiné.</p>"
+            "content": "<p><strong>Composition :</strong> [À DÉFINIR : X % alpaga, Y % ...]</p><p><strong>Pourquoi un mélange de fibres ?</strong> [À DÉFINIR : explication honnête du fournisseur]</p><p><strong>Épaisseur et renforts :</strong> [À DÉFINIR : épaisseur, renforts du talon et de la pointe]</p><p><strong>Modèle :</strong> chaussettes hautes, double losange sur la jambe, rayures sur la pointe. Noir ou gris chiné.</p>",
+            "page": ""
           }
         },
         "tab-tailles": {
@@ -114,7 +131,8 @@
           "settings": {
             "heading": "Livraison et retours",
             "icon": "truck",
-            "content": "<p>Livraison offerte dès 3 paires. Délais : [À DÉFINIR : délais réels].</p><p>Satisfait ou remboursé [À DÉFINIR : X] jours.</p><p>Vous disposez de 14 jours pour vous rétracter. [CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p>"
+            "content": "<p>Livraison offerte dès 3 paires. Délais : [À DÉFINIR : délais réels].</p><p>Satisfait ou remboursé [À DÉFINIR : X] jours.</p><p>Vous disposez de 14 jours pour vous rétracter. [CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p>",
+            "page": ""
           }
         },
         "tab-entretien": {
@@ -122,7 +140,8 @@
           "settings": {
             "heading": "Entretien",
             "icon": "washing",
-            "content": "<p>[À DÉFINIR : entretien selon l'étiquette du fournisseur]</p>"
+            "content": "<p>[À DÉFINIR : entretien selon l'étiquette du fournisseur]</p>",
+            "page": ""
           }
         },
         "tab-pack": {
@@ -130,7 +149,8 @@
           "settings": {
             "heading": "Comment composer mon pack ?",
             "icon": "box",
-            "content": "<p>Choisissez 3 ou 6 paires ci-dessus : la remise s'applique automatiquement dans le panier. [À DÉFINIR : montant des remises]</p><p>Pour mélanger les couleurs ou les tailles, ajoutez chaque paire au panier : la remise s'applique dès 3 paires au total, puis dès 6 paires.</p>"
+            "content": "<p>Choisissez 3 ou 6 paires ci-dessus : la remise s'applique automatiquement dans le panier. [À DÉFINIR : montant des remises]</p><p>Pour mélanger les couleurs ou les tailles, ajoutez chaque paire au panier : la remise s'applique dès 3 paires au total, puis dès 6 paires.</p>",
+            "page": ""
           }
         }
       },
@@ -140,6 +160,7 @@
         "mention-tva",
         "benefices",
         "packs",
+        "kaching_bundles_app_block_TTr4ri",
         "variant_picker",
         "guide-tailles",
         "quantity_selector",
@@ -173,6 +194,10 @@
     "disclosures": {
       "type": "disclosures",
       "settings": {
+        "heading": "Divulgations",
+        "heading_size": "h2",
+        "open_by_default": false,
+        "color_scheme": "",
         "padding_top": 36,
         "padding_bottom": 0
       }
@@ -226,6 +251,7 @@
         "matiere-photo"
       ],
       "settings": {
+        "image": "shopify://shop_images/chaussettes-a-plat-provisoire.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -237,8 +263,7 @@
         "section_color_scheme": "scheme-1",
         "color_scheme": "scheme-1",
         "padding_top": 36,
-        "padding_bottom": 36,
-        "image": "shopify://shop_images/chaussettes-a-plat-provisoire.jpg"
+        "padding_bottom": 36
       }
     },
     "comparatif": {
@@ -355,11 +380,11 @@
         "heading_size": "h2",
         "image_width": "third",
         "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
         "columns_desktop": 4,
         "column_alignment": "center",
         "background_style": "none",
-        "button_label": "",
-        "button_link": "",
         "color_scheme": "scheme-2",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
@@ -369,7 +394,6 @@
     },
     "avis": {
       "type": "rich-text",
-      "disabled": true,
       "blocks": {
         "avis-heading": {
           "type": "heading",
@@ -389,6 +413,7 @@
         "avis-heading",
         "avis-text"
       ],
+      "disabled": true,
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -406,7 +431,8 @@
           "settings": {
             "heading": "Ne sont-elles pas trop fines ?",
             "icon": "none",
-            "row_content": "<p>[À DÉFINIR : épaisseur et renforts, après le test des échantillons]</p>"
+            "row_content": "<p>[À DÉFINIR : épaisseur et renforts, après le test des échantillons]</p>",
+            "page": ""
           }
         },
         "faq-duree": {
@@ -414,7 +440,8 @@
           "settings": {
             "heading": "Combien de temps durent-elles ?",
             "icon": "none",
-            "row_content": "<p>[À DÉFINIR : durée de vie et renforts du talon et de la pointe, après le test des échantillons]</p>"
+            "row_content": "<p>[À DÉFINIR : durée de vie et renforts du talon et de la pointe, après le test des échantillons]</p>",
+            "page": ""
           }
         },
         "faq-taille": {
@@ -422,7 +449,8 @@
           "settings": {
             "heading": "Et si la taille ne va pas ?",
             "icon": "none",
-            "row_content": "<p>Notre guide des tailles indique la pointure et le tour de mollet. [À DÉFINIR : conditions d'échange]</p>"
+            "row_content": "<p>Notre guide des tailles indique la pointure et le tour de mollet. [À DÉFINIR : conditions d'échange]</p>",
+            "page": ""
           }
         },
         "faq-peau": {
@@ -430,7 +458,8 @@
           "settings": {
             "heading": "La laine me gratte. Et l'alpaga ?",
             "icon": "none",
-            "row_content": "<p>L'alpaga ne gratte pas. [À DÉFINIR : information sur le haut de la chaussette (élastique, serrage)]</p>"
+            "row_content": "<p>L'alpaga ne gratte pas. [À DÉFINIR : information sur le haut de la chaussette (élastique, serrage)]</p>",
+            "page": ""
           }
         }
       },
@@ -504,6 +533,7 @@
         "cadeau-photo"
       ],
       "settings": {
+        "image": "shopify://shop_images/couple-canape-provisoire_1.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -515,8 +545,7 @@
         "section_color_scheme": "scheme-3",
         "color_scheme": "scheme-3",
         "padding_top": 36,
-        "padding_bottom": 36,
-        "image": "shopify://shop_images/couple-canape-provisoire_1.jpg"
+        "padding_bottom": 36
       }
     },
     "barre-achat-mobile": {
