@@ -180,7 +180,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 ### 03/12/2026 : pages obligatoires (étape 10)
 
 - Textes des politiques rédigés dans `docs/contenu-pages/politiques/` (mentions légales, CGV, livraison, retours et remboursements, confidentialité), avec placeholders. Paul les colle dans Shopify › Paramètres › Politiques. Ce sont des modèles, pas un avis juridique : à faire relire (comptable, CCI ou juriste) avant l'ouverture.
-- Les politiques s'affichent automatiquement dans le pied de page (réglage « Afficher les liens vers les politiques »). Adresses Shopify : `/policies/terms-of-service` (CGV), `/policies/legal-notice`, `/policies/shipping-policy`, `/policies/refund-policy`, `/policies/privacy-policy`.
+- Les politiques s'affichent automatiquement dans le pied de page (réglage « Afficher les liens vers les politiques »). Adresses Shopify : `/policies/terms-of-sale` (CGV, case Shopify « Conditions de vente »), `/policies/legal-notice`, `/policies/shipping-policy`, `/policies/refund-policy`, `/policies/privacy-policy`.
 - Page Contact : modèle `page.contact` traduit (texte d'accueil + formulaire), adresse `/pages/contact`.
 - Point de vigilance RGPD : si le fournisseur chinois expédie directement, le nom et l'adresse des clients sont transférés hors UE ; c'est indiqué (à compléter) dans la politique de confidentialité.
 
