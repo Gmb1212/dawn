@@ -71,3 +71,135 @@
   margin-top: 3rem;
   text-align: center;
 }
+
+/* Sur-titre (petites capitales au-dessus du titre). */
+.alpoya-tableau__caption {
+  margin: 0 0 0.8rem;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+  color: rgba(var(--color-foreground), 0.7);
+}
+
+/* Style « comparatif » : carte avec ombre, colonne Alpoya en vert forêt avec coches. */
+.alpoya-tableau__frame--comparatif {
+  padding: 2.4rem 1.6rem;
+  border: 0;
+  background-color: #ffffff;
+  box-shadow: 0 2.4rem 6rem rgba(37, 40, 37, 0.12);
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table {
+  min-width: 48rem;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table th,
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table td {
+  border-bottom: 0;
+  border-top: 0.1rem solid rgba(37, 40, 37, 0.08);
+  vertical-align: middle;
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table thead th {
+  border-top: 0;
+  text-align: center;
+  font-size: 1.4rem;
+  letter-spacing: 0.06rem;
+  text-transform: uppercase;
+  color: rgba(37, 40, 37, 0.6);
+}
+
+.alpoya-tableau__frame--comparatif tbody th {
+  font-size: 1.4rem;
+  letter-spacing: 0.06rem;
+  text-transform: uppercase;
+}
+
+.alpoya-tableau__frame--comparatif tbody td {
+  color: rgba(37, 40, 37, 0.7);
+}
+
+/* Colonne mise en avant : vert forêt, texte ivoire. */
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table .alpoya-tableau__cell--highlight {
+  background-color: #263e34;
+  color: #f7f4ed;
+  font-weight: 700;
+  border-top-color: rgba(247, 244, 237, 0.15);
+}
+
+.alpoya-tableau__frame--comparatif thead .alpoya-tableau__cell--highlight {
+  border-radius: 1.2rem 1.2rem 0 0;
+  color: #f7f4ed;
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table tfoot td {
+  border-top: 0;
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__foot {
+  border-radius: 0 0 1.2rem 1.2rem;
+  font-size: 1.3rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.alpoya-tableau__cell-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.alpoya-tableau__icon {
+  flex: 0 0 auto;
+  margin-top: 0.3rem;
+}
+
+/* Mobile : le tableau tient dans l'écran, sans défilement. */
+@media screen and (max-width: 749px) {
+  .alpoya-tableau__frame--comparatif {
+    padding: 1.6rem 0.8rem;
+  }
+
+  .alpoya-tableau__frame--comparatif .alpoya-tableau__table {
+    min-width: 0;
+    font-size: 1.3rem;
+  }
+
+  .alpoya-tableau__frame--comparatif .alpoya-tableau__table th,
+  .alpoya-tableau__frame--comparatif .alpoya-tableau__table td {
+    padding: 1.2rem 0.6rem;
+    text-align: center;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: auto;
+  }
+
+  .alpoya-tableau__frame--comparatif .alpoya-tableau__table tbody th {
+    text-align: left;
+    font-size: 1.05rem;
+    letter-spacing: 0;
+  }
+
+  .alpoya-tableau__frame--comparatif .alpoya-tableau__table thead th {
+    font-size: 1.05rem;
+    letter-spacing: 0;
+  }
+
+  .alpoya-tableau__frame--comparatif .alpoya-tableau__cell-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .alpoya-tableau__frame--comparatif .alpoya-tableau__icon {
+    margin-top: 0;
+  }
+
+  .alpoya-tableau__frame--comparatif .alpoya-tableau__foot {
+    font-size: 1.15rem;
+  }
+}

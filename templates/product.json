@@ -275,18 +275,18 @@
           "type": "row",
           "settings": {
             "cell_1": "Chaleur",
-            "cell_2": "Peu chaud, surtout humide",
-            "cell_3": "Chaude",
-            "cell_4": "Chaud sans l'épaisseur"
+            "cell_2": "Chaud sans l'épaisseur",
+            "cell_3": "Peu chaud, surtout humide",
+            "cell_4": "Chaude"
           }
         },
         "comparatif-2": {
           "type": "row",
           "settings": {
             "cell_1": "Humidité",
-            "cell_2": "Garde la transpiration",
-            "cell_3": "Correct",
-            "cell_4": "Pieds au sec"
+            "cell_2": "Pieds au sec",
+            "cell_3": "Garde la transpiration",
+            "cell_4": "Correct"
           }
         },
         "comparatif-3": {
@@ -294,17 +294,17 @@
           "settings": {
             "cell_1": "Sur la peau",
             "cell_2": "Ne gratte pas",
-            "cell_3": "Peut gratter",
-            "cell_4": "Ne gratte pas"
+            "cell_3": "Ne gratte pas",
+            "cell_4": "Peut gratter"
           }
         },
         "comparatif-4": {
           "type": "row",
           "settings": {
             "cell_1": "Odeurs",
-            "cell_2": "Les garde",
-            "cell_3": "Correct",
-            "cell_4": "Limite les odeurs"
+            "cell_2": "Limite les odeurs",
+            "cell_3": "Les garde",
+            "cell_4": "Correct"
           }
         }
       },
@@ -319,16 +319,19 @@
         "heading_size": "h2",
         "text": "",
         "column_1": "",
-        "column_2": "Coton",
-        "column_3": "Laine classique",
-        "column_4": "Alpaga Alpoya",
-        "highlight_column": "4",
+        "column_2": "Alpaga Alpoya",
+        "column_3": "Coton",
+        "column_4": "Laine classique",
+        "highlight_column": "2",
         "footnote": "",
         "button_label": "",
         "button_link": "",
         "color_scheme": "scheme-1",
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 36,
+        "caption": "Comparez",
+        "style": "comparatif",
+        "highlight_footer": "Satisfait ou remboursé [À DÉFINIR : X] jours"
       }
     },
     "garanties": {
