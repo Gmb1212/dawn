@@ -126,7 +126,8 @@
             "icon": "ruler",
             "content": "",
             "page": "guide-des-tailles"
-          }
+          },
+          "disabled": true
         },
         "tab-livraison": {
           "type": "collapsible_tab",
