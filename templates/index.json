@@ -145,11 +145,11 @@
         "pack-3": {
           "type": "pack",
           "settings": {
-            "title": "Pack 3 paires",
+            "title": "3 paires",
             "badge": "Recommandé",
             "highlight": true,
-            "price": "59,90 €",
-            "price_per_pair": "soit 19,97 € la paire",
+            "price": "59,80 €",
+            "price_per_pair": "2 achetées + 1 offerte · soit 19,93 € la paire",
             "note": "Livraison offerte",
             "button_label": "Choisir le pack 3 paires",
             "button_link": "/products/chaussettes-en-alpaga?pack=3"
@@ -158,11 +158,11 @@
         "pack-6": {
           "type": "pack",
           "settings": {
-            "title": "Pack 6 paires",
+            "title": "6 paires",
             "badge": "",
             "highlight": false,
-            "price": "89,90 €",
-            "price_per_pair": "soit 14,98 € la paire",
+            "price": "89,70 €",
+            "price_per_pair": "3 achetées + 3 offertes · soit 14,95 € la paire",
             "note": "Livraison offerte",
             "button_label": "Choisir le pack 6 paires",
             "button_link": "/products/chaussettes-en-alpaga?pack=6"
