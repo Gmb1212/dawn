@@ -28,10 +28,17 @@
     endif
   endfor
   assign highlight = section.settings.highlight_column | plus: 0
+  assign comparatif = false
+  if section.settings.style == 'comparatif' and highlight > 1
+    assign comparatif = true
+  endif
 -%}
 
 <div class="alpoya-tableau color-{{ section.settings.color_scheme }} gradient">
   <div class="page-width section-{{ section.id }}-padding">
+    {%- if section.settings.caption != blank -%}
+      <p class="alpoya-tableau__caption">{{ section.settings.caption | escape }}</p>
+    {%- endif -%}
     {%- if section.settings.heading != blank -%}
       <h2 class="alpoya-tableau__heading inline-richtext {{ section.settings.heading_size }}">
         {{ section.settings.heading }}
@@ -42,7 +49,7 @@
     {%- endif -%}
 
     {%- if column_count > 0 -%}
-      <div class="alpoya-tableau__frame" role="region" aria-label="{{ section.settings.heading | strip_html | escape }}" tabindex="0">
+      <div class="alpoya-tableau__frame{% if comparatif %} alpoya-tableau__frame--comparatif{% endif %}" role="region" aria-label="{{ section.settings.heading | strip_html | escape }}" tabindex="0">
         <table class="alpoya-tableau__table">
           <thead>
             <tr>
@@ -65,13 +72,38 @@
                     </th>
                   {%- else -%}
                     <td{% if i == highlight %} class="alpoya-tableau__cell--highlight"{% endif %}>
-                      {{- block.settings[key] | escape -}}
+                      {%- if comparatif and block.settings[key] != blank -%}
+                        <span class="alpoya-tableau__cell-inner">
+                          {%- comment -%} Coche seulement dans la colonne mise en avant : une croix sur une qualité réelle des autres matières serait trompeuse. {%- endcomment -%}
+                          {%- if i == highlight -%}
+                            <svg class="alpoya-tableau__icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" width="16" height="16"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                          {%- endif -%}
+                          <span>{{ block.settings[key] | escape }}</span>
+                        </span>
+                      {%- else -%}
+                        {{- block.settings[key] | escape -}}
+                      {%- endif -%}
                     </td>
                   {%- endif -%}
                 {%- endfor -%}
               </tr>
             {%- endfor -%}
           </tbody>
+          {%- if comparatif and section.settings.highlight_footer != blank -%}
+            <tfoot>
+              <tr>
+                {%- for i in (1..column_count) -%}
+                  {%- if i == highlight -%}
+                    <td class="alpoya-tableau__cell--highlight alpoya-tableau__foot">
+                      {{- section.settings.highlight_footer | escape -}}
+                    </td>
+                  {%- else -%}
+                    <td></td>
+                  {%- endif -%}
+                {%- endfor -%}
+              </tr>
+            </tfoot>
+          {%- endif -%}
         </table>
       </div>
     {%- endif -%}
@@ -104,6 +136,11 @@
   "class": "section",
   "max_blocks": 12,
   "settings": [
+    {
+      "type": "text",
+      "id": "caption",
+      "label": "Sur-titre"
+    },
     {
       "type": "inline_richtext",
       "id": "heading",
@@ -162,6 +199,21 @@
         { "value": "4", "label": "Colonne 4" }
       ],
       "default": "0"
+    },
+    {
+      "type": "select",
+      "id": "style",
+      "label": "Style",
+      "options": [
+        { "value": "simple", "label": "Tableau simple" },
+        { "value": "comparatif", "label": "Comparatif (colonne mise en avant avec coches)" }
+      ],
+      "default": "simple"
+    },
+    {
+      "type": "text",
+      "id": "highlight_footer",
+      "label": "Texte sous la colonne mise en avant (style comparatif)"
     },
     {
       "type": "richtext",
