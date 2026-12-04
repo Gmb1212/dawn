@@ -117,7 +117,7 @@ Pas de page « Tous les produits » : le menu « Chaussettes » mène directemen
 ### En-tête et menu
 
 - Barre d'annonce vert forêt : « Livraison offerte dès 3 paires » · « Retours simples en France » (CONDITIONNEL) · « Satisfait ou remboursé [X] jours ».
-- Menu principal (`main-menu`, à remplir par Paul dans Shopify) : Chaussettes · Idées cadeaux · Notre matière · Guide des tailles. Le contact est dans le pied de page et la FAQ.
+- Menu principal (`main-menu`) : ~~Chaussettes · Idées cadeaux · Notre matière · Guide des tailles~~ → **remplacé le 04/12/2026 par Accueil · Chaussettes · À propos · Contact** (voir §6 bis).
 - Logo, recherche, compte, panier. Mobile : logo centré, menu burger.
 
 ### Page d'accueil (ordre)
@@ -183,6 +183,13 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - Les politiques s'affichent automatiquement dans le pied de page (réglage « Afficher les liens vers les politiques »). Adresses Shopify : `/policies/terms-of-sale` (CGV, case Shopify « Conditions de vente »), `/policies/legal-notice`, `/policies/shipping-policy`, `/policies/refund-policy`, `/policies/privacy-policy`.
 - Page Contact : modèle `page.contact` traduit (texte d'accueil + formulaire), adresse `/pages/contact`.
 - Point de vigilance RGPD : si le fournisseur chinois expédie directement, le nom et l'adresse des clients sont transférés hors UE ; c'est indiqué (à compléter) dans la politique de confidentialité.
+
+### 04/12/2026 : menu et formes (demandes de Paul, inspirées d'Olive & Jet)
+
+- **Menu principal VALIDÉ (remplace celui du 30/11) :** Accueil · Chaussettes · À propos · Contact. Idées cadeaux, Notre matière et Guide des tailles restent accessibles par le pied de page (menu « Navigation » : À propos, Chaussettes, Idées cadeaux, Notre matière ; menu « Aide » : Contact, Guide des tailles) et par la fiche produit.
+- Pas d'entrée « Avis » tant qu'il n'y a pas de vrais avis. Paul a demandé des avis « comme les autres » : refusé (faux avis interdits) ; la section avis reste masquée.
+- **Coins arrondis :** boutons et champs 12 px ; cartes, encadrés, photos et fenêtres 16 px (réglages du thème) ; sections Alpoya arrondies dans `assets/alpoya.css` (§6).
+- Page « Bientôt ouvert » (mot de passe) traduite, décor argile retiré. Mention « propulsé par Shopify » retirée du pied de page.
 
 ## 7. Informations encore manquantes (placeholders)
 

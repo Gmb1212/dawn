@@ -86,3 +86,18 @@ h2,
 .product__info-container .price .price-item {
   font-size: calc(2.2rem / var(--font-body-scale));
 }
+
+/* 6. Coins arrondis (04/12/2026, demande de Paul, inspiré d'Olive & Jet).
+      Les éléments Dawn suivent les réglages « Rayon » du thème ; ici, les sections Alpoya sur mesure. */
+.alpoya-packs__card,
+.alpoya-tableau__frame,
+.alpoya-pack__label {
+  border-radius: 1.6rem;
+}
+
+.alpoya-packs__badge,
+.alpoya-pack__badge {
+  border-radius: 10rem;
+}
+
+/* Les boutons (.button) suivent déjà le réglage « Rayon des boutons » du thème. */
