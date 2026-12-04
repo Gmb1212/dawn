@@ -191,6 +191,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Coins arrondis :** boutons et champs 12 px ; cartes, encadrés, photos et fenêtres 16 px (réglages du thème) ; sections Alpoya arrondies dans `assets/alpoya.css` (§6).
 - **Cartes de packs retirées de la page d'accueil** (section `packs` masquée, réactivable dans l'éditeur) : les packs se choisissent sur la fiche produit (Kaching). Elles restent sur la page Idées cadeaux.
 - **Tableau comparatif façon Olive & Jet** (accueil, fiche produit, page Notre matière) : section `alpoya-tableau` en style « comparatif » : sur-titre « Comparez », colonne « Alpaga » en premier, en vert forêt avec coches, Coton et Laine classique en gris **sans croix** (une croix sur une qualité réelle serait trompeuse), garantie sous la colonne Alpoya. Tient dans l'écran sur mobile.
+- **Section « Trouvez votre taille » retirée de la page d'accueil** (section `tailles` masquée, réactivable) : le guide reste sur la fiche produit (fenêtre + accordéon) et sur la page Guide des tailles.
 - Page « Bientôt ouvert » (mot de passe) traduite, décor argile retiré. Mention « propulsé par Shopify » retirée du pied de page.
 
 ## 7. Informations encore manquantes (placeholders)
