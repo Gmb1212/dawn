@@ -41,21 +41,13 @@
             "button_link": "/products/chaussettes-en-alpaga",
             "button_style_secondary": false
           }
-        },
-        "hero-proofs": {
-          "type": "text",
-          "settings": {
-            "text": "<p><a href=\"/pages/idees-cadeaux\" title=\"Idées cadeaux\">Offrir une paire →</a></p><p>[À DÉFINIR : X] % d'alpaga · Satisfait ou remboursé [À DÉFINIR : X] jours · [CONDITIONNEL : Retours simples en France]</p><p>[IMAGE PROVISOIRE (IA) : à remplacer par une vraie photo avant la publication]</p>",
-            "text_style": "body"
-          }
         }
       },
       "block_order": [
         "hero-caption",
         "hero-heading",
         "hero-text",
-        "hero-button",
-        "hero-proofs"
+        "hero-button"
       ],
       "settings": {
         "height": "adapt",
