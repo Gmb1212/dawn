@@ -102,35 +102,25 @@
             "link_label": "",
             "link": ""
           }
-        },
-        "benefice-alpaga": {
-          "type": "column",
-          "settings": {
-            "title": "[À DÉFINIR : X] % d'alpaga",
-            "text": "<p>La composition exacte est indiquée sur chaque produit.</p>",
-            "link_label": "",
-            "link": ""
-          }
         }
       },
       "block_order": [
         "benefice-chaud",
         "benefice-sec",
-        "benefice-gratte",
-        "benefice-alpaga"
+        "benefice-gratte"
       ],
       "settings": {
         "title": "",
         "heading_size": "h2",
         "image_width": "third",
         "image_ratio": "adapt",
-        "columns_desktop": 4,
+        "columns_desktop": 3,
         "column_alignment": "center",
         "background_style": "none",
         "button_label": "",
         "button_link": "",
         "color_scheme": "scheme-1",
-        "columns_mobile": "2",
+        "columns_mobile": "1",
         "swipe_on_mobile": false,
         "padding_top": 20,
         "padding_bottom": 20

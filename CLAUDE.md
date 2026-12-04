@@ -122,7 +122,7 @@ Pas de page « Tous les produits » : le menu « Chaussettes » mène directemen
 
 ### Page d'accueil (ordre)
 
-1. Barre d'annonce · 2. En-tête · 3. Bannière principale (texte à gauche, photo à droite ; image propre au mobile) · 4. Bandeau 4 bénéfices · 5. Packs 1 / 3 « Recommandé » / 6 avec prix par paire · 6. Comparatif coton / laine / alpaga (qualitatif, aucun chiffre) · 7. Notre matière (composition exacte) · 8. Avis (masqué sans vrais avis) · 9. Guide des tailles (résumé) · 10. Section cadeau (vert forêt) · 11. Garanties et service client · 12. FAQ (4 à 6 questions) · 13. Pied de page (anthracite).
+1. Barre d'annonce · 2. En-tête · 3. Bannière principale (texte à gauche, photo à droite ; image propre au mobile) · 4. Bandeau **3** bénéfices avec pictogrammes (décision du 04/12/2026, voir §6 bis) · 5. Packs 1 / 3 « Recommandé » / 6 avec prix par paire · 6. Comparatif coton / laine / alpaga (qualitatif, aucun chiffre) · 7. Notre matière (composition exacte) · 8. Avis (masqué sans vrais avis) · 9. Guide des tailles (résumé) · 10. Section cadeau (vert forêt) · 11. Garanties et service client · 12. FAQ (4 à 6 questions) · 13. Pied de page (anthracite).
 
 ### Fiche produit (ordre)
 
@@ -193,6 +193,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Tableau comparatif façon Olive & Jet** (accueil, fiche produit, page Notre matière) : section `alpoya-tableau` en style « comparatif » : sur-titre « Comparez », colonne « Alpaga » en premier, en vert forêt avec coches, Coton et Laine classique en gris **sans croix** (une croix sur une qualité réelle serait trompeuse), garantie sous la colonne Alpoya. Tient dans l'écran sur mobile.
 - **Section « Trouvez votre taille » retirée de la page d'accueil** (section `tailles` masquée, réactivable) : le guide reste sur la fiche produit (fenêtre + accordéon) et sur la page Guide des tailles.
 - **Section cadeau (vert forêt) retirée de la page d'accueil** (section `cadeau` masquée, réactivable) : elle reste sur la fiche produit et la page Idées cadeaux.
+- **Bandeau des bénéfices de l'accueil : 3 bénéfices, plus de pourcentage** (décision de Paul) : « Chaud sans l'épaisseur » (thermomètre), « Pieds au sec » (circulation de l'air), « Ne gratte pas » (plume). Pictogrammes SVG en trait fin, vert forêt #263E34, 40 px ordinateur / 32 px mobile, centrés, 3 colonnes sur ordinateur, 1 colonne sur mobile (`assets/alpoya.css` §7, ciblant la section `benefices` ; les pictogrammes suivent l'**ordre** des colonnes). **Ne jamais remettre le bloc « [X] % d'alpaga » sur la page d'accueil** : comme chez Olive & Jet, la composition exacte se donne uniquement sur la fiche produit, dans la rubrique déroulante de composition (actuellement « Composition et détails », + « Entretien » séparé), et seulement après confirmation écrite du fournisseur.
 - Page « Bientôt ouvert » (mot de passe) traduite, décor argile retiré. Mention « propulsé par Shopify » retirée du pied de page.
 
 ## 7. Informations encore manquantes (placeholders)
