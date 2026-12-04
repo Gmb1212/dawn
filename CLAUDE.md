@@ -174,7 +174,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 
 ### 03/12/2026 : prix et fournisseur
 
-- **Prix d'une paire VALIDÉ : 29,90 €** (décision de Paul). Prix des packs VALIDÉS (réglés dans Kaching en « Prix fixe », arrondi des prix Kaching **désactivé**) : **3 paires 75,90 €** (soit 25,30 € la paire, −15 %), **6 paires 134,90 €** (soit 22,48 € la paire, −25 %). Les cartes de packs du thème (accueil, Idées cadeaux) reprennent ces prix à la main : à mettre à jour si les prix Kaching changent.
+- **Prix d'une paire VALIDÉ : 29,90 €** (décision de Paul). Prix des packs VALIDÉS **le 04/12/2026 (remplacent 75,90 € / 134,90 €)**, mêmes remises qu'Olive & Jet (réglés dans Kaching en « Prix fixe », arrondi des prix Kaching **désactivé**) : **3 paires 59,90 €** (soit 19,97 € la paire, −33 %), **6 paires 89,90 €** (soit 14,98 € la paire, −50 %). Marge estimée avant publicité ≈ 27 € (pack 3) et ≈ 33 € (pack 6) : marge serrée sur le pack 6 une fois la pub payée. **« 1 paire » est sélectionnée par défaut** dans Kaching ; l'étiquette « Recommandé » reste sur 3 paires. Les cartes de packs du thème (accueil, Idées cadeaux) reprennent ces prix à la main : à mettre à jour si les prix Kaching changent.
 - Devis fournisseur retenu (en attente de confirmation de la composition) : livraison France comprise, 1 paire 9,90 $, 3 paires 24,10 $, puis 7,10 $ par paire supplémentaire (6 paires ≈ 45,40 $). Délai annoncé **8 à 13 jours**. Couleurs : gris foncé et noir. Matière annoncée « Alpaca wool » **sans pourcentage** : la composition exacte reste [À DÉFINIR] et doit être confirmée par écrit avant d'affirmer quoi que ce soit.
 
 ### 03/12/2026 : pages obligatoires (étape 10)
