@@ -189,6 +189,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Menu principal VALIDÉ (remplace celui du 30/11) :** Accueil · Chaussettes · À propos · Contact. Idées cadeaux, Notre matière et Guide des tailles restent accessibles par le pied de page (menu « Navigation » : À propos, Chaussettes, Idées cadeaux, Notre matière ; menu « Aide » : Contact, Guide des tailles) et par la fiche produit.
 - Pas d'entrée « Avis » tant qu'il n'y a pas de vrais avis. Paul a demandé des avis « comme les autres » : refusé (faux avis interdits) ; la section avis reste masquée.
 - **Coins arrondis :** boutons et champs 12 px ; cartes, encadrés, photos et fenêtres 16 px (réglages du thème) ; sections Alpoya arrondies dans `assets/alpoya.css` (§6).
+- **Cartes de packs retirées de la page d'accueil** (section `packs` masquée, réactivable dans l'éditeur) : les packs se choisissent sur la fiche produit (Kaching). Elles restent sur la page Idées cadeaux.
 - Page « Bientôt ouvert » (mot de passe) traduite, décor argile retiré. Mention « propulsé par Shopify » retirée du pied de page.
 
 ## 7. Informations encore manquantes (placeholders)
