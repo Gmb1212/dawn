@@ -158,6 +158,49 @@
   margin-top: 0.3rem;
 }
 
+/* Version plus discrète (04/12/2026, demande de Paul, proportions proches d'Olive & Jet) :
+   carte moins large, texte plus petit, lignes plus serrées, ombre plus légère. */
+.alpoya-tableau__frame--comparatif {
+  max-width: 76rem;
+  padding: 2rem 1.6rem;
+  box-shadow: 0 1.2rem 3.6rem rgba(37, 40, 37, 0.1);
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table {
+  font-size: 1.4rem;
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table th,
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table td {
+  padding: 1rem 1.2rem;
+  line-height: 1.4;
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table thead th,
+.alpoya-tableau__frame--comparatif .alpoya-tableau__table tbody th {
+  font-size: 1.25rem;
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__foot {
+  font-size: 1.2rem;
+}
+
+.alpoya-tableau__frame--comparatif .alpoya-tableau__icon {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+/* Titre un peu plus petit au-dessus du comparatif. */
+.alpoya-tableau:has(.alpoya-tableau__frame--comparatif) .alpoya-tableau__heading {
+  font-size: calc(var(--font-heading-scale) * 2.4rem);
+}
+
+@media screen and (min-width: 750px) {
+  .alpoya-tableau:has(.alpoya-tableau__frame--comparatif) .alpoya-tableau__heading {
+    font-size: calc(var(--font-heading-scale) * 2.8rem);
+  }
+}
+
 /* Mobile : le tableau tient dans l'écran, sans défilement. */
 @media screen and (max-width: 749px) {
   .alpoya-tableau__frame--comparatif {
