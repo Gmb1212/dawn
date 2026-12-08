@@ -201,6 +201,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Barre d'annonce en défilement automatique** (08/12/2026, demande de Paul) : réglage Dawn « rotation automatique », un message toutes les 5 secondes, flèches conservées.
 - **Garantie « Satisfait ou remboursé » VALIDÉE : 30 jours** (08/12/2026, décision de Paul). Remplace tous les « [X] jours » du thème et des politiques ; conditions précises (état, frais de retour) encore [À DÉFINIR]. **Paul doit la tenir** : garantie annoncée = engagement (guideline §2).
 - **Barre d'annonce (08/12/2026)** : 3 messages qui défilent : « 2 achetées + 1 offerte » · « Livraison gratuite dès 3 paires » · « Satisfait ou remboursé 30 jours ». « Retours simples en France » retiré (pas d'adresse de retour en France). Refusés : « 2 achetées 2 offertes » (ne correspond à aucun pack) et « Livraison gratuite » sans condition (fausse en dessous de 3 paires).
+- **Logos de paiement (trust badges, 08/12/2026)** : activés dans le pied de page et sous « Ajouter au panier » (bloc `paiement` de la fiche produit, styles `assets/alpoya.css` §9). Ils n'affichent **que les moyens de paiement réellement activés** dans Shopify (`shop.enabled_payment_types`) : invisibles tant que les paiements ne sont pas activés. Jamais de faux badges (« 100 % sécurisé », SSL, logos non acceptés).
 - Page « Bientôt ouvert » (mot de passe) traduite, décor argile retiré. Mention « propulsé par Shopify » retirée du pied de page.
 
 ## 7. Informations encore manquantes (placeholders)
