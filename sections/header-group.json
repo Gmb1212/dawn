@@ -26,21 +26,21 @@
         "annonce-livraison": {
           "type": "announcement",
           "settings": {
-            "text": "Livraison offerte dès 3 paires",
+            "text": "2 achetées + 1 offerte",
             "link": ""
           }
         },
         "annonce-retours": {
           "type": "announcement",
           "settings": {
-            "text": "[CONDITIONNEL : Retours simples en France]",
+            "text": "Livraison gratuite dès 3 paires",
             "link": ""
           }
         },
         "annonce-garantie": {
           "type": "announcement",
           "settings": {
-            "text": "Satisfait ou remboursé [À DÉFINIR : X] jours",
+            "text": "Satisfait ou remboursé 30 jours",
             "link": ""
           }
         }

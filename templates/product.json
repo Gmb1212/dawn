@@ -89,7 +89,7 @@
             "icon_1": "leaf",
             "heading_1": "[À DÉFINIR : X] % d'alpaga",
             "icon_2": "check_mark",
-            "heading_2": "Satisfait ou remboursé [À DÉFINIR : X] jours",
+            "heading_2": "Satisfait ou remboursé 30 jours",
             "icon_3": "none",
             "heading_3": ""
           }
@@ -134,7 +134,7 @@
           "settings": {
             "heading": "Livraison et retours",
             "icon": "truck",
-            "content": "<p>Livraison offerte dès 3 paires. Délais : [À DÉFINIR : délais réels].</p><p>Satisfait ou remboursé [À DÉFINIR : X] jours.</p><p>Vous disposez de 14 jours pour vous rétracter. [CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p>",
+            "content": "<p>Livraison offerte dès 3 paires. Délais : [À DÉFINIR : délais réels].</p><p>Satisfait ou remboursé 30 jours.</p><p>Vous disposez de 14 jours pour vous rétracter. [CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p>",
             "page": ""
           }
         },
@@ -332,7 +332,7 @@
         "padding_bottom": 36,
         "caption": "Comparez",
         "style": "comparatif",
-        "highlight_footer": "Satisfait ou remboursé [À DÉFINIR : X] jours"
+        "highlight_footer": "Satisfait ou remboursé 30 jours"
       }
     },
     "garanties": {
@@ -342,7 +342,7 @@
           "type": "column",
           "settings": {
             "title": "Satisfait ou remboursé",
-            "text": "<p>[À DÉFINIR : X] jours pour changer d'avis.</p>",
+            "text": "<p>30 jours pour changer d'avis.</p>",
             "link_label": "",
             "link": ""
           }
