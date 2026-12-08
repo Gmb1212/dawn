@@ -37,7 +37,7 @@
         "hero-button": {
           "type": "button",
           "settings": {
-            "button_label": "Je réchauffe mes pieds",
+            "button_label": "Découvrir",
             "button_link": "/products/chaussettes-en-alpaga",
             "button_style_secondary": false
           }
