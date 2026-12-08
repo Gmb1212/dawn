@@ -155,6 +155,12 @@
             "content": "<p>Choisissez « 1 paire », « 3 paires » ou « 6 paires » ci-dessus. Pour chaque paire du pack, vous choisissez sa couleur et sa taille : vous pouvez donc mélanger noir et gris chiné, et des tailles différentes.</p><p>La remise du pack et la livraison offerte (dès 3 paires) s'appliquent automatiquement dans le panier.</p>",
             "page": ""
           }
+        },
+        "paiement": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- comment -%} Logos des moyens de paiement réellement activés dans Shopify (vide tant que les paiements ne sont pas activés). {%- endcomment -%}\n{%- if shop.enabled_payment_types.size > 0 -%}\n  <div class=\"alpoya-paiement\">\n    <p class=\"alpoya-paiement__titre\">Paiement sécurisé</p>\n    <ul class=\"alpoya-paiement__liste list-unstyled\" role=\"list\">\n      {%- for type in shop.enabled_payment_types -%}\n        <li>{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>\n      {%- endfor -%}\n    </ul>\n  </div>\n{%- endif -%}"
+          }
         }
       },
       "block_order": [
@@ -168,6 +174,7 @@
         "guide-tailles",
         "quantity_selector",
         "buy_buttons",
+        "paiement",
         "livraison",
         "reassurance-1",
         "reassurance-2",
