@@ -170,7 +170,7 @@
         "heading": "Nos chaussettes en alpaga",
         "heading_size": "h2",
         "text": "<p>Noir ou gris chiné : vous choisissez la couleur et la taille sur la page du produit. Vous pouvez mélanger les couleurs et les tailles dans un pack.</p>",
-        "footnote": "<p>Livraison offerte dès 3 paires · Satisfait ou remboursé [À DÉFINIR : X] jours</p>",
+        "footnote": "<p>Livraison offerte dès 3 paires · Satisfait ou remboursé 30 jours</p>",
         "color_scheme": "scheme-1",
         "padding_top": 36,
         "padding_bottom": 36
@@ -240,7 +240,7 @@
         "padding_bottom": 36,
         "caption": "Comparez",
         "style": "comparatif",
-        "highlight_footer": "Satisfait ou remboursé [À DÉFINIR : X] jours"
+        "highlight_footer": "Satisfait ou remboursé 30 jours"
       }
     },
     "matiere": {
@@ -547,7 +547,7 @@
         "reassurance-garantie": {
           "type": "column",
           "settings": {
-            "title": "Satisfait ou remboursé [À DÉFINIR : X] jours",
+            "title": "Satisfait ou remboursé 30 jours",
             "text": "",
             "link_label": "",
             "link": ""
