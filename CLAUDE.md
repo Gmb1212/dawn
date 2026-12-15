@@ -221,6 +221,13 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **1 paire 24,90 € · 3 paires 49,90 € · 6 paires 79,90 €** (remplacent 29,90 / 59,80 / 89,70). Prix réglés dans Shopify (18 variantes) et dans Kaching (« Prix fixe »).
 - 49,90 € ≠ 2 × 24,90 € et 79,90 € ≠ 3 × 24,90 € : les mentions « 2 achetées + 1 offerte » / « 3 achetées + 3 offertes » ne sont **plus vraies** et ont été retirées (barre d'annonce : « -33 % dès 3 paires », exact : 49,90 au lieu de 74,70 € ; cartes de packs : prix par paire 16,63 € et 13,32 €). Ne pas les remettre sans prix exacts.
 
+### 15/12/2026 : nouvelle FAQ de la page d'accueil (demande de Paul, inspirée d'Olive & Jet)
+
+- Section `faq` de l'accueil (`collapsible-content` de Dawn) : titre centré « Vous avez des questions ? Nous avons les réponses. », fond ivoire, questions en DM Sans gras vert forêt, symboles + / − (style dans `assets/alpoya.css` §10), toutes fermées par défaut. Chaque question est un bloc modifiable dans l'éditeur.
+- 7 questions écrites par Paul : qui est derrière Alpoya et où sont fabriquées les chaussettes (Chine, dit clairement) · d'où provient la laine d'alpaga · à qui s'adressent les chaussettes · mélanger tailles et couleurs dans les packs · qualités de la fibre · porter toute l'année · retours. Elles remplacent l'ancienne FAQ de l'accueil (trop fines, durée, lavage, taille, mélange, fabrication). Les FAQ des autres pages ne changent pas.
+- **Question « D'où provient notre laine d'alpaga ? » (Andes) : bloc MASQUÉ** (`disabled`) tant que le fournisseur n'a pas confirmé par écrit l'origine de la fibre (CONDITIONNEL). Paul l'affiche dans l'éditeur une fois la confirmation reçue.
+- **À confirmer avant l'ouverture** : origine exacte de la fibre, fonctionnement des packs (réduction Kaching sur couleurs et tailles mélangées), conditions de retour et d'échange (politique de retour).
+
 ## 7. Informations encore manquantes (placeholders)
 
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.

@@ -462,66 +462,76 @@
     "faq": {
       "type": "collapsible-content",
       "blocks": {
-        "faq-fines": {
+        "faq-fondateur": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Ne sont-elles pas trop fines ?",
+            "heading": "Qui se cache derrière Alpoya et où sont fabriquées vos chaussettes ?",
             "icon": "none",
-            "row_content": "<p>[À DÉFINIR : épaisseur et renforts, après le test des échantillons]</p>"
+            "row_content": "<p>Alpoya a été fondée par un jeune entrepreneur français, fasciné par les alpagas et les qualités remarquables de leur fibre.</p><p>Cette découverte a donné naissance à une marque animée par une ambition simple : faire connaître cette matière naturelle au plus grand nombre, à travers un essentiel du quotidien, les chaussettes.</p><p>En collaborant avec des partenaires spécialisés dans la fabrication textile en Chine, nous souhaitons mettre en valeur les qualités naturelles de la fibre d'alpaga et proposer des chaussettes qui associent douceur, qualité et confort au fil des saisons.</p><p>Notre ambition : faire du confort naturel une évidence au quotidien.</p>"
           }
         },
-        "faq-duree": {
+        "faq-origine": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Combien de temps durent-elles ?",
+            "heading": "D'où provient notre laine d'alpaga ?",
             "icon": "none",
-            "row_content": "<p>[À DÉFINIR : durée de vie et renforts du talon et de la pointe, après le test des échantillons]</p>"
-          }
+            "row_content": "<p>Notre fibre d'alpaga trouve ses origines en Amérique du Sud, au cœur des Andes, où l'élevage de ces animaux fait partie des traditions locales depuis des générations.</p><p>Habitués aux écarts de température en altitude, les alpagas développent une toison aux qualités naturelles remarquables. Une fois récoltée, cette fibre est travaillée pour créer un textile doux, léger et agréable à porter.</p><p>C'est toute la richesse de cette matière que nous souhaitons vous faire découvrir à travers nos chaussettes Alpoya, pour un confort naturel au fil des saisons.</p>"
+          },
+          "disabled": true
         },
-        "faq-lavage": {
+        "faq-pour-qui": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Comment les laver ?",
+            "heading": "À qui s'adressent les chaussettes Alpoya ?",
             "icon": "none",
-            "row_content": "<p>[À DÉFINIR : entretien selon l'étiquette du fournisseur]</p>"
-          }
-        },
-        "faq-taille": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Et si la taille ne va pas ?",
-            "icon": "none",
-            "row_content": "<p>Notre guide des tailles indique la pointure et le tour de mollet. [À DÉFINIR : conditions d'échange]</p>"
+            "row_content": "<p>Nos chaussettes s'adressent à toutes les personnes qui recherchent du confort et de la polyvalence, que ce soit pour une journée active ou un moment de détente.</p><p>Elles sont idéales pour :</p><ul><li><strong>Les randonneurs et les promeneurs</strong> : pour leurs activités en plein air.</li><li><strong>Les professionnels</strong> : pour leurs longues journées de travail.</li><li><strong>Les personnes frileuses</strong> : pour les journées et les matinées fraîches.</li><li><strong>Les amateurs de confort</strong> : pour leurs moments de détente à la maison.</li><li><strong>Tous ceux qui recherchent un confort naturel</strong> : pour profiter de chaque journée, quelle que soit la saison.</li></ul><p>Que vous soyez en pleine activité ou tranquillement chez vous, Alpoya souhaite vous accompagner à chaque pas.</p>"
           }
         },
         "faq-melange": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Puis-je mélanger les couleurs et les tailles dans un pack ?",
+            "heading": "Comment mélanger les tailles et les couleurs tout en bénéficiant de la réduction ?",
             "icon": "none",
-            "row_content": "<p>Oui. Dans le pack 3 ou 6 paires, vous choisissez la couleur et la taille de chaque paire. La remise s'applique automatiquement dans le panier.</p>"
+            "row_content": "<p>Avec nos six coloris, vous pouvez composer votre sélection selon vos envies, pour vous-même ou pour vos proches.</p><p>Choisissez vos couleurs, vos tailles et l'offre qui vous convient parmi nos packs de 1, 3 ou 6 paires.</p>"
           }
         },
-        "faq-fabrication": {
+        "faq-fibre": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Où sont-elles fabriquées ?",
+            "heading": "Qu'est-ce qui rend la fibre d'alpaga si exceptionnelle ?",
             "icon": "none",
-            "row_content": "<p>Nos chaussettes sont fabriquées en Chine par notre fournisseur. Leur composition exacte est indiquée sur la fiche produit.</p>"
+            "row_content": "<p>L'alpaga est une fibre naturelle qui réunit plusieurs qualités recherchées : douceur, légèreté et isolation thermique.</p><p>Appréciée pour son confort et ses propriétés naturelles, elle trouve parfaitement sa place dans les vêtements du quotidien.</p><p>Chez Alpoya, nous avons choisi de mettre cette matière à l'honneur pour vous faire découvrir une nouvelle expérience de confort.</p>"
+          }
+        },
+        "faq-saisons": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Peut-on porter les chaussettes Alpoya toute l'année ?",
+            "icon": "none",
+            "row_content": "<p>Le confort n'a pas de saison !</p><p>Notre ambition est de vous accompagner tout au long de l'année, lors de vos promenades printanières, de vos activités quotidiennes ou de vos soirées hivernales.</p><p>Alpoya est avant tout une marque de confort naturel au quotidien, et pas uniquement une marque de chaussettes d'hiver.</p>"
+          }
+        },
+        "faq-retour": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Puis-je retourner mes chaussettes si elles ne me conviennent pas ?",
+            "icon": "none",
+            "row_content": "<p>Votre satisfaction est essentielle pour nous.</p><p>Si vos chaussettes ne vous conviennent pas ou si vous avez choisi la mauvaise taille, contactez notre service client. Nous vous accompagnerons dans votre démarche de retour ou d'échange, conformément à notre politique de retour.</p>"
           }
         }
       },
       "block_order": [
-        "faq-fines",
-        "faq-duree",
-        "faq-lavage",
-        "faq-taille",
+        "faq-fondateur",
+        "faq-origine",
+        "faq-pour-qui",
         "faq-melange",
-        "faq-fabrication"
+        "faq-fibre",
+        "faq-saisons",
+        "faq-retour"
       ],
       "settings": {
         "caption": "",
-        "heading": "Vos questions",
+        "heading": "Vous avez des questions ? Nous avons les réponses.",
         "heading_size": "h2",
         "heading_alignment": "center",
         "layout": "none",
@@ -530,8 +540,8 @@
         "open_first_collapsible_row": false,
         "image_ratio": "adapt",
         "desktop_layout": "image_second",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 48,
+        "padding_bottom": 48
       }
     },
     "reassurance": {

@@ -229,3 +229,86 @@ h2,
   width: 3.8rem;
   height: 2.4rem;
 }
+
+/* 10. FAQ de la page d'accueil (15/12/2026, demande de Paul, inspirée d'Olive & Jet).
+       Questions en DM Sans gras vert forêt, symboles + / − à droite, fines lignes beiges,
+       toutes fermées par défaut. Ne cible que la section « faq » de la page d'accueil. */
+[id$='__faq'] .collapsible-content__heading {
+  text-align: center;
+}
+
+[id$='__faq'] .accordion {
+  border-top: 0.1rem solid #d8c5ab;
+  border-bottom: 0.1rem solid #d8c5ab;
+}
+
+[id$='__faq'] .accordion + .accordion {
+  border-top: none;
+}
+
+[id$='__faq'] .accordion summary {
+  padding: 2.2rem 0;
+}
+
+[id$='__faq'] .accordion__title {
+  font-family: var(--font-body-family);
+  font-weight: 700;
+  font-size: 1.8rem;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: #263e34;
+}
+
+[id$='__faq'] .accordion summary .icon-caret {
+  display: none;
+}
+
+[id$='__faq'] .accordion summary::after {
+  content: '+';
+  position: absolute;
+  right: 0.4rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-body-family);
+  font-size: 2.8rem;
+  font-weight: 400;
+  line-height: 1;
+  color: #263e34;
+}
+
+[id$='__faq'] .accordion details[open] > summary::after {
+  content: '−';
+}
+
+[id$='__faq'] .accordion__content {
+  font-family: var(--font-body-family);
+  font-weight: 400;
+  line-height: 1.6;
+  margin-bottom: 2.4rem;
+  padding: 0;
+}
+
+[id$='__faq'] .accordion__content p {
+  margin: 0 0 1.2rem;
+}
+
+[id$='__faq'] .accordion__content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.2rem;
+}
+
+[id$='__faq'] .accordion__content li {
+  position: relative;
+  padding-left: 2.6rem;
+  margin-bottom: 0.8rem;
+}
+
+[id$='__faq'] .accordion__content li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;
+  color: #263e34;
+}
