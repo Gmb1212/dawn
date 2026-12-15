@@ -236,6 +236,10 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Liens « Idées cadeaux », « Notre matière » et « Guide des tailles » masqués dans le pied de page** par le thème (liste dans `sections/footer.liquid`), même s'ils restent dans les menus Shopify « Navigation » et « Aide ». Les pages existent toujours (accessibles depuis la fiche produit). Pour les remettre : retirer l'adresse de la liste.
 - Logos de paiement : icônes natives Shopify en couleur, **uniquement les moyens réellement activés** (`shop.enabled_payment_types`) ; rien ne s'affiche tant que les paiements ne sont pas activés.
 
+### 15/12/2026 : anciennes photos retirées de la fiche produit
+
+- Sections « Notre matière » (`matiere`, paire noir / gris à plat) et cadeau (`cadeau`, couple sur le canapé avec les anciennes chaussettes) **masquées sur la fiche produit** (réactivables dans l'éditeur) : elles montraient l'ancien modèle. À remettre avec de vraies photos du nouveau modèle.
+
 ## 7. Informations encore manquantes (placeholders)
 
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.
