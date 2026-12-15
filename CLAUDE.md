@@ -100,7 +100,7 @@ Promo permanente dans la barre d'annonce · chiffres non prouvés (« 3× plus c
 | Panier | `/cart` | Tiroir latéral |
 | Pages légales | Politiques Shopify | Mentions légales, CGV, retours et remboursements, confidentialité |
 
-Pas de page « Tous les produits » : le menu « Chaussettes » mène directement à la fiche produit. **03/12/2026 :** page « À propos » ajoutée (étape 10 de la formation de Paul) : modèle `page.a-propos`, adresse `/pages/a-propos`, histoire [À DÉFINIR] à écrire par Paul avec ses mots.
+Pas de page « Tous les produits » : le menu « Chaussettes » mène directement à la fiche produit. **03/12/2026 :** page « À propos » ajoutée (étape 10 de la formation de Paul) : modèle `page.a-propos`, adresse `/pages/a-propos`, histoire écrite par Paul (15/12/2026), mise en page façon Olive & Jet : image + « Notre histoire » / « Un petit alpaga, une grande ambition. », puis la suite sur fond beige avec la signature. La section « Où sont fabriquées nos chaussettes ? » (Chine) est **masquée** sur cette page (demande de Paul, 15/12/2026) ; l'information reste dans la FAQ (réponse VALIDÉE). Ne jamais écrire ni laisser entendre que les chaussettes sont fabriquées en France. « Originaires des Andes » parle des animaux, pas de l'origine de la fibre (toujours CONDITIONNEL).
 
 ### Packs (décision du 30/11/2026)
 
@@ -206,6 +206,6 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 
 ## 7. Informations encore manquantes (placeholders)
 
-Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise, histoire « À propos ».
+Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.
 
 Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages légales §7.4, ton et textes validés §8, bonnes pratiques mobile §9) est dans le guideline.
