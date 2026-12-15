@@ -100,7 +100,7 @@ Promo permanente dans la barre d'annonce · chiffres non prouvés (« 3× plus c
 | Panier | `/cart` | Tiroir latéral |
 | Pages légales | Politiques Shopify | Mentions légales, CGV, retours et remboursements, confidentialité |
 
-Pas de page « Tous les produits » : le menu « Chaussettes » mène directement à la fiche produit. **03/12/2026 :** page « À propos » ajoutée (étape 10 de la formation de Paul) : modèle `page.a-propos`, adresse `/pages/a-propos`, histoire écrite par Paul (15/12/2026), mise en page façon Olive & Jet : image + « Notre histoire » / « Un petit alpaga, une grande ambition. », puis la suite sur fond beige avec la signature. La section « Où sont fabriquées nos chaussettes ? » (Chine) reste juste après l'histoire : « L'aventure commence en France » parle de l'entreprise, pas de la fabrication. « Originaires des Andes » parle des animaux, pas de l'origine de la fibre (toujours CONDITIONNEL).
+Pas de page « Tous les produits » : le menu « Chaussettes » mène directement à la fiche produit. **03/12/2026 :** page « À propos » ajoutée (étape 10 de la formation de Paul) : modèle `page.a-propos`, adresse `/pages/a-propos`, histoire écrite par Paul (15/12/2026), mise en page façon Olive & Jet : image + « Notre histoire » / « Un petit alpaga, une grande ambition. », puis la suite sur fond beige avec la signature. La section « Où sont fabriquées nos chaussettes ? » (Chine) est **masquée** sur cette page (demande de Paul, 15/12/2026) ; l'information reste dans la FAQ (réponse VALIDÉE). Ne jamais écrire ni laisser entendre que les chaussettes sont fabriquées en France. « Originaires des Andes » parle des animaux, pas de l'origine de la fibre (toujours CONDITIONNEL).
 
 ### Packs (décision du 30/11/2026)
 
