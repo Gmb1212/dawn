@@ -27,6 +27,14 @@
   }
 {%- endstyle -%}
 
+{%- comment -%} Alpoya (15/12/2026) : illustration originale de montagnes au-dessus du pied de page (couleurs Alpoya). {%- endcomment -%}
+<div class="alpoya-footer-montagnes" aria-hidden="true">
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none" focusable="false">
+    <path fill="#d8c5ab" d="M0 120V78l90-30 70 22 110-52 95 40 80-24 120 46 105-58 90 34 85-18 115 44 100-46 95 30 80-20 110 38 95-20V120z"/>
+    <path fill="#263e34" d="M0 120V96l120-36 80 26 130-46 100 42 90-22 140 40 110-54 100 38 95-14 130 34 110-44 90 26 75-12 70 16V120z"/>
+    <path fill="#f7f4ed" d="M330 40 302 50l14-3 6 5 18-5 18 5zM770 46l-20 10 10-3 6 4 10-4 14 1zM1205 60l-20 8 10-3 6 4 10-4 14 1z"/>
+  </svg>
+</div>
 <footer class="footer color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding">
   {%- liquid
     assign has_social_icons = true
@@ -89,7 +97,15 @@
                   {%- when 'link_list' -%}
                     {%- if block.settings.menu != blank -%}
                       <ul class="footer-block__details-content list-unstyled">
+                        {%- comment -%}
+                          Alpoya (15/12/2026, demande de Paul) : ces pages restent en ligne, mais leurs liens
+                          ne s'affichent plus dans le pied de page, même s'ils sont encore dans le menu Shopify.
+                          Pour les remettre, retirer l'adresse de la liste ci-dessous.
+                        {%- endcomment -%}
+                        {%- assign alpoya_liens_masques = '/pages/idees-cadeaux,/pages/notre-matiere,/pages/guide-des-tailles' | split: ',' -%}
                         {%- for link in block.settings.menu.links -%}
+                          {%- assign alpoya_url = link.url | split: '?' | first -%}
+                          {%- if alpoya_liens_masques contains alpoya_url -%}{%- continue -%}{%- endif -%}
                           <li>
                             <a
                               href="{{ link.url }}"
