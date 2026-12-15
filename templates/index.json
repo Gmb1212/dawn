@@ -505,9 +505,9 @@
         "faq-fabrication": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Où sont-elles fabriquées ?",
+            "heading": "Qui est derrière Alpoya et où sont fabriquées nos chaussettes ?",
             "icon": "none",
-            "row_content": "<p>Nos chaussettes sont fabriquées en Chine par notre fournisseur. Leur composition exacte est indiquée sur la fiche produit.</p>"
+            "row_content": "<p>Alpoya a été fondée par un jeune entrepreneur français, fasciné par les alpagas et leur incroyable toison. Nous avons commencé par les chaussettes : un essentiel du quotidien, idéal pour découvrir le confort de cette fibre.</p><p>Nos chaussettes sont fabriquées en Chine par notre fournisseur. Leur composition exacte est indiquée sur la fiche produit.</p>"
           }
         }
       },
