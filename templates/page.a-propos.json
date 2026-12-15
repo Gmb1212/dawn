@@ -8,33 +8,58 @@
       }
     },
     "histoire": {
-      "type": "rich-text",
+      "type": "image-with-text",
       "blocks": {
+        "histoire-caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Notre histoire",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
         "histoire-heading": {
           "type": "heading",
           "settings": {
-            "heading": "Pourquoi Alpoya ?",
+            "heading": "Un petit alpaga, une grande ambition.",
             "heading_size": "h2"
           }
         },
         "histoire-text": {
           "type": "text",
           "settings": {
-            "text": "<p>[À DÉFINIR : votre histoire en quelques phrases, avec vos mots. Par exemple : qui vous êtes, pourquoi les pieds froids, pourquoi l'alpaga.]</p>"
+            "text_style": "body",
+            "text": "<p>Fondée par un jeune entrepreneur français, Alpoya est née d'une fascination pour les alpagas et leur incroyable toison.</p><p>Originaires des Andes, ces animaux attachants possèdent une fibre naturellement douce et chaude qui mérite d'être davantage connue.</p><p>C'est de cette découverte qu'est née Alpoya, une marque qui porte le nom de son petit alpaga emblématique, avec une mission simple : faire découvrir les qualités de cette fibre au plus grand nombre.</p>"
+          }
+        },
+        "histoire-photo": {
+          "type": "text",
+          "settings": {
+            "text_style": "body",
+            "text": "<p>[IMAGE PROVISOIRE (IA) : à remplacer par une vraie photo avant la publication]</p>"
           }
         }
       },
       "block_order": [
+        "histoire-caption",
         "histoire-heading",
-        "histoire-text"
+        "histoire-text",
+        "histoire-photo"
       ],
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-1",
         "color_scheme": "scheme-1",
-        "full_width": true,
-        "padding_top": 12,
-        "padding_bottom": 36
+        "padding_top": 24,
+        "padding_bottom": 36,
+        "image": "shopify://shop_images/chaussettes-a-plat-provisoire.jpg"
       }
     },
     "engagements": {
@@ -139,7 +164,7 @@
         "cta-button": {
           "type": "button",
           "settings": {
-            "button_label": "Je réchauffe mes pieds",
+            "button_label": "Découvrir",
             "button_link": "/products/chaussettes-en-alpaga",
             "button_style_secondary": false,
             "button_label_2": "",
@@ -161,11 +186,51 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "histoire-suite": {
+      "type": "rich-text",
+      "blocks": {
+        "suite-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Les chaussettes se sont imposées comme une évidence. Un essentiel du quotidien, idéal pour découvrir le confort naturel de l'alpaga.</p><p>L'aventure Alpoya commence en France, avec l'ambition de faire du confort naturel un essentiel du quotidien, au fil des saisons et au-delà des frontières.</p>"
+          }
+        },
+        "suite-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Un petit alpaga, une grande histoire qui commence.",
+            "heading_size": "h2"
+          }
+        },
+        "suite-signature": {
+          "type": "caption",
+          "settings": {
+            "caption": "Alpoya · Le confort, naturellement.",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "suite-text",
+        "suite-heading",
+        "suite-signature"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "main",
     "histoire",
+    "histoire-suite",
     "engagements",
     "fabrication",
     "cta"
