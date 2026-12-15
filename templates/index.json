@@ -245,6 +245,7 @@
       }
     },
     "matiere": {
+      "disabled": true,
       "type": "image-with-text",
       "blocks": {
         "matiere-caption": {
