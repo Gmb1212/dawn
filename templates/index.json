@@ -622,7 +622,7 @@
       ],
       "settings": {
         "image": "shopify://shop_images/Chaussettes_en_laine_au_coucher_du_soleil.png",
-        "image_overlay_opacity": 25,
+        "image_overlay_opacity": 30,
         "image_height": "adapt",
         "image_behavior": "none",
         "desktop_content_position": "middle-left",
