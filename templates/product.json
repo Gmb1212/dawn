@@ -213,6 +213,7 @@
       }
     },
     "matiere": {
+      "disabled": true,
       "type": "image-with-text",
       "blocks": {
         "matiere-caption": {
@@ -498,6 +499,7 @@
       }
     },
     "cadeau": {
+      "disabled": true,
       "type": "image-with-text",
       "blocks": {
         "cadeau-caption": {
