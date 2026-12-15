@@ -215,6 +215,11 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Paul a changé de modèle de chaussettes** : les anciennes (noir / gris chiné, double losange) ne sont pas validées. Nouveau modèle d'après l'image fournie : **crème, chevrons sur la jambe, talon et pointe gris**. Couleurs, nom des variantes, composition et tailles du nouveau modèle : **[À DÉFINIR]**. Les textes du site qui citent « noir / gris chiné » sont à mettre à jour quand Paul confirme les couleurs.
 - **Bannière d'accueil façon Olive & Jet** : section `banniere` (`image-banner` de Dawn), image sur toute la largeur, texte à gauche sur l'image (schéma 3, voile 30 % (réglage par pas de 10)), texte sous l'image sur mobile. Image : `Chaussettes_en_laine_au_coucher_du_soleil.png` (fichier Shopify) (alpagas, montagnes, chaussettes crème), **image IA provisoire** à remplacer par une vraie photo du nouveau modèle avant l'ouverture. Paul a choisi ce décor de montagne pour l'accueil (exception à la règle « montagne uniquement dans Notre matière »). L'ancienne bannière `hero` est masquée (réactivable).
 
+### 15/12/2026 : nouveaux prix (décision de Paul)
+
+- **1 paire 24,90 € · 3 paires 49,90 € · 6 paires 79,90 €** (remplacent 29,90 / 59,80 / 89,70). Prix réglés dans Shopify (18 variantes) et dans Kaching (« Prix fixe »).
+- 49,90 € ≠ 2 × 24,90 € et 79,90 € ≠ 3 × 24,90 € : les mentions « 2 achetées + 1 offerte » / « 3 achetées + 3 offertes » ne sont **plus vraies** et ont été retirées (barre d'annonce : « -33 % dès 3 paires », exact : 49,90 au lieu de 74,70 € ; cartes de packs : prix par paire 16,63 € et 13,32 €). Ne pas les remettre sans prix exacts.
+
 ## 7. Informations encore manquantes (placeholders)
 
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.
