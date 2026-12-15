@@ -204,6 +204,12 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Logos de paiement (trust badges, 08/12/2026)** : activés dans le pied de page et sous « Ajouter au panier » (bloc `paiement` de la fiche produit, styles `assets/alpoya.css` §9). Ils n'affichent **que les moyens de paiement réellement activés** dans Shopify (`shop.enabled_payment_types`) : invisibles tant que les paiements ne sont pas activés. Jamais de faux badges (« 100 % sécurisé », SSL, logos non acceptés).
 - Page « Bientôt ouvert » (mot de passe) traduite, décor argile retiré. Mention « propulsé par Shopify » retirée du pied de page.
 
+### 15/12/2026 : Dawn publié
+
+- **Paul a publié le thème `dawn/main`** (Horizon est passé en brouillon). La boutique reste **privée** (mot de passe). Règle maintenant : ne pas modifier Horizon, ne jamais lever le mot de passe.
+- Modèles de page **reliés par Paul** dans Shopify : `a-propos`, `notre-matiere`, `idees-cadeaux`, `guide-des-tailles`. Menu : faute « Acceuil » corrigée en « Accueil ».
+- **Attention :** les placeholders `[À DÉFINIR : ...]` sont désormais sur le thème publié. Tant que la boutique est sous mot de passe, c'est acceptable ; **avant de lever le mot de passe, il ne doit plus en rester aucun** (les remplir ou masquer les blocs concernés).
+
 ## 7. Informations encore manquantes (placeholders)
 
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.
