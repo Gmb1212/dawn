@@ -228,6 +228,14 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Question « D'où provient notre laine d'alpaga ? » (Andes) : bloc MASQUÉ** (`disabled`) tant que le fournisseur n'a pas confirmé par écrit l'origine de la fibre (CONDITIONNEL). Paul l'affiche dans l'éditeur une fois la confirmation reçue.
 - **À confirmer avant l'ouverture** : origine exacte de la fibre, fonctionnement des packs (réduction Kaching sur couleurs et tailles mélangées), conditions de retour et d'échange (politique de retour).
 
+### 15/12/2026 : pied de page compact (demande de Paul, inspiré d'Olive & Jet sans le copier)
+
+- **Fond vert forêt** (schéma 3) et texte ivoire, à la demande de Paul (remplace le fond anthracite prévu au §5 bis).
+- **Montagnes originales** dessinées en SVG au-dessus du pied de page (`sections/footer.liquid`) : chaîne beige alpaga au fond, vert forêt devant, petites neiges ivoire. Couleurs Alpoya uniquement.
+- Colonnes alignées sur une ligne sur ordinateur (logo, slogan en Lora italique, Navigation, Aide, entreprise, newsletter) ; une colonne centrée sur mobile ; espaces réduits (`assets/alpoya.css` §11).
+- **Liens « Idées cadeaux », « Notre matière » et « Guide des tailles » masqués dans le pied de page** par le thème (liste dans `sections/footer.liquid`), même s'ils restent dans les menus Shopify « Navigation » et « Aide ». Les pages existent toujours (accessibles depuis la fiche produit). Pour les remettre : retirer l'adresse de la liste.
+- Logos de paiement : icônes natives Shopify en couleur, **uniquement les moyens réellement activés** (`shop.enabled_payment_types`) ; rien ne s'affiche tant que les paiements ne sont pas activés.
+
 ## 7. Informations encore manquantes (placeholders)
 
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.
