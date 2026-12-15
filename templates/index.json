@@ -63,7 +63,8 @@
         "padding_top": 36,
         "padding_bottom": 36,
         "image": "shopify://shop_images/couple-canape-provisoire_1.jpg"
-      }
+      },
+      "disabled": true
     },
     "benefices": {
       "type": "multicolumn",
@@ -584,9 +585,58 @@
         "padding_top": 24,
         "padding_bottom": 24
       }
+    },
+    "banniere": {
+      "type": "image-banner",
+      "blocks": {
+        "banniere-surtitre": {
+          "type": "text",
+          "settings": {
+            "text": "Toujours froid aux pieds ?",
+            "text_style": "subtitle"
+          }
+        },
+        "banniere-titre": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ce n'est pas vous. C'est la chaussette.",
+            "heading_size": "h1"
+          }
+        },
+        "banniere-bouton": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Découvrir",
+            "button_link_1": "/products/chaussettes-en-alpaga",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "banniere-surtitre",
+        "banniere-titre",
+        "banniere-bouton"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/banniere-alpagas-provisoire.jpg",
+        "image_overlay_opacity": 25,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
     }
   },
   "order": [
+    "banniere",
     "hero",
     "benefices",
     "packs",

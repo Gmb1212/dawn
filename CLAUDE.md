@@ -210,6 +210,11 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - Modèles de page **reliés par Paul** dans Shopify : `a-propos`, `notre-matiere`, `idees-cadeaux`, `guide-des-tailles`. Menu : faute « Acceuil » corrigée en « Accueil ».
 - **Attention :** les placeholders `[À DÉFINIR : ...]` sont désormais sur le thème publié. Tant que la boutique est sous mot de passe, c'est acceptable ; **avant de lever le mot de passe, il ne doit plus en rester aucun** (les remplir ou masquer les blocs concernés).
 
+### 15/12/2026 : nouveau modèle de chaussettes et bannière
+
+- **Paul a changé de modèle de chaussettes** : les anciennes (noir / gris chiné, double losange) ne sont pas validées. Nouveau modèle d'après l'image fournie : **crème, chevrons sur la jambe, talon et pointe gris**. Couleurs, nom des variantes, composition et tailles du nouveau modèle : **[À DÉFINIR]**. Les textes du site qui citent « noir / gris chiné » sont à mettre à jour quand Paul confirme les couleurs.
+- **Bannière d'accueil façon Olive & Jet** : section `banniere` (`image-banner` de Dawn), image sur toute la largeur, texte à gauche sur l'image (schéma 3, voile 25 %), texte sous l'image sur mobile. Image : `banniere-alpagas-provisoire.jpg` (alpagas, montagnes, chaussettes crème), **image IA provisoire** à remplacer par une vraie photo du nouveau modèle avant l'ouverture. Paul a choisi ce décor de montagne pour l'accueil (exception à la règle « montagne uniquement dans Notre matière »). L'ancienne bannière `hero` est masquée (réactivable).
+
 ## 7. Informations encore manquantes (placeholders)
 
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.
