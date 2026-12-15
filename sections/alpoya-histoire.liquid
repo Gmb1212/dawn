@@ -1,0 +1,222 @@
+{% comment %}
+  Alpoya : bandeau panoramique « Notre histoire » (page À propos).
+  Photo à gauche, titre + texte au centre, photo à droite, sur fond vert forêt.
+  Sur mobile : photo, texte, photo, les uns sous les autres.
+  Tout se modifie dans l'éditeur Shopify (photos, titre, texte).
+{% endcomment %}
+
+{%- style -%}
+  .alpoya-histoire-{{ section.id }} {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 990px) {
+    .alpoya-histoire-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="alpoya-histoire alpoya-histoire-{{ section.id }}">
+  <div class="alpoya-histoire__inner">
+    <div class="alpoya-histoire__media alpoya-histoire__media--gauche">
+      {%- if section.settings.image_gauche != blank -%}
+        {{
+          section.settings.image_gauche
+          | image_url: width: 1200
+          | image_tag:
+            loading: 'lazy',
+            widths: '300, 450, 600, 900, 1200',
+            sizes: '(min-width: 990px) 28vw, 100vw',
+            alt: section.settings.image_gauche.alt
+        }}
+      {%- else -%}
+        <div class="alpoya-histoire__placeholder">[PHOTO À VENIR : portrait d'un alpaga]</div>
+      {%- endif -%}
+    </div>
+
+    <div class="alpoya-histoire__content">
+      {%- if section.settings.heading != blank -%}
+        <h2 class="alpoya-histoire__heading">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.text != blank -%}
+        <div class="alpoya-histoire__text">{{ section.settings.text }}</div>
+      {%- endif -%}
+    </div>
+
+    <div class="alpoya-histoire__media alpoya-histoire__media--droite">
+      {%- if section.settings.image_droite != blank -%}
+        {{
+          section.settings.image_droite
+          | image_url: width: 1400
+          | image_tag:
+            loading: 'lazy',
+            widths: '300, 450, 600, 900, 1200, 1400',
+            sizes: '(min-width: 990px) 32vw, 100vw',
+            alt: section.settings.image_droite.alt
+        }}
+      {%- else -%}
+        <div class="alpoya-histoire__placeholder">[PHOTO À VENIR : alpagas dans la montagne]</div>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+  .alpoya-histoire {
+    background: #263e34;
+    color: #f7f4ed;
+  }
+
+  .alpoya-histoire__inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+    padding: 0 1.6rem;
+    max-width: 160rem;
+    margin: 0 auto;
+  }
+
+  .alpoya-histoire__media {
+    border-radius: 1.6rem;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  .alpoya-histoire__media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .alpoya-histoire__placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 1.6rem;
+    background: #d8c5ab;
+    color: #263e34;
+    text-align: center;
+    font-size: 1.4rem;
+  }
+
+  .alpoya-histoire__content {
+    padding: 0.8rem 0.4rem;
+  }
+
+  .alpoya-histoire__heading {
+    font-family: 'Lora', var(--font-heading-family);
+    font-weight: 600;
+    color: #f7f4ed;
+    font-size: 3rem;
+    line-height: 1.2;
+    margin: 0 0 2rem;
+  }
+
+  .alpoya-histoire__text {
+    font-family: 'DM Sans', var(--font-body-family);
+    color: #f7f4ed;
+    font-size: 1.7rem;
+    line-height: 1.6;
+  }
+
+  .alpoya-histoire__text p {
+    margin: 0 0 1.4rem;
+  }
+
+  .alpoya-histoire__text p:last-child {
+    margin-bottom: 0;
+  }
+
+  .alpoya-histoire__text a {
+    color: #f7f4ed;
+  }
+
+  @media screen and (min-width: 990px) {
+    .alpoya-histoire__inner {
+      grid-template-columns: 0.9fr 1.3fr 1fr;
+      align-items: stretch;
+      gap: 4rem;
+      padding: 0 4rem;
+    }
+
+    .alpoya-histoire__media {
+      aspect-ratio: auto;
+      min-height: 38rem;
+    }
+
+    .alpoya-histoire__content {
+      align-self: center;
+      padding: 1.6rem 0;
+    }
+
+    .alpoya-histoire__heading {
+      font-size: 4rem;
+    }
+
+    .alpoya-histoire__text {
+      font-size: 1.8rem;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Alpoya : notre histoire",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image_gauche",
+      "label": "Photo de gauche (portrait de l'alpaga)"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Titre",
+      "default": "Notre histoire"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Texte",
+      "default": "<p>Votre histoire ici.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_droite",
+      "label": "Photo de droite (les alpagas)"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Marge du haut",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Marge du bas",
+      "default": 48
+    }
+  ],
+  "presets": [
+    {
+      "name": "Alpoya : notre histoire"
+    }
+  ]
+}
+{% endschema %}
