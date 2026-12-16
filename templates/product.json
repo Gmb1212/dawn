@@ -115,7 +115,7 @@
           "settings": {
             "heading": "Composition et détails",
             "icon": "clipboard",
-            "content": "<p><strong>Composition :</strong> [À DÉFINIR : X % alpaga, Y % ...]</p><p><strong>Pourquoi un mélange de fibres ?</strong> [À DÉFINIR : explication honnête du fournisseur]</p><p><strong>Épaisseur et renforts :</strong> [À DÉFINIR : épaisseur, renforts du talon et de la pointe]</p><p><strong>Modèle :</strong> chaussettes hautes, motif chevrons sur la jambe, talon et pointe gris.</p>",
+            "content": "<p><strong>Composition :</strong> [À DÉFINIR : X % alpaga, Y % ...]</p><p><strong>Pourquoi un mélange de fibres ?</strong> [À DÉFINIR : explication honnête du fournisseur]</p><p><strong>Épaisseur et renforts :</strong> [À DÉFINIR : épaisseur, renforts du talon et de la pointe]</p><p><strong>Modèle :</strong> chaussettes hautes, motif chevrons sur la jambe. 6 couleurs : beige écru, bordeaux, gris anthracite, marron, bleu marine et rose.</p>",
             "page": ""
           }
         },
@@ -152,7 +152,7 @@
           "settings": {
             "heading": "Comment composer mon pack ?",
             "icon": "box",
-            "content": "<p>Choisissez « 1 paire », « 3 paires » ou « 6 paires » ci-dessus. Pour chaque paire du pack, vous choisissez sa taille : vous pouvez donc mélanger des tailles différentes.</p><p>La remise du pack et la livraison offerte (dès 3 paires) s'appliquent automatiquement dans le panier.</p>",
+            "content": "<p>Choisissez « 1 paire », « 3 paires » ou « 6 paires » ci-dessus. Pour chaque paire du pack, vous choisissez sa couleur et sa taille : vous pouvez donc mélanger les couleurs et les tailles.</p><p>La remise du pack et la livraison offerte (dès 3 paires) s'appliquent automatiquement dans le panier.</p>",
             "page": ""
           }
         },

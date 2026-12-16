@@ -266,7 +266,7 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 
 ### 16/12/2026 : relecture des textes visibles (validée par Paul : « fais tout »)
 
-- « Six coloris » / « 6 couleurs » retirés (FAQ de l'accueil, page À propos) : seul le modèle crème existe pour l'instant.
+- ~~« Six coloris » retirés~~ **erreur corrigée le même jour** : le nouveau modèle existe en **6 couleurs VALIDÉES (dans Shopify) : beige écru, bordeaux, gris anthracite, marron, bleu marine, rose** ; tailles S · 35-38, M · 39-42, L · 43-46. « Six coloris » / « 6 couleurs » remis, mélange des couleurs dans les packs remis, liste des couleurs dans « Composition et détails ». Les anciennes couleurs noir / gris chiné n'existent plus.
 - Fiche produit : description du modèle mise à jour (« motif chevrons sur la jambe, talon et pointe gris ») ; « Comment composer mon pack ? » ne cite plus noir / gris chiné.
 - Tableau comparatif (accueil et fiche produit) : ligne « Odeurs » supprimée (promesse non prouvée) ; « Pieds au sec » → « Respirant ».
 - Bénéfice « Respirant » de l'accueil : « restent plus au sec » (au lieu de « au sec toute la journée »). FAQ fiche produit : « L'alpaga est bien plus doux que la laine classique » (au lieu de « ne gratte pas »).
