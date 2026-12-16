@@ -370,6 +370,17 @@
             "verified": false
           }
         },
+        "avis-testeur-5": {
+          "type": "review",
+          "settings": {
+            "author": "Antoine G.",
+            "review_text": "Je les porte avec mes chaussures de randonnée, mes pieds sont beaucoup moins fatigués en fin de journée.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false,
+            "customer_photo": "shopify://shop_images/avis-antoine-g.jpg"
+          }
+        },
         "avis-testeur-2": {
           "type": "review",
           "settings": {
@@ -401,17 +412,6 @@
             "customer_photo": "shopify://shop_images/avis-maxime-d.jpg"
           }
         },
-        "avis-testeur-5": {
-          "type": "review",
-          "settings": {
-            "author": "Antoine G.",
-            "review_text": "Je les porte avec mes chaussures de randonnée, mes pieds sont beaucoup moins fatigués en fin de journée.",
-            "rating": 5,
-            "review_date": "",
-            "verified": false,
-            "customer_photo": "shopify://shop_images/avis-antoine-g.jpg"
-          }
-        },
         "avis-testeur-6": {
           "type": "review",
           "settings": {
@@ -427,7 +427,7 @@
           "settings": {
             "author": "Élodie R.",
             "review_text": "Une très belle découverte ! Elles sont douces, agréables à porter et mes pieds restent bien au chaud.",
-            "rating": 0,
+            "rating": 5,
             "review_date": "",
             "verified": false
           }
@@ -437,13 +437,23 @@
           "settings": {
             "author": "Lucas M.",
             "review_text": "Super confortables, je les porte aussi bien à la maison que pour sortir. Elles tiennent vraiment bien chaud.",
-            "rating": 0,
+            "rating": 5,
             "review_date": "",
-            "verified": false
+            "verified": false,
+            "customer_photo": "shopify://shop_images/avis-lucas-m.jpg"
           }
         }
       },
-      "block_order": ["avis-testeur-1", "avis-testeur-5", "avis-testeur-2", "avis-testeur-3", "avis-testeur-4", "avis-testeur-6", "avis-testeur-7", "avis-testeur-8"],
+      "block_order": [
+        "avis-testeur-1",
+        "avis-testeur-5",
+        "avis-testeur-2",
+        "avis-testeur-3",
+        "avis-testeur-4",
+        "avis-testeur-6",
+        "avis-testeur-7",
+        "avis-testeur-8"
+      ],
       "settings": {
         "heading": "Ce qu'en disent nos testeurs",
         "desktop_columns": 2,
