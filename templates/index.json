@@ -395,7 +395,7 @@
           "settings": {
             "author": "Maxime D.",
             "review_text": "Je les apprécie surtout le matin quand je pars de bonne heure dans le froid.",
-            "rating": 0,
+            "rating": 5,
             "review_date": "",
             "verified": false,
             "customer_photo": "shopify://shop_images/avis-maxime-d.jpg"
@@ -417,7 +417,7 @@
           "settings": {
             "author": "Manon P.",
             "review_text": "J’aime beaucoup la matière, elles sont vraiment agréables à enfiler et ne grattent pas.",
-            "rating": 0,
+            "rating": 4,
             "review_date": "",
             "verified": false
           }
