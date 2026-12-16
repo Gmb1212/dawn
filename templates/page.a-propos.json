@@ -2,6 +2,7 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "padding_top": 28,
         "padding_bottom": 12
@@ -14,8 +15,8 @@
         "heading": "« Un petit alpaga, une grande ambition. »",
         "text": "<p>Fondée par un jeune entrepreneur français, Alpoya est née d'une fascination pour les alpagas et leur incroyable toison.</p><p>Originaires des Andes, ces animaux possèdent une fibre remarquable qui mérite d'être davantage connue.</p><p>Alpoya s'est donné pour mission de faire découvrir cette matière à travers un essentiel du quotidien : les chaussettes.</p><p>Notre ambition : faire du confort naturel un plaisir de tous les jours, au fil des saisons.</p>",
         "image_droite": "shopify://shop_images/alpagas-montagne.jpg",
-        "padding_top": 32,
-        "padding_bottom": 32
+        "padding_top": 20,
+        "padding_bottom": 20
       }
     },
     "engagements": {
