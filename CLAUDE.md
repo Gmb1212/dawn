@@ -263,3 +263,12 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.
 
 Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages légales §7.4, ton et textes validés §8, bonnes pratiques mobile §9) est dans le guideline.
+
+### 16/12/2026 : relecture des textes visibles (validée par Paul : « fais tout »)
+
+- « Six coloris » / « 6 couleurs » retirés (FAQ de l'accueil, page À propos) : seul le modèle crème existe pour l'instant.
+- Fiche produit : description du modèle mise à jour (« motif chevrons sur la jambe, talon et pointe gris ») ; « Comment composer mon pack ? » ne cite plus noir / gris chiné.
+- Tableau comparatif (accueil et fiche produit) : ligne « Odeurs » supprimée (promesse non prouvée) ; « Pieds au sec » → « Respirant ».
+- Bénéfice « Respirant » de l'accueil : « restent plus au sec » (au lieu de « au sec toute la journée »). FAQ fiche produit : « L'alpaga est bien plus doux que la laine classique » (au lieu de « ne gratte pas »).
+- Barre d'annonce : « Livraison **offerte** dès 3 paires » (même mot partout sur le site).
+- FAQ de l'accueil « À qui s'adressent… » : personnes frileuses en premier, ajout « Ceux qui veulent faire plaisir » (cadeau), randonneurs après (cible 45-80 ans).
