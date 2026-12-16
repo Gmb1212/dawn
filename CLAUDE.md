@@ -252,6 +252,11 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **16/12/2026 : disposition finale des avis** (demande de Paul, après plusieurs essais refusés : colonnes décalées, rangées avec trous, cartes étirées vides) : **grille régulière de 2 colonnes** sur ordinateur (1 sur mobile), cartes de même hauteur par rangée, texte centré verticalement. **Carte avec photo = petite photo à gauche** (13 rem de large sur ordinateur, 11 rem sur mobile, cadrée pour voir les chaussettes ; réduite à la demande de Paul pour que toutes les rangées soient fines comme Laura / Camille) **et texte à droite.** Ordre : Thomas · Antoine (photo) / Laura · Camille / Maxime (photo) · Manon (photos en diagonale).
 - **16/12/2026 : avis plus compacts** (demande de Paul : « trop grands ») : grille en rangées régulières (au lieu de colonnes décalées), contenu limité à 960 px, photos carrées (cadrage centré un peu vers le haut, pour voir les chaussettes en entier ; recadrage plus serré refusé par Paul : on ne voyait pas bien les chaussettes), texte des avis 15 px, étoiles et avatars réduits.
 
+### 16/12/2026 : fiche produit plus compacte (demande de Paul : « trop énorme », référence Olive & Jet)
+
+- Réglage « Taille du média » : **petite** (photo 45 % de la largeur au lieu de 55 %, comme Olive & Jet), marge du haut 36 → 20 px.
+- Titre du produit **~38 px sur ordinateur, ~30 px sur mobile** (au lieu de ~52 / 34 px) pour tenir sur une ligne ; espaces entre les éléments de la colonne d'infos 15 → 12 px (`assets/alpoya.css` §12).
+
 ## 7. Informations encore manquantes (placeholders)
 
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.
