@@ -246,6 +246,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - **Aucun avis renseigné** : la section n'affiche rien sur la boutique tant que Paul n'a pas ajouté de vrais avis dans l'éditeur (bloc « Avis authentique »). Les 11 textes de la maquette (en partie ceux d'Olive & Jet) **n'ont pas été repris**.
 - Note, date, « achat vérifié » et photo client : seulement si c'est vrai et autorisé.
 - **Les 2 photos du ZIP (bleu marine sur canapé, écru avec chaussure de marche) ne sont PAS intégrées** : elles ressemblent à des photos de clients d'Olive & Jet. À n'ajouter que si Paul confirme qu'elles sont à lui ou à un client Alpoya qui a donné son accord.
+- **16/12/2026 : 4 avis de testeurs ajoutés** (Thomas L., Laura B., Camille R., Maxime D.), textes fournis par Paul, qui confirme que ce sont de vraies personnes ayant testé le modèle crème. Titre de la section : « Ce qu'en disent nos testeurs » (pas « clients » : aucune commande). **Sans note en étoiles, sans date, sans « Achat vérifié »** (rien de tout cela n'a été fourni ni n'existe). Ne pas les présenter comme des avis d'acheteurs.
 
 ## 7. Informations encore manquantes (placeholders)
 
