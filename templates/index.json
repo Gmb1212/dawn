@@ -46,7 +46,7 @@
       "settings": {
         "image": "shopify://shop_images/banniere-chaussettes-creme_1.jpg",
         "image_overlay_opacity": 30,
-        "image_height": "adapt",
+        "image_height": "small",
         "image_behavior": "none",
         "desktop_content_position": "middle-left",
         "desktop_content_alignment": "left",

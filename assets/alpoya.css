@@ -493,3 +493,9 @@ h2,
     font-size: 3.3rem; /* ~38 px */
   }
 }
+
+/* 13. Bannière de la page d'accueil moins haute (16/12/2026, demande de Paul, façon Olive & Jet).
+       Hauteur Dawn « petite » (réglage de la section) ; image cadrée un peu vers le bas pour garder les chaussettes entières. */
+[id$='__banniere'] .banner__media img {
+  object-position: center 70%;
+}
