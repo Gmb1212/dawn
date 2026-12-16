@@ -475,3 +475,21 @@ h2,
   font-size: 2rem;
   margin: 1rem 0 0;
 }
+
+/* 12. Fiche produit plus compacte (16/12/2026, demande de Paul : « trop énorme », inspiré de la mise en page d'Olive & Jet).
+       Photo plus petite (réglage « Taille du média » : petite), titre sur une ligne, espaces resserrés. */
+.product__info-container .product__title h1 {
+  font-size: 2.6rem; /* ~30 px (la racine du thème vaut 11,5 px) */
+  line-height: 1.2;
+}
+
+.product__info-container > * + * {
+  margin-top: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+@media screen and (min-width: 750px) {
+  .product__info-container .product__title h1 {
+    font-size: 3.3rem; /* ~38 px */
+  }
+}
