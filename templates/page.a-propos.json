@@ -116,7 +116,7 @@
         "cta-text": {
           "type": "text",
           "settings": {
-            "text": "<p>6 couleurs, en 1, 3 ou 6 paires.</p>"
+            "text": "<p>En 1, 3 ou 6 paires.</p>"
           }
         },
         "cta-button": {

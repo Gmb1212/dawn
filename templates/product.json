@@ -115,7 +115,7 @@
           "settings": {
             "heading": "Composition et détails",
             "icon": "clipboard",
-            "content": "<p><strong>Composition :</strong> [À DÉFINIR : X % alpaga, Y % ...]</p><p><strong>Pourquoi un mélange de fibres ?</strong> [À DÉFINIR : explication honnête du fournisseur]</p><p><strong>Épaisseur et renforts :</strong> [À DÉFINIR : épaisseur, renforts du talon et de la pointe]</p><p><strong>Modèle :</strong> chaussettes hautes, double losange sur la jambe, rayures sur la pointe. Noir ou gris chiné.</p>",
+            "content": "<p><strong>Composition :</strong> [À DÉFINIR : X % alpaga, Y % ...]</p><p><strong>Pourquoi un mélange de fibres ?</strong> [À DÉFINIR : explication honnête du fournisseur]</p><p><strong>Épaisseur et renforts :</strong> [À DÉFINIR : épaisseur, renforts du talon et de la pointe]</p><p><strong>Modèle :</strong> chaussettes hautes, motif chevrons sur la jambe, talon et pointe gris.</p>",
             "page": ""
           }
         },
@@ -152,7 +152,7 @@
           "settings": {
             "heading": "Comment composer mon pack ?",
             "icon": "box",
-            "content": "<p>Choisissez « 1 paire », « 3 paires » ou « 6 paires » ci-dessus. Pour chaque paire du pack, vous choisissez sa couleur et sa taille : vous pouvez donc mélanger noir et gris chiné, et des tailles différentes.</p><p>La remise du pack et la livraison offerte (dès 3 paires) s'appliquent automatiquement dans le panier.</p>",
+            "content": "<p>Choisissez « 1 paire », « 3 paires » ou « 6 paires » ci-dessus. Pour chaque paire du pack, vous choisissez sa taille : vous pouvez donc mélanger des tailles différentes.</p><p>La remise du pack et la livraison offerte (dès 3 paires) s'appliquent automatiquement dans le panier.</p>",
             "page": ""
           }
         },
@@ -293,7 +293,7 @@
           "type": "row",
           "settings": {
             "cell_1": "Humidité",
-            "cell_2": "Pieds au sec",
+            "cell_2": "Respirant",
             "cell_3": "Garde la transpiration",
             "cell_4": "Correct"
           }
@@ -306,22 +306,12 @@
             "cell_3": "Ne gratte pas",
             "cell_4": "Peut gratter"
           }
-        },
-        "comparatif-4": {
-          "type": "row",
-          "settings": {
-            "cell_1": "Odeurs",
-            "cell_2": "Limite les odeurs",
-            "cell_3": "Les garde",
-            "cell_4": "Correct"
-          }
         }
       },
       "block_order": [
         "comparatif-1",
         "comparatif-2",
-        "comparatif-3",
-        "comparatif-4"
+        "comparatif-3"
       ],
       "settings": {
         "heading": "Chaque fibre a ses atouts. L'alpaga en réunit beaucoup.",
@@ -472,7 +462,7 @@
           "settings": {
             "heading": "La laine me gratte. Et l'alpaga ?",
             "icon": "none",
-            "row_content": "<p>L'alpaga ne gratte pas. [À DÉFINIR : information sur le haut de la chaussette (élastique, serrage)]</p>",
+            "row_content": "<p>L'alpaga est bien plus doux que la laine classique. [À DÉFINIR : information sur le haut de la chaussette (élastique, serrage)]</p>",
             "page": ""
           }
         }

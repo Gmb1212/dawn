@@ -33,7 +33,7 @@
         "annonce-retours": {
           "type": "announcement",
           "settings": {
-            "text": "Livraison gratuite dès 3 paires",
+            "text": "Livraison offerte dès 3 paires",
             "link": ""
           }
         },
