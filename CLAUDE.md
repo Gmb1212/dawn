@@ -240,6 +240,13 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 
 - Sections « Notre matière » (`matiere`, paire noir / gris à plat) et cadeau (`cadeau`, couple sur le canapé avec les anciennes chaussettes) **masquées sur la fiche produit** (réactivables dans l'éditeur) : elles montraient l'ancien modèle. À remettre avec de vraies photos du nouveau modèle.
 
+### 16/12/2026 : section d'avis (mur de cartes façon Olive & Jet)
+
+- Nouvelle section `alpoya-avis` (fournie par Paul dans un ZIP, adaptée aux couleurs et polices Alpoya) : cartes décalées, 3 colonnes ordinateur, 2 tablette, 1 mobile par défaut (réglable), étoiles argile, avatar beige. Placée sur l'accueil à la place de l'ancienne section `avis` (texte « [AVIS À VENIR] »).
+- **Aucun avis renseigné** : la section n'affiche rien sur la boutique tant que Paul n'a pas ajouté de vrais avis dans l'éditeur (bloc « Avis authentique »). Les 11 textes de la maquette (en partie ceux d'Olive & Jet) **n'ont pas été repris**.
+- Note, date, « achat vérifié » et photo client : seulement si c'est vrai et autorisé.
+- **Les 2 photos du ZIP (bleu marine sur canapé, écru avec chaussure de marche) ne sont PAS intégrées** : elles ressemblent à des photos de clients d'Olive & Jet. À n'ajouter que si Paul confirme qu'elles sont à lui ou à un client Alpoya qui a donné son accord.
+
 ## 7. Informations encore manquantes (placeholders)
 
 Prix (unitaire et packs) · composition exacte (% alpaga) · origine de la fibre · épaisseur et renforts · tailles, pointures, tour de mollet · entretien · délais de livraison · adresse de retour (conditionne « Retours simples en France ») · couleurs supplémentaires · avis clients (masquer le bloc tant qu'il n'y en a pas) · e-mail et délai de réponse du service client · photos produit · SIRET, mention TVA, médiateur de la consommation, moyens de paiement, zones et frais de livraison (1-2 paires), adresse de l'entreprise.
