@@ -247,6 +247,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 - Note, date, « achat vérifié » et photo client : seulement si c'est vrai et autorisé.
 - **Les 2 photos du ZIP (bleu marine sur canapé, écru avec chaussure de marche) ne sont PAS intégrées** : elles ressemblent à des photos de clients d'Olive & Jet. À n'ajouter que si Paul confirme qu'elles sont à lui ou à un client Alpoya qui a donné son accord.
 - **16/12/2026 : 4 avis de testeurs ajoutés** (Thomas L., Laura B., Camille R., Maxime D.), textes fournis par Paul, qui confirme que ce sont de vraies personnes ayant testé le modèle crème. Titre de la section : « Ce qu'en disent nos testeurs » (pas « clients » : aucune commande). **Sans note en étoiles, sans date, sans « Achat vérifié »** (rien de tout cela n'a été fourni ni n'existe). Ne pas les présenter comme des avis d'acheteurs.
+- **16/12/2026 : 2 avis de testeurs de plus** (Antoine G., Manon P.), même règle (vraies personnes selon Paul, sans note, date ni « Achat vérifié »). 6 avis : 3 colonnes sur ordinateur. **Photos refusées** : Paul a proposé les 2 photos du ZIP (écru avec chaussure de marche pour Antoine, bleu marine sur canapé pour Maxime). Elles ne montrent pas le modèle crème Alpoya (la bleue est un autre produit, Alpoya ne vend pas de bleu) et ressemblent aux photos clients d'Olive & Jet : ne pas les ajouter sans preuve qu'elles ont été prises par ces testeurs avec des chaussettes Alpoya.
 
 ## 7. Informations encore manquantes (placeholders)
 
