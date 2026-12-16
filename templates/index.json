@@ -351,9 +351,29 @@
             "review_date": "",
             "verified": false
           }
+        },
+        "avis-testeur-5": {
+          "type": "review",
+          "settings": {
+            "author": "Antoine G.",
+            "review_text": "Je les porte avec mes chaussures de randonnée, mes pieds sont beaucoup moins fatigués en fin de journée.",
+            "rating": 0,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-6": {
+          "type": "review",
+          "settings": {
+            "author": "Manon P.",
+            "review_text": "J’aime beaucoup la matière, elles sont vraiment agréables à enfiler et ne grattent pas.",
+            "rating": 0,
+            "review_date": "",
+            "verified": false
+          }
         }
       },
-      "block_order": ["avis-testeur-1", "avis-testeur-2", "avis-testeur-3", "avis-testeur-4"],
+      "block_order": ["avis-testeur-1", "avis-testeur-2", "avis-testeur-3", "avis-testeur-4", "avis-testeur-5", "avis-testeur-6"],
       "settings": {
         "heading": "Ce qu'en disent nos testeurs",
         "desktop_columns": 3,
