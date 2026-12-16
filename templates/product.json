@@ -30,7 +30,7 @@
         "benefices": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<ul class=\"alpoya-product-benefits\">\n  <li>Chaud sans l'épaisseur</li>\n  <li>Pieds au sec, les odeurs aussi s'en vont</li>\n  <li>Ne gratte pas</li>\n</ul>"
+            "custom_liquid": "<ul class=\"alpoya-product-benefits\">\n  <li>Chaud sans l'épaisseur</li>\n  <li>Respirant, pour des pieds plus à l'aise</li>\n  <li>Ne gratte pas</li>\n</ul>"
           }
         },
         "packs": {

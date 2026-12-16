@@ -256,6 +256,7 @@ Relevés le 30/11/2026. **Corrigés le 01/12/2026** (fichier `assets/alpoya.css`
 
 - Réglage « Taille du média » : **petite** (photo 45 % de la largeur au lieu de 55 %, comme Olive & Jet), marge du haut 36 → 20 px.
 - Titre du produit **~38 px sur ordinateur, ~30 px sur mobile** (au lieu de ~52 / 34 px) pour tenir sur une ligne ; espaces entre les éléments de la colonne d'infos 15 → 12 px (`assets/alpoya.css` §12).
+- 3 puces de la fiche produit : « Chaud sans l'épaisseur » · **« Respirant, pour des pieds plus à l'aise »** (remplace « Pieds au sec, les odeurs aussi s'en vont » : promesse sur les odeurs non prouvée) · « Ne gratte pas ». La même phrase sur les odeurs reste sur la page Notre matière (à corriger si Paul le demande).
 
 ## 7. Informations encore manquantes (placeholders)
 
