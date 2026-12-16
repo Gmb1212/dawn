@@ -91,7 +91,7 @@
       padding: {{ section.settings.padding_top }}px 1.6rem {{ section.settings.padding_bottom }}px;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__inner {
-      max-width: 120rem;
+      max-width: 96rem;
       margin: 0 auto;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__heading {
@@ -108,15 +108,15 @@
       border-bottom: 0.1rem solid #d8c5ab;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__wall {
-      column-count: {{ section.settings.mobile_columns }};
-      column-gap: 1.2rem;
+      display: grid;
+      grid-template-columns: repeat({{ section.settings.mobile_columns }}, minmax(0, 1fr));
+      gap: 1.2rem;
+      align-items: start;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__card {
-      display: inline-block;
+      display: block;
       width: 100%;
-      vertical-align: top;
-      break-inside: avoid;
-      margin: 0 0 1.2rem;
+      margin: 0;
       background: #ffffff;
       border: 0.1rem solid #d8c5ab;
       border-radius: 1.6rem;
@@ -125,20 +125,22 @@
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__photo {
       display: block;
       width: 100%;
-      height: auto;
+      height: 18rem;
+      object-fit: cover;
+      object-position: center 35%;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__body {
-      padding: 1.6rem;
+      padding: 1.4rem;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__meta {
       display: flex;
       gap: 1rem;
       align-items: center;
-      margin-bottom: 1.2rem;
+      margin-bottom: 0.8rem;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__avatar {
-      width: 3.6rem;
-      height: 3.6rem;
+      width: 3rem;
+      height: 3rem;
       border-radius: 50%;
       background: #d8c5ab;
       color: #263e34;
@@ -146,11 +148,11 @@
       place-items: center;
       flex-shrink: 0;
       font-weight: 700;
-      font-size: 1.5rem;
+      font-size: 1.4rem;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__author {
       font-weight: 700;
-      font-size: 1.6rem;
+      font-size: 1.5rem;
       line-height: 1.3;
       color: #263e34;
       overflow-wrap: anywhere;
@@ -165,15 +167,15 @@
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__stars {
       color: #b34d34;
-      font-size: 2rem;
+      font-size: 1.6rem;
       letter-spacing: 0.1rem;
       line-height: 1.2;
-      margin-bottom: 1rem;
+      margin-bottom: 0.6rem;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__quote {
       font-family: var(--font-body-family);
-      font-size: 1.7rem;
-      line-height: 1.6;
+      font-size: 1.5rem;
+      line-height: 1.5;
       margin: 0;
       overflow-wrap: anywhere;
     }
@@ -183,19 +185,19 @@
         padding-right: 5rem;
       }
       #AlpoyaAvis-{{ section.id }} .alpoya-avis__wall {
-        column-count: 2;
-        column-gap: 1.6rem;
-      }
-      #AlpoyaAvis-{{ section.id }} .alpoya-avis__card {
-        margin-bottom: 1.6rem;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.6rem;
       }
       #AlpoyaAvis-{{ section.id }} .alpoya-avis__body {
-        padding: 2rem;
+        padding: 1.6rem;
+      }
+      #AlpoyaAvis-{{ section.id }} .alpoya-avis__photo {
+        height: 16rem;
       }
     }
     @media screen and (min-width: 990px) {
       #AlpoyaAvis-{{ section.id }} .alpoya-avis__wall {
-        column-count: {{ section.settings.desktop_columns }};
+        grid-template-columns: repeat({{ section.settings.desktop_columns }}, minmax(0, 1fr));
       }
     }
   {%- endstyle -%}
