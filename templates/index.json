@@ -632,7 +632,7 @@
         "banniere-bouton"
       ],
       "settings": {
-        "image": "shopify://shop_images/banniere-chaussettes-creme.jpg",
+        "image": "shopify://shop_images/banniere-chaussettes-creme_1.jpg",
         "image_overlay_opacity": 30,
         "image_height": "adapt",
         "image_behavior": "none",
