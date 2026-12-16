@@ -423,14 +423,7 @@
           }
         }
       },
-      "block_order": [
-        "avis-testeur-1",
-        "avis-testeur-2",
-        "avis-testeur-3",
-        "avis-testeur-4",
-        "avis-testeur-5",
-        "avis-testeur-6"
-      ],
+      "block_order": ["avis-testeur-1", "avis-testeur-2", "avis-testeur-5", "avis-testeur-4", "avis-testeur-3", "avis-testeur-6"],
       "settings": {
         "heading": "Ce qu'en disent nos testeurs",
         "desktop_columns": 3,
