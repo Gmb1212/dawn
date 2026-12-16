@@ -495,7 +495,13 @@ h2,
 }
 
 /* 13. Bannière de la page d'accueil moins haute (16/12/2026, demande de Paul, façon Olive & Jet).
-       Hauteur Dawn « petite » (réglage de la section) ; image cadrée un peu vers le bas pour garder les chaussettes entières. */
+       Hauteur Dawn « petite » + proportion ~2,5:1 sur ordinateur, pour garder la tête de l'alpaga
+       ET les chaussettes entières (photo d'origine ~2,33:1). Cadrage : un peu à droite (chaussettes), un peu vers le haut. */
 [id$='__banniere'] .banner__media img {
-  object-position: center 70%;
+  object-position: 65% 35%;
+}
+@media screen and (min-width: 750px) {
+  .banner.banner--small[id$='__banniere'] {
+    min-height: max(42rem, 40vw);
+  }
 }
