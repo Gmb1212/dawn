@@ -25,12 +25,24 @@
       {%- endif -%}
       {%- if review_count > 0 -%}
         <p class="alpoya-avis__count">{{ review_count }} avis</p>
+        {%- comment -%}
+          Mur sans trous : les avis sont répartis tour à tour dans N colonnes (1er, 2e, 3e… avis
+          en haut de chaque colonne), et chaque colonne s'empile sans espace vide.
+          Sur mobile et tablette, les colonnes disparaissent (display: contents).
+        {%- endcomment -%}
+        {%- assign column_count = section.settings.desktop_columns | plus: 0 -%}
         <div class="alpoya-avis__wall">
+          {%- for column in (1..column_count) -%}
+          <div class="alpoya-avis__column">
+          {%- assign valid_index = 0 -%}
           {%- for block in section.blocks -%}
             {%- if block.type == 'review'
               and block.settings.author != blank
               and block.settings.review_text != blank
             -%}
+              {%- assign valid_index = valid_index | plus: 1 -%}
+              {%- assign target_column = valid_index | minus: 1 | modulo: column_count | plus: 1 -%}
+              {%- if target_column == column -%}
               <article class="alpoya-avis__card" {{ block.shopify_attributes }}>
                 {%- if block.settings.customer_photo != blank -%}
                   {%- assign photo_alt = 'Photo envoyée par ' | append: block.settings.author -%}
@@ -72,7 +84,10 @@
                   <p class="alpoya-avis__quote">{{ block.settings.review_text | escape | newline_to_br }}</p>
                 </div>
               </article>
+              {%- endif -%}
             {%- endif -%}
+          {%- endfor -%}
+          </div>
           {%- endfor -%}
         </div>
       {%- else -%}
@@ -112,6 +127,9 @@
       grid-template-columns: repeat({{ section.settings.mobile_columns }}, minmax(0, 1fr));
       gap: 1.2rem;
       align-items: start;
+    }
+    #AlpoyaAvis-{{ section.id }} .alpoya-avis__column {
+      display: contents;
     }
     #AlpoyaAvis-{{ section.id }} .alpoya-avis__card {
       display: block;
@@ -195,7 +213,28 @@
     }
     @media screen and (min-width: 990px) {
       #AlpoyaAvis-{{ section.id }} .alpoya-avis__wall {
-        grid-template-columns: repeat({{ section.settings.desktop_columns }}, minmax(0, 1fr));
+        display: flex;
+        align-items: stretch;
+        gap: 1.6rem;
+      }
+      #AlpoyaAvis-{{ section.id }} .alpoya-avis__column {
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+        flex: 1 1 0;
+        min-width: 0;
+      }
+      /* Les cartes s'allongent pour que les colonnes finissent à la même hauteur : aucun trou. */
+      #AlpoyaAvis-{{ section.id }} .alpoya-avis__column .alpoya-avis__card {
+        flex: 1 1 auto;
+        display: flex;
+        flex-direction: column;
+      }
+      #AlpoyaAvis-{{ section.id }} .alpoya-avis__column .alpoya-avis__body {
+        flex: 1 1 auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
       }
     }
   {%- endstyle -%}
