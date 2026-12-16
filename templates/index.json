@@ -311,10 +311,51 @@
     },
     "avis": {
       "type": "alpoya-avis",
-      "blocks": {},
-      "block_order": [],
+      "blocks": {
+        "avis-testeur-1": {
+          "type": "review",
+          "settings": {
+            "author": "Thomas L.",
+            "review_text": "Je les ai emportées en vacances à la montagne. C’est devenu ma paire préférée.",
+            "rating": 0,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-2": {
+          "type": "review",
+          "settings": {
+            "author": "Laura B.",
+            "review_text": "Très agréables, aucune sensation de frottement dans mes chaussures.",
+            "rating": 0,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-3": {
+          "type": "review",
+          "settings": {
+            "author": "Camille R.",
+            "review_text": "Même après plusieurs lavages, elles restent bien douces.",
+            "rating": 0,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-4": {
+          "type": "review",
+          "settings": {
+            "author": "Maxime D.",
+            "review_text": "Je les apprécie surtout le matin quand je pars de bonne heure dans le froid.",
+            "rating": 0,
+            "review_date": "",
+            "verified": false
+          }
+        }
+      },
+      "block_order": ["avis-testeur-1", "avis-testeur-2", "avis-testeur-3", "avis-testeur-4"],
       "settings": {
-        "heading": "Ce qu'en disent nos clients",
+        "heading": "Ce qu'en disent nos testeurs",
         "desktop_columns": 3,
         "mobile_columns": "1",
         "padding_top": 48,
