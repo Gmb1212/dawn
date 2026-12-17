@@ -272,3 +272,7 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 - Bénéfice « Respirant » de l'accueil : « restent plus au sec » (au lieu de « au sec toute la journée »). FAQ fiche produit : « L'alpaga est bien plus doux que la laine classique » (au lieu de « ne gratte pas »).
 - Barre d'annonce : « Livraison **offerte** dès 3 paires » (même mot partout sur le site).
 - FAQ de l'accueil « À qui s'adressent… » : personnes frileuses en premier, ajout « Ceux qui veulent faire plaisir » (cadeau), randonneurs après (cible 45-80 ans).
+
+### 17/12/2026 : 2 avis de testeurs de plus
+
+- **Chloé M.** (photo : chaussette rose sur parquet, prise par elle selon Paul ; fichier recadré `avis-chloe-m.jpg`, à ajouter par Paul dans l'éditeur) et **Mathis B.**, vraies personnes selon Paul. Ajoutés **sans note** (0) en attendant celle des testeurs. 10 avis = 5 rangées de 2 ; Chloé (photo) à gauche de la 5e rangée, en diagonale de Lucas.
