@@ -422,6 +422,26 @@
             "verified": false
           }
         },
+        "avis-testeur-9": {
+          "type": "review",
+          "settings": {
+            "author": "Chloé M.",
+            "review_text": "Très contente, elles sont agréables à porter et correspondent à mes attentes.",
+            "rating": 0,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-10": {
+          "type": "review",
+          "settings": {
+            "author": "Mathis B.",
+            "review_text": "Je les ai essayées par curiosité et depuis, je délaisse mes anciennes chaussettes.",
+            "rating": 0,
+            "review_date": "",
+            "verified": false
+          }
+        },
         "avis-testeur-8": {
           "type": "review",
           "settings": {
@@ -442,7 +462,9 @@
         "avis-testeur-4",
         "avis-testeur-6",
         "avis-testeur-7",
-        "avis-testeur-8"
+        "avis-testeur-8",
+        "avis-testeur-9",
+        "avis-testeur-10"
       ],
       "settings": {
         "heading": "Ce qu'en disent nos testeurs",
