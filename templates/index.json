@@ -130,7 +130,7 @@
           "type": "column",
           "settings": {
             "title": "Respirant",
-            "text": "<p>L'air circule, vos pieds restent plus au sec.</p>",
+            "text": "<p>L'air circule, vos pieds restent au sec.</p>",
             "link_label": "",
             "link": ""
           }
@@ -139,7 +139,7 @@
           "type": "column",
           "settings": {
             "title": "Ne gratte pas",
-            "text": "<p>Une fibre douce qui ne pique pas.</p>",
+            "text": "<p>Une fibre douce et agréable au contact de la peau.</p>",
             "link_label": "",
             "link": ""
           }
