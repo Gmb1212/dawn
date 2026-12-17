@@ -407,7 +407,7 @@
           "settings": {
             "author": "Manon P.",
             "review_text": "J’aime beaucoup la matière, elles sont vraiment agréables à enfiler et ne grattent pas.",
-            "rating": 4,
+            "rating": 5,
             "review_date": "",
             "verified": false
           }
@@ -438,7 +438,7 @@
           "settings": {
             "author": "Chloé M.",
             "review_text": "Très contente, elles sont agréables à porter et correspondent à mes attentes.",
-            "rating": 0,
+            "rating": 5,
             "review_date": "",
             "verified": false,
             "customer_photo": "shopify://shop_images/avis-chloe-m.jpg"
@@ -449,7 +449,7 @@
           "settings": {
             "author": "Mathis B.",
             "review_text": "Je les ai essayées par curiosité et depuis, je délaisse mes anciennes chaussettes.",
-            "rating": 0,
+            "rating": 5,
             "review_date": "",
             "verified": false
           }
