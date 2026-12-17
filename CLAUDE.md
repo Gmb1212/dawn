@@ -277,3 +277,7 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 
 - **Chloé M.** (photo : chaussette rose sur parquet, prise par elle selon Paul ; fichier recadré `avis-chloe-m.jpg`, à ajouter par Paul dans l'éditeur) et **Mathis B.**, vraies personnes selon Paul. Ajoutés **sans note** (0) en attendant celle des testeurs. 10 avis = 5 rangées de 2 ; Chloé (photo) à gauche de la 5e rangée, en diagonale de Lucas.
 - **17/12/2026 : toutes les cartes d'avis ont la même hauteur sur ordinateur** (demande de Paul : « que tous les avis aient la même taille ») : `grid-auto-rows: 1fr`, texte centré verticalement. Sur mobile (1 colonne), chaque carte garde sa hauteur naturelle.
+
+### 17/12/2026 : bandeau des bénéfices de l'accueil (textes de Paul)
+
+- « Respirant » : « L'air circule, vos pieds restent au sec. » · « Ne gratte pas » : « Une fibre douce et agréable au contact de la peau. » Pas d'émoji plume ajouté : le pictogramme plume en trait fin est déjà là (pas d'émojis, guideline).
