@@ -422,6 +422,17 @@
             "verified": false
           }
         },
+        "avis-testeur-8": {
+          "type": "review",
+          "settings": {
+            "author": "Lucas M.",
+            "review_text": "Super confortables, je les porte aussi bien à la maison que pour sortir. Elles tiennent vraiment bien chaud.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false,
+            "customer_photo": "shopify://shop_images/avis-lucas-m.jpg"
+          }
+        },
         "avis-testeur-9": {
           "type": "review",
           "settings": {
@@ -429,7 +440,8 @@
             "review_text": "Très contente, elles sont agréables à porter et correspondent à mes attentes.",
             "rating": 0,
             "review_date": "",
-            "verified": false
+            "verified": false,
+            "customer_photo": "shopify://shop_images/avis-chloe-m.jpg"
           }
         },
         "avis-testeur-10": {
@@ -440,17 +452,6 @@
             "rating": 0,
             "review_date": "",
             "verified": false
-          }
-        },
-        "avis-testeur-8": {
-          "type": "review",
-          "settings": {
-            "author": "Lucas M.",
-            "review_text": "Super confortables, je les porte aussi bien à la maison que pour sortir. Elles tiennent vraiment bien chaud.",
-            "rating": 5,
-            "review_date": "",
-            "verified": false,
-            "customer_photo": "shopify://shop_images/avis-lucas-m.jpg"
           }
         }
       },
