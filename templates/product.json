@@ -78,7 +78,7 @@
         "livraison": {
           "type": "text",
           "settings": {
-            "text": "Livraison : [À DÉFINIR : délais réels]",
+            "text": "Livraison offerte, en 8 à 12 jours ouvrés",
             "text_style": "body"
           }
         },
@@ -134,7 +134,7 @@
           "settings": {
             "heading": "Livraison et retours",
             "icon": "truck",
-            "content": "<p>Livraison offerte. Délais : [À DÉFINIR : délais réels].</p><p>Satisfait ou remboursé 30 jours.</p><p>Vous disposez de 14 jours pour vous rétracter. [CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p>",
+            "content": "<p>Livraison offerte, en 8 à 12 jours ouvrés.</p><p>Satisfait ou remboursé 30 jours.</p><p>Vous disposez de 14 jours pour vous rétracter. [CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p>",
             "page": ""
           }
         },
@@ -349,7 +349,7 @@
           "type": "column",
           "settings": {
             "title": "Livraison offerte",
-            "text": "<p>Délai de livraison : [À DÉFINIR : délais réels].</p>",
+            "text": "<p>Délai de livraison : 8 à 12 jours ouvrés.</p>",
             "link_label": "",
             "link": ""
           }
