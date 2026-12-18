@@ -286,3 +286,4 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 
 - Ligne « Humidité » renommée **« Aération »** ; laine classique : « Correct » → « Moyenne » → **« Respirabilité modérée »** (demandes de Paul).
 - **« Antitranspirant » refusé à nouveau** (demandé par Paul à la place de « Respirant ») : promesse fausse, une chaussette n'empêche pas de transpirer. Paul a choisi à la place « Garde les pieds au sec », puis **« Thermorégulant »** (colonne Alpaga, ligne Aération, 18/12/2026).
+- Coton, ligne Aération : « Garde la transpiration » → **« Retient l'humidité »** (demande de Paul).
