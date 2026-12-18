@@ -58,7 +58,7 @@
         "guide-tailles": {
           "type": "popup",
           "settings": {
-            "text": "Guide des tailles (pointure + mollet)",
+            "text": "Guide des tailles",
             "page": "guide-des-tailles"
           }
         },
