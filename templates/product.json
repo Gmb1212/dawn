@@ -562,6 +562,134 @@
         "button_label": "Ajouter au panier",
         "color_scheme": "scheme-1"
       }
+    },
+    "avis-testeurs": {
+      "type": "alpoya-avis",
+      "blocks": {
+        "avis-testeur-1": {
+          "type": "review",
+          "settings": {
+            "author": "Thomas L.",
+            "review_text": "Je les ai emportées en vacances à la montagne. C’est devenu ma paire préférée.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-5": {
+          "type": "review",
+          "settings": {
+            "author": "Antoine G.",
+            "review_text": "Je les porte avec mes chaussures de randonnée, mes pieds sont beaucoup moins fatigués en fin de journée.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false,
+            "customer_photo": "shopify://shop_images/avis-antoine-g.jpg"
+          }
+        },
+        "avis-testeur-2": {
+          "type": "review",
+          "settings": {
+            "author": "Laura B.",
+            "review_text": "Très agréables, aucune sensation de frottement dans mes chaussures.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-3": {
+          "type": "review",
+          "settings": {
+            "author": "Camille R.",
+            "review_text": "Même après plusieurs lavages, elles restent bien douces.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-4": {
+          "type": "review",
+          "settings": {
+            "author": "Maxime D.",
+            "review_text": "Je les apprécie surtout le matin quand je pars de bonne heure dans le froid.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false,
+            "customer_photo": "shopify://shop_images/avis-maxime-d.jpg"
+          }
+        },
+        "avis-testeur-6": {
+          "type": "review",
+          "settings": {
+            "author": "Manon P.",
+            "review_text": "J’aime beaucoup la matière, elles sont vraiment agréables à enfiler et ne grattent pas.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-7": {
+          "type": "review",
+          "settings": {
+            "author": "Élodie R.",
+            "review_text": "Une très belle découverte ! Elles sont douces, agréables à porter et mes pieds restent bien au chaud.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false
+          }
+        },
+        "avis-testeur-8": {
+          "type": "review",
+          "settings": {
+            "author": "Lucas M.",
+            "review_text": "Super confortables, je les porte aussi bien à la maison que pour sortir. Elles tiennent vraiment bien chaud.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false,
+            "customer_photo": "shopify://shop_images/avis-lucas-m.jpg"
+          }
+        },
+        "avis-testeur-9": {
+          "type": "review",
+          "settings": {
+            "author": "Chloé M.",
+            "review_text": "Très contente, elles sont agréables à porter et correspondent à mes attentes.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false,
+            "customer_photo": "shopify://shop_images/avis-chloe-m.jpg"
+          }
+        },
+        "avis-testeur-10": {
+          "type": "review",
+          "settings": {
+            "author": "Mathis B.",
+            "review_text": "Je les ai essayées par curiosité et depuis, je délaisse mes anciennes chaussettes.",
+            "rating": 5,
+            "review_date": "",
+            "verified": false
+          }
+        }
+      },
+      "block_order": [
+        "avis-testeur-1",
+        "avis-testeur-5",
+        "avis-testeur-2",
+        "avis-testeur-3",
+        "avis-testeur-4",
+        "avis-testeur-6",
+        "avis-testeur-7",
+        "avis-testeur-8",
+        "avis-testeur-9",
+        "avis-testeur-10"
+      ],
+      "settings": {
+        "heading": "Ce qu'en disent nos testeurs",
+        "desktop_columns": 2,
+        "mobile_columns": "1",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
     }
   },
   "order": [
@@ -571,6 +699,7 @@
     "comparatif",
     "garanties",
     "avis",
+    "avis-testeurs",
     "faq",
     "cadeau",
     "barre-achat-mobile"
