@@ -241,10 +241,10 @@
         "comparatif-humidite": {
           "type": "row",
           "settings": {
-            "cell_1": "Humidité",
+            "cell_1": "Aération",
             "cell_2": "Respirant",
             "cell_3": "Garde la transpiration",
-            "cell_4": "Correct"
+            "cell_4": "Moyenne"
           }
         },
         "comparatif-peau": {
