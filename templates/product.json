@@ -151,6 +151,7 @@
         },
         "tab-pack": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Comment composer mon pack ?",
             "icon": "box",

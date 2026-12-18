@@ -306,4 +306,4 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 - Pack 3 paires passé par Paul de 49,90 € à **49,80 €** dans Kaching (= 2 × 24,90 €), pour que « 2 achetées + 1 offerte » soit vrai. Barre d'annonce : « -33 % dès 3 paires » → **« 2 achetées + 1 offerte »**. Paul ne veut que ce changement : les cartes de packs du thème (49,90 €) et le modèle de CGV dans `docs/` n'ont pas été modifiés (ne pas les changer sans demande).
 - Le pack 6 paires (79,90 €) affiche toujours « 3 achetées = 3 offertes » dans Kaching : **faux** (3 × 24,90 = 74,70 €). À corriger : texte « 6 paires » ou prix 74,70 €.
 - Badges Kaching (« ÉCONOMISEZ … », « Meilleure offre ») : « Fond du badge » réglé par Paul en #263E34 dans les couleurs de marque Kaching.
-
+- Rubrique « Comment composer mon pack ? » de la fiche produit (`tab-pack`) **masquée** (18/12/2026, demande de Paul : « supprimer »). Le titre Kaching « Composez votre pack » est à effacer par Paul dans Kaching.
