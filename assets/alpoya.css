@@ -517,3 +517,9 @@ body .product-form__input--pill input[type='radio']:checked + label {
   border-color: #263e34;
   color: #ffffff;
 }
+
+/* 15. Bouton « Ajouter au panier » centré dans la colonne de la fiche produit (18/12/2026, demande de Paul). */
+body .product-form__buttons {
+  margin-left: auto;
+  margin-right: auto;
+}

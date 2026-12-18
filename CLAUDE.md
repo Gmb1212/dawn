@@ -311,3 +311,4 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 ### 18/12/2026 : e-mail du service client
 
 - **E-mail VALIDÉ : contact@alpoya.fr** (décision de Paul), affiché avec lien sur la page Contact et dans « Une question ? » de la fiche produit. Le délai de réponse reste [À DÉFINIR]. Les modèles de politiques (`docs/`) n'ont pas été modifiés. La redirection vers la boîte personnelle de Paul se règle dans Shopify › Paramètres › Domaines (transfert d'e-mails), pas dans le thème.
+- Bouton « Ajouter au panier » **centré** dans la colonne de la fiche produit (`assets/alpoya.css` §15, demande de Paul).
