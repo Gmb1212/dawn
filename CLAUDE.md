@@ -281,3 +281,8 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 ### 17/12/2026 : bandeau des bénéfices de l'accueil (textes de Paul)
 
 - « Respirant » : « L'air circule, vos pieds restent au sec. » · « Ne gratte pas » : « Une fibre douce et agréable au contact de la peau. » Pas d'émoji plume ajouté : le pictogramme plume en trait fin est déjà là (pas d'émojis, guideline).
+
+### 18/12/2026 : tableau comparatif (accueil et fiche produit)
+
+- Ligne « Humidité » renommée **« Aération »** ; laine classique : « Correct » → **« Moyenne »** (demande de Paul).
+- **« Antitranspirant » refusé à nouveau** (demandé par Paul à la place de « Respirant ») : promesse fausse, une chaussette n'empêche pas de transpirer. « Respirant » conservé.
