@@ -299,3 +299,4 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 
 - Lien sous les tailles : « Guide des tailles » (sans « (pointure + mollet) »).
 - **Les 4 icônes sous « Ajouter au panier »** (% d'alpaga, satisfait ou remboursé 30 jours, retours, livraison offerte ; blocs `reassurance-1` et `reassurance-2`) **masquées** (réactivables dans l'éditeur). La phrase « Livraison offerte, en 8 à 12 jours ouvrés » reste sous le bouton.
+- Boutons de couleur et de taille (choix sélectionné et survol) en **vert forêt #263E34** au lieu de noir (`assets/alpoya.css` §14). Les étiquettes noires de Kaching (« ÉCONOMISEZ … », « Meilleure offre ») se changent dans Kaching (réglages de design), pas dans le thème.

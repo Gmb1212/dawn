@@ -505,3 +505,14 @@ h2,
     min-height: max(42rem, 40vw);
   }
 }
+
+/* 14. Boutons de couleur et de taille de la fiche produit en vert forêt (18/12/2026, demande de Paul).
+   Choix sélectionné : fond vert forêt #263E34, texte blanc. Survol : contour vert forêt. */
+.product-form__input--pill input[type='radio'] + label:hover {
+  border-color: #263e34;
+}
+.product-form__input--pill input[type='radio']:checked + label {
+  background-color: #263e34;
+  border-color: #263e34;
+  color: #ffffff;
+}
