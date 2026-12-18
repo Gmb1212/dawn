@@ -370,7 +370,7 @@
           "type": "column",
           "settings": {
             "title": "Une question ?",
-            "text": "<p>Écrivez-nous : [À DÉFINIR : e-mail du service client]. Réponse sous [À DÉFINIR : délai].</p>",
+            "text": "<p>Écrivez-nous : <a href=\"mailto:contact@alpoya.fr\" title=\"Écrire à Alpoya\">contact@alpoya.fr</a>. Réponse sous [À DÉFINIR : délai].</p>",
             "link_label": "Nous contacter",
             "link": "/pages/contact"
           }

@@ -30,7 +30,7 @@
         "contact-text": {
           "type": "text",
           "settings": {
-            "text": "<p>Remplissez le formulaire ci-dessous ou écrivez à [À DÉFINIR : e-mail du service client].</p><p>Nous répondons sous [À DÉFINIR : délai de réponse].</p><p>Avant d'écrire, la réponse est peut-être dans notre <a href=\"/pages/faq\" title=\"FAQ\">FAQ</a> ou notre <a href=\"/pages/guide-des-tailles\" title=\"Guide des tailles\">guide des tailles</a>.</p>"
+            "text": "<p>Remplissez le formulaire ci-dessous ou écrivez à <a href=\"mailto:contact@alpoya.fr\" title=\"Écrire à Alpoya\">contact@alpoya.fr</a>.</p><p>Nous répondons sous [À DÉFINIR : délai de réponse].</p><p>Avant d'écrire, la réponse est peut-être dans notre <a href=\"/pages/faq\" title=\"FAQ\">FAQ</a> ou notre <a href=\"/pages/guide-des-tailles\" title=\"Guide des tailles\">guide des tailles</a>.</p>"
           }
         }
       },
