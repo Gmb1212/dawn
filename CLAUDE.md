@@ -294,3 +294,8 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 - **Délai de livraison VALIDÉ : 8 à 12 jours ouvrés** (décision de Paul, 18/12/2026 ; fournisseur annonçait 8 à 13). Réglé par Paul dans Shopify (Marchés › France › Standard : 0 €, 8 à 12 jours) et écrit sur la fiche produit (texte sous le bouton, « Livraison et retours », garanties). Politique de livraison et CGV (`docs/contenu-pages/politiques/`) mises à jour (livraison offerte dès 1 paire, 8 à 12 jours, prix 24,90 / 49,90 / 79,90) : **Paul doit les recoller dans Shopify › Paramètres › Politiques**.
 - **Express France désactivé par Paul** (18/12/2026 ; « 1 à 2 jours » impossible à tenir). Standard France vérifié : « Gratuit · 8 à 12 jours ouvrables ». Express désactivé aussi dans les autres pays (Allemagne, Belgique, Espagne, Italie…) : il ne reste que « Standard international » (prix et délai à vérifier par Paul). Les autres pays (Allemagne, Belgique, Espagne, Italie…) gardent des frais : « Livraison offerte » du site vise la France.
 - **18/12/2026 : Paul a recollé dans Shopify** la politique d'expédition (livraison offerte dès 1 paire, 8 à 12 jours) et les CGV (6 couleurs, prix 24,90 / 49,90 / 79,90, livraison offerte, 8 à 12 jours). Reste : politique « Coordonnées » (obligatoire, vide) à remplir avec les infos de Paul.
+
+### 18/12/2026 : fiche produit allégée (demande de Paul)
+
+- Lien sous les tailles : « Guide des tailles » (sans « (pointure + mollet) »).
+- **Les 4 icônes sous « Ajouter au panier »** (% d'alpaga, satisfait ou remboursé 30 jours, retours, livraison offerte ; blocs `reassurance-1` et `reassurance-2`) **masquées** (réactivables dans l'éditeur). La phrase « Livraison offerte, en 8 à 12 jours ouvrés » reste sous le bouton.

@@ -84,6 +84,7 @@
         },
         "reassurance-1": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "horizontal",
             "icon_1": "leaf",
@@ -96,6 +97,7 @@
         },
         "reassurance-2": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "horizontal",
             "icon_1": "return",
