@@ -287,3 +287,7 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 - Ligne « Humidité » renommée **« Aération »** ; laine classique : « Correct » → « Moyenne » → **« Respirabilité modérée »** (demandes de Paul).
 - **« Antitranspirant » refusé à nouveau** (demandé par Paul à la place de « Respirant ») : promesse fausse, une chaussette n'empêche pas de transpirer. Paul a choisi à la place « Garde les pieds au sec », puis **« Thermorégulant »** (colonne Alpaga, ligne Aération, 18/12/2026).
 - Coton, ligne Aération : « Garde la transpiration » → **« Retient l'humidité »** (demande de Paul).
+
+### 18/12/2026 : livraison offerte sur toutes les commandes (décision de Paul)
+
+- Paul confirme que **la livraison est offerte dès 1 paire**. « Livraison offerte dès 3 paires » devient **« Livraison offerte »** partout dans le thème (barre d'annonce, bandeau de réassurance de l'accueil, fiche produit : icône, garanties, « Livraison et retours », « Comment composer mon pack ? », pied des cartes de packs). Paul doit régler l'expédition à 0 € dans Shopify et mettre à jour sa politique de livraison.

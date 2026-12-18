@@ -101,7 +101,7 @@
             "icon_1": "return",
             "heading_1": "[CONDITIONNEL : Retours simples en France]",
             "icon_2": "truck",
-            "heading_2": "Livraison offerte dès 3 paires",
+            "heading_2": "Livraison offerte",
             "icon_3": "none",
             "heading_3": ""
           }
@@ -134,7 +134,7 @@
           "settings": {
             "heading": "Livraison et retours",
             "icon": "truck",
-            "content": "<p>Livraison offerte dès 3 paires. Délais : [À DÉFINIR : délais réels].</p><p>Satisfait ou remboursé 30 jours.</p><p>Vous disposez de 14 jours pour vous rétracter. [CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p>",
+            "content": "<p>Livraison offerte. Délais : [À DÉFINIR : délais réels].</p><p>Satisfait ou remboursé 30 jours.</p><p>Vous disposez de 14 jours pour vous rétracter. [CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p>",
             "page": ""
           }
         },
@@ -152,7 +152,7 @@
           "settings": {
             "heading": "Comment composer mon pack ?",
             "icon": "box",
-            "content": "<p>Choisissez « 1 paire », « 3 paires » ou « 6 paires » ci-dessus. Pour chaque paire du pack, vous choisissez sa couleur et sa taille : vous pouvez donc mélanger les couleurs et les tailles.</p><p>La remise du pack et la livraison offerte (dès 3 paires) s'appliquent automatiquement dans le panier.</p>",
+            "content": "<p>Choisissez « 1 paire », « 3 paires » ou « 6 paires » ci-dessus. Pour chaque paire du pack, vous choisissez sa couleur et sa taille : vous pouvez donc mélanger les couleurs et les tailles.</p><p>La remise du pack s'applique automatiquement dans le panier. La livraison est offerte.</p>",
             "page": ""
           }
         },
@@ -348,7 +348,7 @@
         "garantie-livraison": {
           "type": "column",
           "settings": {
-            "title": "Livraison offerte dès 3 paires",
+            "title": "Livraison offerte",
             "text": "<p>Délai de livraison : [À DÉFINIR : délais réels].</p>",
             "link_label": "",
             "link": ""
