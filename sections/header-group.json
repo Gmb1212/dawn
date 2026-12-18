@@ -26,7 +26,7 @@
         "annonce-livraison": {
           "type": "announcement",
           "settings": {
-            "text": "-33 % dès 3 paires",
+            "text": "2 achetées + 1 offerte",
             "link": ""
           }
         },

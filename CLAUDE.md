@@ -300,3 +300,10 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 - Lien sous les tailles : « Guide des tailles » (sans « (pointure + mollet) »).
 - **Les 4 icônes sous « Ajouter au panier »** (% d'alpaga, satisfait ou remboursé 30 jours, retours, livraison offerte ; blocs `reassurance-1` et `reassurance-2`) **masquées** (réactivables dans l'éditeur). La phrase « Livraison offerte, en 8 à 12 jours ouvrés » reste sous le bouton.
 - Boutons de couleur et de taille (choix sélectionné et survol) en **vert forêt #263E34** au lieu de noir (`assets/alpoya.css` §14). Les étiquettes noires de Kaching (« ÉCONOMISEZ … », « Meilleure offre ») se changent dans Kaching (réglages de design), pas dans le thème.
+
+### 18/12/2026 : pack 3 paires à 49,80 € et « 2 achetées + 1 offerte »
+
+- Pack 3 paires passé par Paul de 49,90 € à **49,80 €** dans Kaching (= 2 × 24,90 €), pour que « 2 achetées + 1 offerte » soit vrai. Barre d'annonce : « -33 % dès 3 paires » → **« 2 achetées + 1 offerte »**. Cartes de packs (accueil masqué, Idées cadeaux) : 49,80 €, soit 16,60 € la paire. CGV (`docs/`) mises à jour : **Paul doit recoller le prix dans Shopify › Politiques › Conditions de vente**.
+- Le pack 6 paires (79,90 €) affiche toujours « 3 achetées = 3 offertes » dans Kaching : **faux** (3 × 24,90 = 74,70 €). À corriger : texte « 6 paires » ou prix 74,70 €.
+- Badges Kaching (« ÉCONOMISEZ … », « Meilleure offre ») : « Fond du badge » réglé par Paul en #263E34 dans les couleurs de marque Kaching.
+
