@@ -307,3 +307,7 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 - Le pack 6 paires (79,90 €) affiche toujours « 3 achetées = 3 offertes » dans Kaching : **faux** (3 × 24,90 = 74,70 €). À corriger : texte « 6 paires » ou prix 74,70 €.
 - Badges Kaching (« ÉCONOMISEZ … », « Meilleure offre ») : « Fond du badge » réglé par Paul en #263E34 dans les couleurs de marque Kaching.
 - Rubrique « Comment composer mon pack ? » de la fiche produit (`tab-pack`) **masquée** (18/12/2026, demande de Paul : « supprimer »). Le titre Kaching « Composez votre pack » est à effacer par Paul dans Kaching.
+
+### 18/12/2026 : e-mail du service client
+
+- **E-mail VALIDÉ : contact@alpoya.fr** (décision de Paul), affiché avec lien sur la page Contact et dans « Une question ? » de la fiche produit. Le délai de réponse reste [À DÉFINIR]. Les modèles de politiques (`docs/`) n'ont pas été modifiés. La redirection vers la boîte personnelle de Paul se règle dans Shopify › Paramètres › Domaines (transfert d'e-mails), pas dans le thème.
