@@ -46,7 +46,7 @@
           "type": "variant_picker",
           "settings": {
             "picker_type": "button",
-            "swatch_shape": "none"
+            "swatch_shape": "circle"
           }
         },
         "kaching_bundles_app_block_TTr4ri": {
