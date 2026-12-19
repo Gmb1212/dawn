@@ -49,18 +49,18 @@
             "swatch_shape": "circle"
           }
         },
-        "kaching_bundles_app_block_TTr4ri": {
-          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
-          "settings": {
-            "product": "{{product}}",
-            "manual_deal_block_id": ""
-          }
-        },
         "guide-tailles": {
           "type": "popup",
           "settings": {
             "text": "Guide des tailles",
             "page": "guide-des-tailles"
+          }
+        },
+        "kaching_bundles_app_block_TTr4ri": {
+          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+          "settings": {
+            "product": "{{product}}",
+            "manual_deal_block_id": ""
           }
         },
         "quantity_selector": {
@@ -174,8 +174,8 @@
         "benefices",
         "packs",
         "variant_picker",
-        "kaching_bundles_app_block_TTr4ri",
         "guide-tailles",
+        "kaching_bundles_app_block_TTr4ri",
         "quantity_selector",
         "buy_buttons",
         "paiement",
