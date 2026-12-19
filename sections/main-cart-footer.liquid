@@ -62,7 +62,50 @@
                   <h2 class="totals__total">{{ 'sections.cart.estimated_total' | t }}</h2>
                   <p class="totals__total-value">{{ cart.total_price | money_with_currency }}</p>
                 </div>
+{% if localization.country.iso_code == 'FR' %}
+<style>
+  .alpoya-info {
+    color: #344F49;
+    font-size: 14px;
+    margin: 16px 0;
+  }
+  .alpoya-info div {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 7px;
+  }
+  .alpoya-info + .tax-note {
+    display: none;
+  }
+</style>
 
+<div class="alpoya-info">
+  <div>
+    <svg width="19" height="19" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor"
+      stroke-width="1.5" stroke-linejoin="round"
+      aria-hidden="true">
+      <path d="M12 2 22 7v10l-10 5-10-5V7Z"/>
+      <path d="M2 7l10 5 10-5M12 12v10M7 4.5l10 5"/>
+    </svg>
+    Livraison offerte dès la première paire
+  </div>
+  <div>
+    <svg width="19" height="19" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor"
+      stroke-width="1.5" aria-hidden="true">
+      <rect x="4" y="10" width="16" height="12" rx="3"/>
+      <path d="M8 10V6a4 4 0 0 1 8 0v4M12 15v3"/>
+    </svg>
+    Paiement sécurisé
+  </div>
+  {% if cart.taxes_included %}
+    <small>Taxes incluses</small>
+  {% endif %}
+</div>
+{% endif %}
                 <small class="tax-note caption-large rte">
                   {%- if cart.duties_included and cart.taxes_included -%}
                     {%- if shop.shipping_policy.body == blank -%}
