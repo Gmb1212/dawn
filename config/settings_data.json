@@ -401,5 +401,14 @@
         }
       }
     }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      ".product__info-container .price--on-sale .price__sale {display: inline-flex; flex-direction: row-reverse; align-items: center; gap: 12px;}",
+      ".product__info-container .price-item--sale {color: #B85C38 !important; font-size: 30px !important; font-weight: 700 !important;}",
+      ".product__info-container .price__sale s {color: #89847D !important; font-size: 19px !important;}",
+      ".product__info-container .price__badge-sale {background: #B85C38 !important; color: white !important; border: none !important; border-radius: 6px !important; font-weight: 700; font-size: 14px; padding: 7px 12px;}",
+      ".product__title h1 {color: #344F49;}"
+    ]
   }
 }
