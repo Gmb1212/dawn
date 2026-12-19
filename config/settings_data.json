@@ -408,7 +408,10 @@
       ".product__info-container .price-item--sale {color: #b85c38 !important; font-size: 30px !important; font-weight: 700 !important;}",
       ".product__info-container .price__sale s {color: #89847d !important; font-size: 19px !important;}",
       ".product__info-container .price__badge-sale {background: #b85c38 !important; color: white !important; border: none !important; border-radius: 6px !important; font-weight: 700; font-size: 14px; padding: 7px 12px;}",
-      ".product__title h1 {color: #344f49;}"
+      ".product__title h1 {color: #344f49;}",
+      ".product-form__submit {background: #344F49 !important; color: #FFFFFF !important; border-radius: 8px !important; font-size: 17px !important; font-weight: 600 !important; min-height: 56px;}",
+      ".product-form__submit:hover {background: #263D37 !important;}",
+      ".product-form__submit::after {box-shadow: none !important;}"
     ]
   }
 }
