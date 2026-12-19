@@ -42,18 +42,18 @@
             "remise_6": 0
           }
         },
-        "kaching_bundles_app_block_TTr4ri": {
-          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
-          "settings": {
-            "product": "{{product}}",
-            "manual_deal_block_id": ""
-          }
-        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
             "picker_type": "button",
             "swatch_shape": "none"
+          }
+        },
+        "kaching_bundles_app_block_TTr4ri": {
+          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+          "settings": {
+            "product": "{{product}}",
+            "manual_deal_block_id": ""
           }
         },
         "guide-tailles": {
@@ -173,8 +173,8 @@
         "mention-tva",
         "benefices",
         "packs",
-        "kaching_bundles_app_block_TTr4ri",
         "variant_picker",
+        "kaching_bundles_app_block_TTr4ri",
         "guide-tailles",
         "quantity_selector",
         "buy_buttons",
