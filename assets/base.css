@@ -2,7 +2,21 @@ product-component,
 collection-component {
   display: block;
 }
+/* Alpoya - Bouton de paiement */
+.cart-notification button[name="checkout"] {
+  background: #344F49 !important;
+  color: #FFFFFF !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+}
 
+.cart-notification button[name="checkout"]:hover {
+  background: #263D37 !important;
+}
+
+.cart-notification button[name="checkout"]::after {
+  box-shadow: none !important;
+}
 :root {
   --alpha-button-background: 1;
   --alpha-button-border: 1;
