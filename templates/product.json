@@ -22,6 +22,7 @@
         },
         "mention-tva": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "[CONDITIONNEL : « TTC » ou « TVA non applicable, art. 293 B du CGI » selon votre statut]",
             "text_style": "body"
@@ -30,7 +31,7 @@
         "benefices": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<ul class=\"alpoya-product-benefits\">\n  <li>Chaud sans l'épaisseur</li>\n  <li>Respirant, pour des pieds plus à l'aise</li>\n  <li>Ne gratte pas</li>\n</ul>"
+            "custom_liquid": "<div style=\"font-size:16px;line-height:1.9;color:#333;\">\n  <div>\n    <strong style=\"color:#344F49;\">✓</strong>\n    Chaud sans l'épaisseur\n  </div>\n  <div>\n    <strong style=\"color:#344F49;\">✓</strong>\n    Respirant, pour des pieds plus à l'aise\n  </div>\n  <div>\n    <strong style=\"color:#344F49;\">✓</strong>\n    Ne gratte pas\n  </div>\n</div>"
           }
         },
         "packs": {
@@ -64,8 +65,8 @@
         },
         "quantity_selector": {
           "type": "quantity_selector",
-          "settings": {},
-          "disabled": true
+          "disabled": true,
+          "settings": {}
         },
         "buy_buttons": {
           "type": "buy_buttons",
@@ -73,6 +74,12 @@
             "show_dynamic_checkout": false,
             "show_gift_card_recipient": false,
             "show_physical_stores": false
+          }
+        },
+        "paiement": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- comment -%} Logos des moyens de paiement réellement activés dans Shopify (vide tant que les paiements ne sont pas activés). {%- endcomment -%}\n{%- if shop.enabled_payment_types.size > 0 -%}\n  <div class=\"alpoya-paiement\">\n    <p class=\"alpoya-paiement__titre\">Paiement sécurisé</p>\n    <ul class=\"alpoya-paiement__liste list-unstyled\" role=\"list\">\n      {%- for type in shop.enabled_payment_types -%}\n        <li>{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>\n      {%- endfor -%}\n    </ul>\n  </div>\n{%- endif -%}"
           }
         },
         "livraison": {
@@ -123,13 +130,13 @@
         },
         "tab-tailles": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Guide des tailles",
             "icon": "ruler",
             "content": "",
             "page": "guide-des-tailles"
-          },
-          "disabled": true
+          }
         },
         "tab-livraison": {
           "type": "collapsible_tab",
@@ -157,12 +164,6 @@
             "icon": "box",
             "content": "<p>Choisissez « 1 paire », « 3 paires » ou « 6 paires » ci-dessus. Pour chaque paire du pack, vous choisissez sa couleur et sa taille : vous pouvez donc mélanger les couleurs et les tailles.</p><p>La remise du pack s'applique automatiquement dans le panier. La livraison est offerte.</p>",
             "page": ""
-          }
-        },
-        "paiement": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- comment -%} Logos des moyens de paiement réellement activés dans Shopify (vide tant que les paiements ne sont pas activés). {%- endcomment -%}\n{%- if shop.enabled_payment_types.size > 0 -%}\n  <div class=\"alpoya-paiement\">\n    <p class=\"alpoya-paiement__titre\">Paiement sécurisé</p>\n    <ul class=\"alpoya-paiement__liste list-unstyled\" role=\"list\">\n      {%- for type in shop.enabled_payment_types -%}\n        <li>{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>\n      {%- endfor -%}\n    </ul>\n  </div>\n{%- endif -%}"
           }
         }
       },
@@ -216,7 +217,6 @@
       }
     },
     "matiere": {
-      "disabled": true,
       "type": "image-with-text",
       "blocks": {
         "matiere-caption": {
@@ -264,6 +264,7 @@
         "matiere-button",
         "matiere-photo"
       ],
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/chaussettes-a-plat-provisoire.jpg",
         "height": "adapt",
@@ -317,6 +318,7 @@
         "comparatif-3"
       ],
       "settings": {
+        "caption": "Comparez",
         "heading": "Chaque fibre a ses atouts. L'alpaga en réunit beaucoup.",
         "heading_size": "h2",
         "text": "",
@@ -325,15 +327,14 @@
         "column_3": "Coton",
         "column_4": "Laine classique",
         "highlight_column": "2",
+        "style": "comparatif",
+        "highlight_footer": "Satisfait ou remboursé 30 jours",
         "footnote": "",
         "button_label": "",
         "button_link": "",
         "color_scheme": "scheme-1",
         "padding_top": 36,
-        "padding_bottom": 36,
-        "caption": "Comparez",
-        "style": "comparatif",
-        "highlight_footer": "Satisfait ou remboursé 30 jours"
+        "padding_bottom": 36
       }
     },
     "garanties": {
@@ -428,139 +429,6 @@
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
-      }
-    },
-    "faq": {
-      "type": "collapsible-content",
-      "blocks": {
-        "faq-fines": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Ne sont-elles pas trop fines ?",
-            "icon": "none",
-            "row_content": "<p>[À DÉFINIR : épaisseur et renforts, après le test des échantillons]</p>",
-            "page": ""
-          }
-        },
-        "faq-duree": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Combien de temps durent-elles ?",
-            "icon": "none",
-            "row_content": "<p>[À DÉFINIR : durée de vie et renforts du talon et de la pointe, après le test des échantillons]</p>",
-            "page": ""
-          }
-        },
-        "faq-taille": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Et si la taille ne va pas ?",
-            "icon": "none",
-            "row_content": "<p>Notre guide des tailles indique la pointure et le tour de mollet. [À DÉFINIR : conditions d'échange]</p>",
-            "page": ""
-          }
-        },
-        "faq-peau": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "La laine me gratte. Et l'alpaga ?",
-            "icon": "none",
-            "row_content": "<p>L'alpaga est bien plus doux que la laine classique. [À DÉFINIR : information sur le haut de la chaussette (élastique, serrage)]</p>",
-            "page": ""
-          }
-        }
-      },
-      "block_order": [
-        "faq-fines",
-        "faq-duree",
-        "faq-taille",
-        "faq-peau"
-      ],
-      "settings": {
-        "caption": "",
-        "heading": "Vos questions",
-        "heading_size": "h2",
-        "heading_alignment": "center",
-        "layout": "none",
-        "container_color_scheme": "scheme-1",
-        "color_scheme": "scheme-1",
-        "open_first_collapsible_row": false,
-        "image_ratio": "adapt",
-        "desktop_layout": "image_second",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "cadeau": {
-      "disabled": true,
-      "type": "image-with-text",
-      "blocks": {
-        "cadeau-caption": {
-          "type": "caption",
-          "settings": {
-            "caption": "Idée cadeau",
-            "text_style": "subtitle",
-            "text_size": "medium"
-          }
-        },
-        "cadeau-heading": {
-          "type": "heading",
-          "settings": {
-            "heading": "Le cadeau pour celui qui a toujours froid aux pieds",
-            "heading_size": "h2"
-          }
-        },
-        "cadeau-text": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Livrées dans un emballage kraft, prêtes à offrir. Et si la taille ne va pas, l'échange est simple.</p><p>[À DÉFINIR : conditions d'échange]</p>",
-            "text_style": "body"
-          }
-        },
-        "cadeau-button": {
-          "type": "button",
-          "settings": {
-            "button_label": "Offrir une paire",
-            "button_link": "/pages/idees-cadeaux",
-            "button_style_secondary": false
-          }
-        },
-        "cadeau-photo": {
-          "type": "text",
-          "settings": {
-            "text": "<p>[IMAGE PROVISOIRE (IA) : à remplacer par une vraie photo avant la publication]</p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "cadeau-caption",
-        "cadeau-heading",
-        "cadeau-text",
-        "cadeau-button",
-        "cadeau-photo"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/couple-canape-provisoire_1.jpg",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "scheme-3",
-        "color_scheme": "scheme-3",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "barre-achat-mobile": {
-      "type": "alpoya-sticky-atc",
-      "settings": {
-        "button_label": "Ajouter au panier",
-        "color_scheme": "scheme-1"
       }
     },
     "avis-testeurs": {
@@ -689,6 +557,139 @@
         "mobile_columns": "1",
         "padding_top": 48,
         "padding_bottom": 48
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "faq-fines": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Ne sont-elles pas trop fines ?",
+            "icon": "none",
+            "row_content": "<p>[À DÉFINIR : épaisseur et renforts, après le test des échantillons]</p>",
+            "page": ""
+          }
+        },
+        "faq-duree": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Combien de temps durent-elles ?",
+            "icon": "none",
+            "row_content": "<p>[À DÉFINIR : durée de vie et renforts du talon et de la pointe, après le test des échantillons]</p>",
+            "page": ""
+          }
+        },
+        "faq-taille": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Et si la taille ne va pas ?",
+            "icon": "none",
+            "row_content": "<p>Notre guide des tailles indique la pointure et le tour de mollet. [À DÉFINIR : conditions d'échange]</p>",
+            "page": ""
+          }
+        },
+        "faq-peau": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "La laine me gratte. Et l'alpaga ?",
+            "icon": "none",
+            "row_content": "<p>L'alpaga est bien plus doux que la laine classique. [À DÉFINIR : information sur le haut de la chaussette (élastique, serrage)]</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "faq-fines",
+        "faq-duree",
+        "faq-taille",
+        "faq-peau"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Vos questions",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "cadeau": {
+      "type": "image-with-text",
+      "blocks": {
+        "cadeau-caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Idée cadeau",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "cadeau-heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Le cadeau pour celui qui a toujours froid aux pieds",
+            "heading_size": "h2"
+          }
+        },
+        "cadeau-text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Livrées dans un emballage kraft, prêtes à offrir. Et si la taille ne va pas, l'échange est simple.</p><p>[À DÉFINIR : conditions d'échange]</p>",
+            "text_style": "body"
+          }
+        },
+        "cadeau-button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Offrir une paire",
+            "button_link": "/pages/idees-cadeaux",
+            "button_style_secondary": false
+          }
+        },
+        "cadeau-photo": {
+          "type": "text",
+          "settings": {
+            "text": "<p>[IMAGE PROVISOIRE (IA) : à remplacer par une vraie photo avant la publication]</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "cadeau-caption",
+        "cadeau-heading",
+        "cadeau-text",
+        "cadeau-button",
+        "cadeau-photo"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/couple-canape-provisoire_1.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-3",
+        "color_scheme": "scheme-3",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "barre-achat-mobile": {
+      "type": "alpoya-sticky-atc",
+      "settings": {
+        "button_label": "Ajouter au panier",
+        "color_scheme": "scheme-1"
       }
     }
   },
