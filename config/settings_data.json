@@ -31,7 +31,7 @@
     "buttons_shadow_blur": 5,
     "variant_pills_border_thickness": 1,
     "variant_pills_border_opacity": 55,
-    "variant_pills_radius": 40,
+    "variant_pills_radius": 8,
     "variant_pills_shadow_opacity": 0,
     "variant_pills_shadow_horizontal_offset": 0,
     "variant_pills_shadow_vertical_offset": 4,
@@ -405,10 +405,10 @@
   "platform_customizations": {
     "custom_css": [
       ".product__info-container .price--on-sale .price__sale {display: inline-flex; flex-direction: row-reverse; align-items: center; gap: 12px;}",
-      ".product__info-container .price-item--sale {color: #B85C38 !important; font-size: 30px !important; font-weight: 700 !important;}",
-      ".product__info-container .price__sale s {color: #89847D !important; font-size: 19px !important;}",
-      ".product__info-container .price__badge-sale {background: #B85C38 !important; color: white !important; border: none !important; border-radius: 6px !important; font-weight: 700; font-size: 14px; padding: 7px 12px;}",
-      ".product__title h1 {color: #344F49;}"
+      ".product__info-container .price-item--sale {color: #b85c38 !important; font-size: 30px !important; font-weight: 700 !important;}",
+      ".product__info-container .price__sale s {color: #89847d !important; font-size: 19px !important;}",
+      ".product__info-container .price__badge-sale {background: #b85c38 !important; color: white !important; border: none !important; border-radius: 6px !important; font-weight: 700; font-size: 14px; padding: 7px 12px;}",
+      ".product__title h1 {color: #344f49;}"
     ]
   }
 }
