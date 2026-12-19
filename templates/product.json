@@ -85,7 +85,7 @@
         "livraison": {
           "type": "text",
           "settings": {
-            "text": "Livraison offerte, en 8 à 12 jours ouvrés",
+            "text": "Livraison sous 8 à 12 jours ouvrés",
             "text_style": "body"
           }
         },
