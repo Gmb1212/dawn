@@ -412,7 +412,10 @@
       ".product-form__submit {background: #344f49 !important; color: #ffffff !important; border-radius: 8px !important; font-size: 17px !important; font-weight: 600 !important; min-height: 56px;}",
       ".product-form__submit:hover {background: #263d37 !important;}",
       ".product-form__submit::after {box-shadow: none !important;}",
-      "@media screen and (max-width: 749px) {.product-form__input--pill input[name^=\"Taille\"] + label {padding: 10px 4px !important; font-size: 13px !important; width: 30%; margin: 4px 1% !important; text-align: center; white-space: nowrap; }}"
+      "@media screen and (max-width: 749px) {.product-form__input--pill input[name^=\"Taille\"] + label {padding: 10px 4px !important; font-size: 13px !important; width: 30%; margin: 4px 1% !important; text-align: center; white-space: nowrap; }}",
+      ".cart__warnings .button,.cart__checkout-button {background: #344F49 !important; color: #FFFFFF !important; border-radius: 8px !important; font-weight: 600 !important;}",
+      ".cart__warnings .button:hover,.cart__checkout-button:hover {background: #263D37 !important;}",
+      ".cart__warnings .button::after,.cart__checkout-button::after {box-shadow: none !important;}"
     ]
   }
 }
