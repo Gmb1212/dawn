@@ -46,7 +46,7 @@
           "type": "text",
           "settings": {
             "heading": "Alpoya",
-            "subtext": "<p>[À DÉFINIR : forme juridique, SIRET et adresse de l'entreprise]</p>"
+            "subtext": "<p><a href=\"/policies/legal-notice\" title=\"/policies/legal-notice\">Mentions légales</a></p>"
           }
         }
       },
