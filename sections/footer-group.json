@@ -41,21 +41,13 @@
             "heading": "Aide",
             "menu": "aide"
           }
-        },
-        "footer-entreprise": {
-          "type": "text",
-          "settings": {
-            "heading": "Alpoya",
-            "subtext": "<p><a href=\"/policies/legal-notice\" title=\"/policies/legal-notice\">Mentions légales</a></p>"
-          }
         }
       },
       "block_order": [
         "image_qiPzaJ",
         "footer-marque",
         "footer-navigation",
-        "footer-aide",
-        "footer-entreprise"
+        "footer-aide"
       ],
       "settings": {
         "color_scheme": "scheme-3",
