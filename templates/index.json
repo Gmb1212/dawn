@@ -43,6 +43,9 @@
         "banniere-titre",
         "banniere-bouton"
       ],
+      "custom_css": [
+        ".banner__buttons .button:first-child {--color-button: 38, 62, 52; background-color: #263E34;}"
+      ],
       "settings": {
         "image": "shopify://shop_images/banniere-chaussettes-creme_1.jpg",
         "image_overlay_opacity": 30,
