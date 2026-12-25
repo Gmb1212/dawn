@@ -89,6 +89,12 @@
             "show_physical_stores": false
           }
         },
+        "custom_liquid_NBNrcg": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% if product.handle == 'chaussettes-en-alpaga' %}\n\n<style>\n.alpoya-reassurance {\n  display: flex;\n  flex-direction: column;\n  gap: 10px;\n  margin: 16px 0;\n  padding: 4px 0;\n}\n\n.alpoya-reassurance-item {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  font-size: 15px;\n  color: #333333;\n  line-height: 1.4;\n  letter-spacing: 0;\n}\n\n.alpoya-reassurance-item svg {\n  width: 21px;\n  height: 21px;\n  min-width: 21px;\n  stroke: #344F49;\n  stroke-width: 1.6;\n  fill: none;\n  stroke-linecap: round;\n  stroke-linejoin: round;\n}\n\n@media screen and (max-width: 749px) {\n  .alpoya-reassurance-item {\n    font-size: 14px;\n  }\n}\n</style>\n\n<div class=\"alpoya-reassurance\">\n\n  <div class=\"alpoya-reassurance-item\">\n    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n      <path d=\"M12 2 22 7.5 12 13 2 7.5 12 2Z\"/>\n      <path d=\"M2 7.5V17L12 22.5 22 17V7.5\"/>\n      <path d=\"M12 13V22.5\"/>\n      <path d=\"M7 4.75 17 10.25\"/>\n    </svg>\n    <span>Livraison offerte</span>\n  </div>\n\n  <div class=\"alpoya-reassurance-item\">\n    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n      <rect x=\"4\" y=\"10\" width=\"16\" height=\"12\" rx=\"2\"/>\n      <path d=\"M7 10V7a5 5 0 0 1 10 0v3\"/>\n      <circle cx=\"12\" cy=\"15\" r=\"1\"/>\n      <path d=\"M12 16v2\"/>\n    </svg>\n    <span>Paiement sécurisé</span>\n  </div>\n\n  <div class=\"alpoya-reassurance-item\">\n    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n      <path d=\"M3 11a9 9 0 1 1 2.5 7\"/>\n      <path d=\"M3 4v7h7\"/>\n      <path d=\"m8 13 3 3 5-6\"/>\n    </svg>\n    <span>Satisfait ou remboursé 30 jours</span>\n  </div>\n\n</div>\n\n{% endif %}"
+          }
+        },
         "paiement": {
           "type": "custom_liquid",
           "settings": {
@@ -193,6 +199,7 @@
         "quantity_selector",
         "custom_liquid_cV3Y7i",
         "buy_buttons",
+        "custom_liquid_NBNrcg",
         "paiement",
         "livraison",
         "reassurance-1",
