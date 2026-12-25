@@ -318,4 +318,5 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 
 - Section `alpoya-moments` (clé `moments`) sur l'accueil (après le comparatif) et la fiche produit (après les garanties) : 5 photos verticales avec étiquette vert forêt (Au jardin · Longues journées · Course à pied · À la maison · Randonnée), défilement automatique toutes les 4 s (pause au survol / toucher), points de navigation. Styles : `assets/alpoya-moments.css`.
 - **Étiquettes sous les photos masquées** (25/12/2026, demande de Paul) : réglage de section « Afficher les étiquettes sous les photos » décoché sur les deux pages (réactivable).
+- **6e photo ajoutée à la fin** (25/12/2026, demande de Paul) : cycliste en chaussettes marron (`assets/alpoya-moment-velo.webp`, étiquette « À vélo », image IA provisoire), sur les deux pages.
 - Photos fournies par Paul : **images IA PROVISOIRES** (fichiers du thème `assets/alpoya-moment-*.webp`), à remplacer par de vraies photos avant l'ouverture (bloc « Photo » dans l'éditeur). Les deux copies (accueil, fiche produit) sont indépendantes.
