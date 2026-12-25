@@ -793,7 +793,8 @@
       ],
       "settings": {
         "heading": "Pour tous vos moments",
-        "delay": 4
+        "delay": 4,
+        "show_labels": false
       }
     }
   },

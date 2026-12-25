@@ -17,7 +17,7 @@
   <alpoya-moments data-delay="{{ section.settings.delay | times: 1000 }}">
     <div class="alpoya-moments__track" tabindex="0">
       {%- for block in section.blocks -%}
-        <figure class="alpoya-moments__card" {{ block.shopify_attributes }}>
+        <figure class="alpoya-moments__card{% unless section.settings.show_labels %} alpoya-moments__card--sans-etiquette{% endunless %}" {{ block.shopify_attributes }}>
           <div class="alpoya-moments__media">
             {%- if block.settings.image != blank -%}
               {{
@@ -35,7 +35,9 @@
               >
             {%- endif -%}
           </div>
-          <figcaption class="alpoya-moments__label">{{ block.settings.label | escape }}</figcaption>
+          {%- if section.settings.show_labels and block.settings.label != blank -%}
+            <figcaption class="alpoya-moments__label">{{ block.settings.label | escape }}</figcaption>
+          {%- endif -%}
         </figure>
       {%- endfor -%}
     </div>
@@ -116,6 +118,12 @@
       "max": 10,
       "step": 1,
       "default": 4
+    },
+    {
+      "type": "checkbox",
+      "id": "show_labels",
+      "label": "Afficher les étiquettes sous les photos",
+      "default": true
     }
   ],
   "blocks": [

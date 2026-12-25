@@ -82,3 +82,8 @@
     font-size: 1.8rem;
   }
 }
+
+/* Sans étiquette (25/12/2026, demande de Paul) : photo seule, coins arrondis, pas de bande verte. */
+.alpoya-moments__card--sans-etiquette {
+  background: transparent;
+}
