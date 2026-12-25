@@ -698,6 +698,57 @@
         "button_label": "Ajouter au panier",
         "color_scheme": "scheme-1"
       }
+    },
+    "moments": {
+      "type": "alpoya-moments",
+      "blocks": {
+        "moment-jardin": {
+          "type": "moment",
+          "settings": {
+            "label": "Au jardin",
+            "fallback": "alpoya-moment-jardin.webp"
+          }
+        },
+        "moment-chantier": {
+          "type": "moment",
+          "settings": {
+            "label": "Longues journées",
+            "fallback": "alpoya-moment-chantier.webp"
+          }
+        },
+        "moment-course": {
+          "type": "moment",
+          "settings": {
+            "label": "Course à pied",
+            "fallback": "alpoya-moment-course.webp"
+          }
+        },
+        "moment-maison": {
+          "type": "moment",
+          "settings": {
+            "label": "À la maison",
+            "fallback": "alpoya-moment-maison.webp"
+          }
+        },
+        "moment-randonnee": {
+          "type": "moment",
+          "settings": {
+            "label": "Randonnée",
+            "fallback": "alpoya-moment-randonnee.webp"
+          }
+        }
+      },
+      "block_order": [
+        "moment-jardin",
+        "moment-chantier",
+        "moment-course",
+        "moment-maison",
+        "moment-randonnee"
+      ],
+      "settings": {
+        "heading": "Pour tous vos moments",
+        "delay": 4
+      }
     }
   },
   "order": [
@@ -706,6 +757,7 @@
     "matiere",
     "comparatif",
     "garanties",
+    "moments",
     "avis",
     "avis-testeurs",
     "faq",
