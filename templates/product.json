@@ -16,6 +16,12 @@
           "type": "title",
           "settings": {}
         },
+        "custom_liquid_bJQbkY": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% if product.handle == 'chaussettes-en-alpaga' %}\n<style>\n  #ProductInfo-{{ section.id }} .product__title h1 {\n    color: #1c412e;\n    letter-spacing: -.025em;\n    line-height: 1.14;\n  }\n\n  .alpoya-atouts {\n    color: #24231f;\n    margin: 10px 0 18px;\n    letter-spacing: normal;\n    line-height: 1.38;\n    text-align: left;\n  }\n\n  .alpoya-atouts > p {\n    margin: 0 0 12px;\n    padding: 0 0 13px;\n    border-bottom: 1px solid #d5ccbf;\n    color: #bd4d2d;\n    font-size: clamp(18px, 1.6vw, 24px);\n    font-weight: 700;\n    line-height: 1.25;\n    letter-spacing: -.02em;\n    text-wrap: balance;\n  }\n\n  .alpoya-atouts > ul {\n    padding: 0;\n    margin: 0;\n    list-style: none;\n    display: grid;\n    gap: 5px;\n    font-size: clamp(16px, 1.25vw, 19px);\n  }\n\n  .alpoya-atouts li {\n    position: relative;\n    margin: 0;\n    padding: 0 0 0 1.42em;\n  }\n\n  .alpoya-atouts li::before {\n    content: \"\";\n    position: absolute;\n    top: .22em;\n    left: .28em;\n    width: .38em;\n    height: .76em;\n    border: solid #1c412e;\n    border-width: 0 .14em .14em 0;\n    transform: rotate(40deg);\n    box-sizing: border-box;\n  }\n\n  .alpoya-atouts strong {\n    font-weight: 700;\n  }\n\n  #price-{{ section.id }} .price-item--sale,\n  #price-{{ section.id }} .price__regular .price-item--regular {\n    color: #bd4d2d;\n    font-size: clamp(28px, 2.45vw, 38px);\n    font-weight: 700;\n    line-height: 1.18;\n    letter-spacing: -.02em;\n    vertical-align: middle;\n  }\n\n  #ProductInfo-{{ section.id }} .product-form__submit {\n    --color-button: 28, 65, 46;\n    --color-button-text: 255, 255, 255;\n    --alpha-button-background: 1;\n    --buttons-radius: 9px;\n    --buttons-radius-outset: 10px;\n    min-height: 54px;\n    font-weight: 700;\n  }\n</style>\n\n<div class=\"alpoya-atouts\">\n  <p>Redécouvrez le confort à chaque pas.</p>\n\n  <ul role=\"list\">\n    <li><strong>Chaudes</strong> sans être épaisses</li>\n    <li><strong>Respirantes</strong> pour plus de confort</li>\n    <li><strong>Douces</strong> au contact de la peau</li>\n    <li><strong>Polyvalentes</strong> au quotidien</li>\n  </ul>\n</div>\n{% endif %}"
+          }
+        },
         "price": {
           "type": "price",
           "settings": {}
@@ -30,6 +36,7 @@
         },
         "benefices": {
           "type": "custom_liquid",
+          "disabled": true,
           "settings": {
             "custom_liquid": "<div style=\"font-size:16px;line-height:1.9;color:#333;\">\n  <div>\n    <strong style=\"color:#344F49;\">✓</strong>\n    Chaud sans l'épaisseur\n  </div>\n  <div>\n    <strong style=\"color:#344F49;\">✓</strong>\n    Respirant, pour des pieds plus à l'aise\n  </div>\n  <div>\n    <strong style=\"color:#344F49;\">✓</strong>\n    Ne gratte pas\n  </div>\n</div>"
           }
@@ -175,6 +182,7 @@
       },
       "block_order": [
         "title",
+        "custom_liquid_bJQbkY",
         "price",
         "mention-tva",
         "benefices",
