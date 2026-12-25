@@ -44,7 +44,7 @@
         "banniere-bouton"
       ],
       "custom_css": [
-        ".banner__buttons .button:first-child {--color-button: 38, 62, 52; background-color: #263E34;}"
+        ".banner__buttons .button:first-child {--color-button: 38, 62, 52; background-color: #263e34;}"
       ],
       "settings": {
         "image": "shopify://shop_images/banniere-chaussettes-creme_1.jpg",
@@ -283,6 +283,66 @@
         "color_scheme": "scheme-1",
         "padding_top": 36,
         "padding_bottom": 36
+      }
+    },
+    "moments": {
+      "type": "alpoya-moments",
+      "blocks": {
+        "moment-jardin": {
+          "type": "moment",
+          "settings": {
+            "label": "Au jardin",
+            "fallback": "alpoya-moment-jardin.webp"
+          }
+        },
+        "moment-chantier": {
+          "type": "moment",
+          "settings": {
+            "label": "Longues journées",
+            "fallback": "alpoya-moment-chantier.webp"
+          }
+        },
+        "moment-course": {
+          "type": "moment",
+          "settings": {
+            "label": "Course à pied",
+            "fallback": "alpoya-moment-course.webp"
+          }
+        },
+        "moment-maison": {
+          "type": "moment",
+          "settings": {
+            "label": "À la maison",
+            "fallback": "alpoya-moment-maison.webp"
+          }
+        },
+        "moment-randonnee": {
+          "type": "moment",
+          "settings": {
+            "label": "Randonnée",
+            "fallback": "alpoya-moment-randonnee.webp"
+          }
+        },
+        "moment-velo": {
+          "type": "moment",
+          "settings": {
+            "label": "À vélo",
+            "fallback": "alpoya-moment-velo.webp"
+          }
+        }
+      },
+      "block_order": [
+        "moment-jardin",
+        "moment-chantier",
+        "moment-course",
+        "moment-maison",
+        "moment-randonnee",
+        "moment-velo"
+      ],
+      "settings": {
+        "heading": "Pour tous vos moments",
+        "delay": 4,
+        "show_labels": false
       }
     },
     "matiere": {
@@ -600,59 +660,6 @@
         "padding_bottom": 36
       }
     },
-    "reassurance": {
-      "type": "multicolumn",
-      "blocks": {
-        "reassurance-livraison": {
-          "type": "column",
-          "settings": {
-            "title": "Livraison offerte",
-            "text": "",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "reassurance-garantie": {
-          "type": "column",
-          "settings": {
-            "title": "Satisfait ou remboursé 30 jours",
-            "text": "",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "reassurance-contact": {
-          "type": "column",
-          "settings": {
-            "title": "Une question ? On vous répond",
-            "text": "",
-            "link_label": "Nous contacter",
-            "link": "/pages/contact"
-          }
-        }
-      },
-      "block_order": [
-        "reassurance-livraison",
-        "reassurance-garantie",
-        "reassurance-contact"
-      ],
-      "settings": {
-        "title": "",
-        "heading_size": "h2",
-        "image_width": "third",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 3,
-        "column_alignment": "center",
-        "background_style": "none",
-        "color_scheme": "scheme-2",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 24,
-        "padding_bottom": 24
-      }
-    },
     "faq": {
       "type": "collapsible-content",
       "blocks": {
@@ -745,64 +752,57 @@
         "padding_bottom": 48
       }
     },
-    "moments": {
-      "type": "alpoya-moments",
+    "reassurance": {
+      "type": "multicolumn",
       "blocks": {
-        "moment-jardin": {
-          "type": "moment",
+        "reassurance-livraison": {
+          "type": "column",
           "settings": {
-            "label": "Au jardin",
-            "fallback": "alpoya-moment-jardin.webp"
+            "title": "Livraison offerte",
+            "text": "",
+            "link_label": "",
+            "link": ""
           }
         },
-        "moment-chantier": {
-          "type": "moment",
+        "reassurance-garantie": {
+          "type": "column",
           "settings": {
-            "label": "Longues journées",
-            "fallback": "alpoya-moment-chantier.webp"
+            "title": "Satisfait ou remboursé 30 jours",
+            "text": "",
+            "link_label": "",
+            "link": ""
           }
         },
-        "moment-course": {
-          "type": "moment",
+        "reassurance-contact": {
+          "type": "column",
           "settings": {
-            "label": "Course à pied",
-            "fallback": "alpoya-moment-course.webp"
-          }
-        },
-        "moment-maison": {
-          "type": "moment",
-          "settings": {
-            "label": "À la maison",
-            "fallback": "alpoya-moment-maison.webp"
-          }
-        },
-        "moment-randonnee": {
-          "type": "moment",
-          "settings": {
-            "label": "Randonnée",
-            "fallback": "alpoya-moment-randonnee.webp"
-          }
-        },
-        "moment-velo": {
-          "type": "moment",
-          "settings": {
-            "label": "À vélo",
-            "fallback": "alpoya-moment-velo.webp"
+            "title": "Une question ? On vous répond",
+            "text": "",
+            "link_label": "Nous contacter",
+            "link": "/pages/contact"
           }
         }
       },
       "block_order": [
-        "moment-jardin",
-        "moment-chantier",
-        "moment-course",
-        "moment-maison",
-        "moment-randonnee",
-        "moment-velo"
+        "reassurance-livraison",
+        "reassurance-garantie",
+        "reassurance-contact"
       ],
       "settings": {
-        "heading": "Pour tous vos moments",
-        "delay": 4,
-        "show_labels": false
+        "title": "",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 24,
+        "padding_bottom": 24
       }
     }
   },
@@ -817,7 +817,7 @@
     "avis",
     "tailles",
     "cadeau",
-    "reassurance",
-    "faq"
+    "faq",
+    "reassurance"
   ]
 }
