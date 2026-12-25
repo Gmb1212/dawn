@@ -782,6 +782,13 @@
             "label": "Randonnée",
             "fallback": "alpoya-moment-randonnee.webp"
           }
+        },
+        "moment-velo": {
+          "type": "moment",
+          "settings": {
+            "label": "À vélo",
+            "fallback": "alpoya-moment-velo.webp"
+          }
         }
       },
       "block_order": [
@@ -789,7 +796,8 @@
         "moment-chantier",
         "moment-course",
         "moment-maison",
-        "moment-randonnee"
+        "moment-randonnee",
+        "moment-velo"
       ],
       "settings": {
         "heading": "Pour tous vos moments",
