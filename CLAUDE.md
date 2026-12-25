@@ -320,3 +320,7 @@ Le détail (page d'accueil en 13 sections §7.2, fiche produit §7.3, pages lég
 - **Étiquettes sous les photos masquées** (25/12/2026, demande de Paul) : réglage de section « Afficher les étiquettes sous les photos » décoché sur les deux pages (réactivable).
 - **6e photo ajoutée à la fin** (25/12/2026, demande de Paul) : cycliste en chaussettes marron (`assets/alpoya-moment-velo.webp`, étiquette « À vélo », image IA provisoire), sur les deux pages.
 - Photos fournies par Paul : **images IA PROVISOIRES** (fichiers du thème `assets/alpoya-moment-*.webp`), à remplacer par de vraies photos avant l'ouverture (bloc « Photo » dans l'éditeur). Les deux copies (accueil, fiche produit) sont indépendantes.
+
+### 25/12/2026 : même FAQ sur la fiche produit que sur l'accueil
+
+- La FAQ du bas de la fiche produit (ancienne : trop fines, durée, taille, peau) est **remplacée par une copie exacte de la FAQ de l'accueil** (section `faq` : titre, 7 questions, « D'où provient notre laine d'alpaga ? » toujours masquée). Demande de Paul. Les deux copies sont indépendantes : une question modifiée dans l'éditeur doit l'être sur les deux pages.
