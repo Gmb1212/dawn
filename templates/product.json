@@ -344,67 +344,64 @@
         "padding_bottom": 36
       }
     },
-    "garanties": {
-      "type": "multicolumn",
+    "moments": {
+      "type": "alpoya-moments",
       "blocks": {
-        "garantie-remboursement": {
-          "type": "column",
+        "moment-jardin": {
+          "type": "moment",
           "settings": {
-            "title": "Satisfait ou remboursé",
-            "text": "<p>30 jours pour changer d'avis.</p>",
-            "link_label": "",
-            "link": ""
+            "label": "Au jardin",
+            "fallback": "alpoya-moment-jardin.webp"
           }
         },
-        "garantie-livraison": {
-          "type": "column",
+        "moment-chantier": {
+          "type": "moment",
           "settings": {
-            "title": "Livraison offerte",
-            "text": "<p>Délai de livraison : 8 à 12 jours ouvrés.</p>",
-            "link_label": "",
-            "link": ""
+            "label": "Longues journées",
+            "fallback": "alpoya-moment-chantier.webp"
           }
         },
-        "garantie-retours": {
-          "type": "column",
+        "moment-course": {
+          "type": "moment",
           "settings": {
-            "title": "Retours",
-            "text": "<p>[CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p><p>Vous disposez de 14 jours pour vous rétracter.</p>",
-            "link_label": "",
-            "link": ""
+            "label": "Course à pied",
+            "fallback": "alpoya-moment-course.webp"
           }
         },
-        "garantie-contact": {
-          "type": "column",
+        "moment-maison": {
+          "type": "moment",
           "settings": {
-            "title": "Une question ?",
-            "text": "<p>Écrivez-nous : <a href=\"mailto:contact@alpoya.fr\" title=\"Écrire à Alpoya\">contact@alpoya.fr</a>. Réponse sous [À DÉFINIR : délai].</p>",
-            "link_label": "Nous contacter",
-            "link": "/pages/contact"
+            "label": "À la maison",
+            "fallback": "alpoya-moment-maison.webp"
+          }
+        },
+        "moment-randonnee": {
+          "type": "moment",
+          "settings": {
+            "label": "Randonnée",
+            "fallback": "alpoya-moment-randonnee.webp"
+          }
+        },
+        "moment-velo": {
+          "type": "moment",
+          "settings": {
+            "label": "À vélo",
+            "fallback": "alpoya-moment-velo.webp"
           }
         }
       },
       "block_order": [
-        "garantie-remboursement",
-        "garantie-livraison",
-        "garantie-retours",
-        "garantie-contact"
+        "moment-jardin",
+        "moment-chantier",
+        "moment-course",
+        "moment-maison",
+        "moment-randonnee",
+        "moment-velo"
       ],
       "settings": {
-        "title": "Achetez l'esprit tranquille",
-        "heading_size": "h2",
-        "image_width": "third",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 4,
-        "column_alignment": "center",
-        "background_style": "none",
-        "color_scheme": "scheme-2",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "heading": "Pour tous vos moments",
+        "delay": 4,
+        "show_labels": false
       }
     },
     "avis": {
@@ -658,6 +655,69 @@
         "padding_bottom": 48
       }
     },
+    "garanties": {
+      "type": "multicolumn",
+      "blocks": {
+        "garantie-remboursement": {
+          "type": "column",
+          "settings": {
+            "title": "Satisfait ou remboursé",
+            "text": "<p>30 jours pour changer d'avis.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "garantie-livraison": {
+          "type": "column",
+          "settings": {
+            "title": "Livraison offerte",
+            "text": "<p>Expédié sous 8 à 12 jours ouvrés.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "garantie-retours": {
+          "type": "column",
+          "settings": {
+            "title": "Retours",
+            "text": "<p>[CONDITIONNEL : Retours simples en France, adresse de retour à confirmer]</p><p>Vous disposez de 14 jours pour vous rétracter.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "garantie-contact": {
+          "type": "column",
+          "settings": {
+            "title": "Une question ?",
+            "text": "<p>Écrivez-nous : <a href=\"mailto:contact@alpoya.fr\" title=\"Écrire à Alpoya\">contact@alpoya.fr</a>. Réponse sous [À DÉFINIR : délai].</p>",
+            "link_label": "Nous contacter",
+            "link": "/pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "garantie-remboursement",
+        "garantie-livraison",
+        "garantie-retours",
+        "garantie-contact"
+      ],
+      "settings": {
+        "title": "Achetez l'esprit tranquille",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "cadeau": {
       "type": "image-with-text",
       "blocks": {
@@ -729,66 +789,6 @@
         "button_label": "Ajouter au panier",
         "color_scheme": "scheme-1"
       }
-    },
-    "moments": {
-      "type": "alpoya-moments",
-      "blocks": {
-        "moment-jardin": {
-          "type": "moment",
-          "settings": {
-            "label": "Au jardin",
-            "fallback": "alpoya-moment-jardin.webp"
-          }
-        },
-        "moment-chantier": {
-          "type": "moment",
-          "settings": {
-            "label": "Longues journées",
-            "fallback": "alpoya-moment-chantier.webp"
-          }
-        },
-        "moment-course": {
-          "type": "moment",
-          "settings": {
-            "label": "Course à pied",
-            "fallback": "alpoya-moment-course.webp"
-          }
-        },
-        "moment-maison": {
-          "type": "moment",
-          "settings": {
-            "label": "À la maison",
-            "fallback": "alpoya-moment-maison.webp"
-          }
-        },
-        "moment-randonnee": {
-          "type": "moment",
-          "settings": {
-            "label": "Randonnée",
-            "fallback": "alpoya-moment-randonnee.webp"
-          }
-        },
-        "moment-velo": {
-          "type": "moment",
-          "settings": {
-            "label": "À vélo",
-            "fallback": "alpoya-moment-velo.webp"
-          }
-        }
-      },
-      "block_order": [
-        "moment-jardin",
-        "moment-chantier",
-        "moment-course",
-        "moment-maison",
-        "moment-randonnee",
-        "moment-velo"
-      ],
-      "settings": {
-        "heading": "Pour tous vos moments",
-        "delay": 4,
-        "show_labels": false
-      }
     }
   },
   "order": [
@@ -796,11 +796,11 @@
     "disclosures",
     "matiere",
     "comparatif",
-    "garanties",
     "moments",
     "avis",
     "avis-testeurs",
     "faq",
+    "garanties",
     "cadeau",
     "barre-achat-mobile"
   ]
