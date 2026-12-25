@@ -1,0 +1,84 @@
+/* Alpoya : carrousel de photos « Pour tous vos moments » (section alpoya-moments). */
+.alpoya-moments {
+  padding: 3.6rem 0 3.2rem;
+}
+.alpoya-moments__heading {
+  text-align: center;
+  color: #263e34;
+  margin: 0 1.5rem 2rem;
+}
+.alpoya-moments__track {
+  display: flex;
+  gap: 1.6rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: 1.5rem;
+  padding: 0 1.5rem 0.4rem;
+  scrollbar-width: none;
+}
+.alpoya-moments__track::-webkit-scrollbar {
+  display: none;
+}
+.alpoya-moments__card {
+  flex: 0 0 72%;
+  margin: 0;
+  scroll-snap-align: start;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #263e34;
+}
+.alpoya-moments__media {
+  aspect-ratio: 4 / 5;
+  background: #d8c5ab;
+}
+.alpoya-moments__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.alpoya-moments__label {
+  padding: 1rem 1.2rem;
+  text-align: center;
+  color: #f7f4ed;
+  font-weight: 700;
+  font-size: 1.7rem;
+}
+.alpoya-moments__dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 1.6rem;
+}
+.alpoya-moments__dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: #d8c5ab;
+}
+.alpoya-moments__dot.is-active {
+  background: #263e34;
+}
+@media screen and (min-width: 750px) {
+  .alpoya-moments__card {
+    flex-basis: 40%;
+  }
+}
+@media screen and (min-width: 990px) {
+  .alpoya-moments {
+    padding: 4.8rem 0 4rem;
+  }
+  .alpoya-moments__track {
+    max-width: 120rem;
+    margin: 0 auto;
+    gap: 2rem;
+    padding: 0 3rem 0.4rem;
+    scroll-padding-left: 3rem;
+  }
+  .alpoya-moments__card {
+    flex-basis: calc((100% - 6rem) / 3.4);
+  }
+  .alpoya-moments__label {
+    font-size: 1.8rem;
+  }
+}
